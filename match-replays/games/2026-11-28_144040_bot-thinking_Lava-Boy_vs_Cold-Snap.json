@@ -1,11 +1,955 @@
 {
- "savedAt": "2026-11-28T14:56:23.871Z",
+ "savedAt": "2026-11-28T14:56:25.315Z",
  "codeCommit": "8677c01",
  "finished": true,
  "winner": "You",
  "turns": 30,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 30,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -158
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -214
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -144
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -200
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -70
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -141
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     4
+    ],
+    "score": -12
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -154
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     4
+    ],
+    "score": 59
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     7,
+     4
+    ],
+    "score": -142
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 77
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     9,
+     6
+    ],
+    "score": -62
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     9,
+     8
+    ],
+    "score": 116
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": 141
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     1,
+     13
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     5,
+     12
+    ],
+    "score": 572
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     1,
+     8
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": 485
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     8
+    ],
+    "score": 602
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     14,
+     4
+    ],
+    "score": 355
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     14,
+     8
+    ],
+    "score": 431
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     0,
+     4
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -996
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -917
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -917
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     9,
+     4
+    ],
+    "score": 354
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     13,
+     0
+    ],
+    "score": -961
+   },
+   {
+    "turn": 25,
+    "player": 1,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     13,
+     1
+    ],
+    "score": 288
+   },
+   {
+    "turn": 26,
+    "player": 0,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     13,
+     0
+    ],
+    "score": -1196
+   },
+   {
+    "turn": 27,
+    "player": 1,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     13,
+     3
+    ],
+    "score": 103
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     18,
+     0
+    ],
+    "score": -1327
+   },
+   {
+    "turn": 29,
+    "player": 1,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     18,
+     3
+    ],
+    "score": -56
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "sites": [
+     10,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     20,
+     3
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 15,
+    "player": 1,
+    "change": 456,
+    "log": [
+     "— Turn 14: You —",
+     "You draws a card from their spellbook.",
+     "You casts Ground Slam with Arjaro Exorcist.",
+     "You loses 4 life (now 5).",
+     "Smoldering Hollow is struck for 4.",
+     "Sinterfee takes 2 damage.",
+     "Sissi Marksmen takes 2 damage.",
+     "Arjaro Exorcist takes 2 damage.",
+     "Frost Mage takes 2 damage (life 18).",
+     "Aria Wraith takes 2 damage.",
+     "Sissi Marksmen dies. (killed by Arjaro Exorcist)",
+     "Aria Wraith dies. (killed by Arjaro Exorcist)",
+     "Arjaro Exorcist dies. (killed by Arjaro Exorcist)",
+     "Sinterfee dies.",
+     "Stiff-pitch Witch moves to d4.",
+     "Stiff-pitch Witch attacks Mountain Peaks!",
+     "Computer loses 4 life (now 14).",
+     "Mountain Peaks is struck for 4.",
+     "You draws a card from their atlas.",
+     "Reed Cord Measurer moves to b3.",
+     "Reed Cord Measurer attacks Permafrost!",
+     "Computer loses 1 life (now 13).",
+     "Permafrost is struck for 1.",
+     "— Turn 15: Computer —"
+    ]
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "change": -1351,
+    "log": [
+     "— Turn 19: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Lugbog Cat.",
+     "Computer casts Ring of Morrigan.",
+     "Frost Mage picks up Ring of Morrigan.",
+     "Lugbog Cat moves to c3.",
+     "Computer casts Shatter.",
+     "Lugbog Cat takes 1 damage.",
+     "Computer gains 1 life (now 9).",
+     "Ring of Morrigan breaks.",
+     "Computer draws a card from their atlas.",
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "You casts Landmass.",
+     "You draws a card from their atlas.",
+     "You plays Funeral Pyre at (1,2).",
+     "The pyre consumes 3 card(s) from Computer's cemetery.",
+     "Autumn Unicorn moves to c3.",
+     "Autumn Unicorn attacks Lugbog Cat!",
+     "Lugbog Cat defends!",
+     "Lugbog Cat takes 4 damage.",
+     "Autumn Unicorn takes 4 damage.",
+     "Lugbog Cat dies. (killed by Autumn Unicorn)",
+     "Autumn Unicorn dies. (killed by Lugbog Cat)"
+    ]
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "change": 1271,
+    "log": [
+     "— Turn 22: You —",
+     "You draws a card from their spellbook.",
+     "You plays Funeral Pyre at (4,1).",
+     "The pyre consumes 3 card(s) from Computer's cemetery.",
+     "Lavamancer: Pull apart a partial row or column (Rubble, 1 damage nearby).",
+     "🌋 The land is pulled apart — Rubble boils up at (4,1)!",
+     "Pudge Butcher takes 1 damage.",
+     "— Turn 23: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Stomping Mammoth.",
+     "Frost Mage moves to c3."
+    ]
+   },
+   {
+    "turn": 26,
+    "player": 0,
+    "change": -235,
+    "log": [
+     "— Turn 25: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Highland Princess.",
+     "No matching card in the spellbook.",
+     "Frost Mage moves to c3.",
+     "— Turn 26: You —",
+     "You draws a card from their spellbook.",
+     "You casts Earthquake.",
+     "The earth heaves — the sites grind into a new arrangement.",
+     "The quake swallows everything into the earth.",
+     "Autumn Unicorn moves to b3.",
+     "Autumn Unicorn attacks Frost Mage!",
+     "Frost Mage takes 4 damage (life 0).",
+     "Frost Mage is at death's door!",
+     "Autumn Unicorn takes 1 damage.",
+     "Lavamancer: Pull apart a partial row or column (Rubble, 1 damage nearby).",
+     "🌋 The land is pulled apart — Rubble boils up at (2,3)!",
+     "Slag Slug takes 1 damage.",
+     "Autumn Unicorn takes 1 damage.",
+     "Highland Princess takes 1 damage.",
+     "Highland Princess dies. (killed by Lavamancer)",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "change": -131,
+    "log": [
+     "— Turn 27: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Gibbous Nightgaunts.",
+     "Frost Mage attacks Slag Slug!",
+     "Slag Slug takes 1 damage.",
+     "— Turn 28: You —",
+     "You draws a card from their spellbook.",
+     "Autumn Unicorn attacks Frost Mage!",
+     "Gibbous Nightgaunts defends!",
+     "Gibbous Nightgaunts takes 4 damage.",
+     "Autumn Unicorn takes 3 damage.",
+     "Gibbous Nightgaunts dies. (killed by Autumn Unicorn)",
+     "Lavamancer moves to d1.",
+     "You casts Pudge Butcher."
+    ]
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "change": -173,
+    "log": [
+     "— Turn 29: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Gibbous Nightgaunts.",
+     "Frost Mage attacks Slag Slug!",
+     "Slag Slug takes 1 damage.",
+     "— Turn 30: You —",
+     "You draws a card from their spellbook.",
+     "You casts Vile Imp.",
+     "Death blow! Frost Mage is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 19,
+    "played": [
+     "CAST Lugbog Cat at c1",
+     "CAST Ring of Morrigan at d1",
+     "Frost Mage at d1 PICKS UP Ring of Morrigan",
+     "Lugbog Cat at d2 moves to c2",
+     "CAST Shatter targeting Ring of Morrigan",
+     "Avatar: tap to DRAW a site from the atlas",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Lugbog Cat at c2",
+    "same": false
+   },
+   {
+    "turn": 25,
+    "played": [
+     "CAST Highland Princess at c2",
+     "Frost Mage at d2 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Highland Princess at c2",
+    "same": true
+   },
+   {
+    "turn": 29,
+    "played": [
+     "CAST Gibbous Nightgaunts at d3",
+     "Frost Mage at d3 stays and ATTACKS Slag Slug (enemy) at d3 {may be defended by: Pudge Butcher (5)}",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Gibbous Nightgaunts at d3",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795876840867,
