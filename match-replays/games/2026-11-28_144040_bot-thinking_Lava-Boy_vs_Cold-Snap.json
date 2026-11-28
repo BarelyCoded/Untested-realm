@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-28T14:56:25.315Z",
+ "savedAt": "2026-11-28T14:56:43.286Z",
  "codeCommit": "8677c01",
  "finished": true,
  "winner": "You",
@@ -950,6 +950,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by a life-total race that the human nearly lost: you fell to 0 life by turn 17, but the Computer could not finish you and its Frost Mage died on turn 30.\n\nKey moments:\n- Turn 14 (You): Ground Slam with Arjaro Exorcist struck your own Smoldering Hollow, so you lost 4 life (9 to 5) and your own Exorcist and Sinterfee died. It killed Sissi Marksmen and Aria Wraith, but at 9 life that was too expensive. The Computer's score jumped +456 over turns 14-15.\n- Turns 15 and 17 (You): Lugbog Cat hit Wasteland for 4 each time (5 to 1, then to 0), and I can't see a defender positioned to stop it. Blaze of Glory on turn 16 was a good trade, killing Headless Haunt and Frost Elemental and hitting Frost Mage, but it cost you the Witch and did nothing about the Cat.\n- Turn 20 (You): this was the best turn of the game, worth -1351 on the score. Autumn Unicorn traded with Lugbog Cat, Pudge's hook killed another Cat, and Slag Slug hit Permafrost to bring the Computer from 8 to 4 and leave it with no minions.\n- Turn 22 (You): you only played Funeral Pyre while the Computer was at 3 life with an empty board. The log is too thin to say whether an attack was possible, but it's worth checking. The next turn's +1271 swing came from the Computer simply casting Stomping Mammoth.\n\nFor you: before casting a spell that damages sites, check whether a site you own is in the blast. Ground Slam hit your own site and cost you 4 life. Also keep a defender next to the sites an enemy minion can reach once you're low.\n\nFor the bot: on turn 19 it cast Shatter on its own Ring of Morrigan right after equipping it, a wasted card that also hurt its own Lugbog Cat. Its Frost Mage kept attacking Slag Slug for 1 damage at 3 life or less, exposing its avatar for little gain. The engine re-check agrees with its opening cast on turns 25 and 29, and differs only slightly on turn 19. One simulator oddity: on turn 25 the log shows \"No matching card in the spellbook\" after Highland Princess, and the Earthquake text is unclear.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795876840867,
