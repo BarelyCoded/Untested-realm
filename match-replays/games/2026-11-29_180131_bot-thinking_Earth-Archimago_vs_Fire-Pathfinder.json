@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T18:18:42.718Z",
+ "savedAt": "2026-11-29T18:19:00.595Z",
  "codeCommit": "2d7e2d1",
  "finished": true,
  "winner": "You",
@@ -999,6 +999,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on two Earthquakes that wiped the Computer's board after it had you at 2 life, and your wide swarm of Foot Soldiers and Leprechauns then ground its avatar down.\n\nKey moments:\n- Turn 13: the Computer erred in tempo terms. Leadworks, Siege Giant and Quarrelsome Kobolds killed your Mover of Mountains and put the swing at +145 for it. You then fell behind on board and life for several turns.\n- Turn 17: the Computer came within a few points of winning. Shatter Strike hit Archimago for 4, then the Kobolds and a 2-damage hit left you at 2 life. The engine agrees with its opening move, so the bot played this well. Your Turn 16 line (Quarrelsome Kobolds, Mad Dash, no lifegain) left your avatar exposed. The log doesn't show your hand, so I can't say whether a safer line existed.\n- Turns 18 and 20: your best plays. Earthquake plus Divine Healing took you from 2 to 9 life and killed Ifrit and Kobolds. The echoed Earthquake killed Lord of Destruction, Siege Giant and Vile Imp, which swung the game about 450 points.\n- Turn 28: you took the Computer to 0 life (\"death's door\") but didn't kill it. Its avatar sat at e4 behind sites, and your attackers were hitting sites instead.\n\nFor you: once the opponent is at 0 life, any damage to the avatar wins. From Turn 26 onward, send a unit toward the avatar's tile instead of only hitting sites. The kill took three extra turns and needed a lucky Thaïs.\n\nFor the bot:\n- On Turn 29 it cast Courtesan Thaïs at death's door with your army adjacent. That handed you control of its avatar, and you walked it into your units on Turn 31.\n- It spent Turns 19-29 repeatedly walking Baba Yaga's Hut and trying to play a site with \"No adjacent void or rubble\". That did little while its board was empty.\n- I saw nothing in the log that looks like a simulator rules error.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795975291175,
