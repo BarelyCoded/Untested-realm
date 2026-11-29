@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T21:08:25.979Z",
+ "savedAt": "2026-11-29T21:08:45.282Z",
  "codeCommit": "fb7d036",
  "finished": true,
  "winner": "Computer",
@@ -515,6 +515,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by tempo and life. The Computer was ahead on sites and minion power from turn 5 on, and your life total fell steadily until Clamor of Harpies put you at death's door on turn 13.\n\nKey moments:\n\nTurn 4 (you): War Horse attacked the River of Blood, and Vile Imp defended. You traded a three-cost card for a one-cost Imp. The report only shows a +85 swing, so this was a small loss. The bigger cost was spending your whole turn on it while the Computer built up.\n\nTurn 7 (Computer, +297 swing): Morgana le Fay hit your site for 3 and Firebolts hit your avatar for 3. A War Horse then killed your Barging Barghest. Your turn 6 play left the Barghest as the only defender, and it was exposed. The log is too thin to say what you should have kept back.\n\nTurns 10 and 12 (you): On turn 10 you cast only Lone Wolf and played no site, so you stayed on 4 sites while the Computer had 5. On turn 12 you were at 7 life, yet you sent Lone Wolf at the Necromancer for 3 damage. Siege Giant (4) and Morgana (3) had just hit Wuthering Heights for 7. Keeping minions home to block those two was the better use.\n\nTurn 13: Siege Giant plus Harpies took you from 7 to 0. By then it was probably too late to recover. Your turn 14 Saracen Raiders trade for Morgana came a turn too late.\n\nFor you: You mulliganed three cards, then missed land drops on turns 10 and 12, and your hand clogged. Play a site every turn once you have one, and when you are under 10 life, keep minions back to protect your avatar. Your turn 14 hand held two spells you could not cast (Barging Barghest, Lava Flow).\n\nFor the bot: On turn 9 the engine agrees with the Computer's first move, so I see no clear error there. It does race very hard at sites and the avatar and uses its abilities well. Its main exposure is leaving the Necromancer open to attack, as Lone Wolf showed on turn 12. I see no clear rules mistakes by the simulator. The \"A spell is drawn — only Morgana may cast it\" lines and the Barghest discard are unexplained, but nothing shows them to be wrong.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795986145293,
