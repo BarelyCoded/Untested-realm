@@ -1,0 +1,6 @@
+{
+ "releasedThrough": "2026-11-14",
+ "lastChecked": "2026-11-29T15:16:52.422Z",
+ "etags": {},
+ "result": "failed: /releases: HTTP 403 (Cloudflare challenge)"
+}
