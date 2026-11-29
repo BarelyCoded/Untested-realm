@@ -1,11 +1,1034 @@
 {
- "savedAt": "2026-11-29T19:37:08.646Z",
+ "savedAt": "2026-11-29T19:37:09.956Z",
  "codeCommit": "16caab7",
  "finished": true,
  "winner": "You",
  "turns": 33,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": null,
+  "turns": 32,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -174
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -230
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -154
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -298
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -167
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -314
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -171
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     14
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": -215
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": -44
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -246
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": -84
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -288
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     6
+    ],
+    "score": -175
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -229
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     10
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 28
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -125
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 39
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     19,
+     10
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": -161
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     15,
+     10
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 3
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": -216
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": -94
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": -79
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     14,
+     10
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     10
+    ],
+    "score": 259
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     17,
+     9
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -162
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     15,
+     9
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -9
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     17,
+     4
+    ],
+    "hand": [
+     0,
+     3
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     8,
+     2
+    ],
+    "score": -404
+   },
+   {
+    "turn": 28,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     14,
+     4
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -101
+   },
+   {
+    "turn": 29,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": -525
+   },
+   {
+    "turn": 30,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     12,
+     0
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 79
+   },
+   {
+    "turn": 31,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     12,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 48
+   },
+   {
+    "turn": 32,
+    "player": 1,
+    "sites": [
+     8,
+     9
+    ],
+    "life": [
+     10,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     9
+    ],
+    "score": 271
+   }
+  ],
+  "swings": [
+   {
+    "turn": 10,
+    "player": 1,
+    "change": 127,
+    "log": [
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Permafrost at (1,2).",
+     "Stygian Archers shoots Lavamancer.",
+     "Lavamancer takes 3 damage (life 17).",
+     "Computer loses 3 life (now 14).",
+     "You casts Sissi Marksmen.",
+     "You casts Toolbox.",
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Blaze.",
+     "Slumbering Giantess bursts into flame and RUNS.",
+     "Sulfur Vents: Spring the trap: 1 damage to each adjacent minion.",
+     "Slumbering Giantess takes 1 damage.",
+     "Stygian Archers takes 1 damage.",
+     "Lavamancer takes 2 damage (life 12).",
+     "Stygian Archers takes 2 damage.",
+     "Stygian Archers dies.",
+     "The fire trail erupts!",
+     "Slumbering Giantess moves to c1.",
+     "Slumbering Giantess attacks Sissi Marksmen!",
+     "Sissi Marksmen takes 5 damage.",
+     "Slumbering Giantess takes 2 damage."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "change": 203,
+    "log": [
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "Sherwood Huntress shoots Slag Slug.",
+     "Slag Slug takes 2 damage.",
+     "You plays Lone Tower at (1,3).",
+     "Lone Tower hums with power: +① this turn.",
+     "Polar Bears moves to c4.",
+     "Polar Bears attacks Lavamancer!",
+     "Slag Slug defends!",
+     "Slag Slug takes 3 damage.",
+     "Polar Bears takes 4 damage.",
+     "Slag Slug dies. (killed by Polar Bears)",
+     "Polar Bears dies. (killed by Slag Slug)",
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Funeral Pyre at (4,4).",
+     "Computer casts Blaze.",
+     "Kettletop Leprechaun bursts into flame and RUNS.",
+     "Lavamancer takes 2 damage (life 10).",
+     "Interrogator takes 2 damage (life 18).",
+     "Sherwood Huntress takes 2 damage.",
+     "Sherwood Huntress dies.",
+     "The fire trail erupts!",
+     "Kettletop Leprechaun moves to c1."
+    ]
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "change": 353,
+    "log": [
+     "— Turn 23: You —",
+     "You draws a card from their spellbook.",
+     "Aino moves to b4.",
+     "You plays Wuthering Heights at (5,2).",
+     "— Turn 24: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Spike Trap: Spring the trap: 3 damage to a unit here.",
+     "Aino takes 3 damage.",
+     "Aino dies.",
+     "Computer casts Vile Imp.",
+     "Colicky Dragonettes moves to b2.",
+     "Colicky Dragonettes attacks Gothic Tower!",
+     "You loses 3 life (now 14).",
+     "Gothic Tower is struck for 3.",
+     "Lavamancer: Pull apart a partial row or column (Rubble, 1 damage nearby).",
+     "🌋 The land is pulled apart — Rubble boils up at (2,3)!",
+     "Vile Imp takes 1 damage.",
+     "Pudge Butcher takes 1 damage.",
+     "Sherwood Huntress takes 1 damage.",
+     "Pudge Butcher: Throw the hook (projectile drag).",
+     "Pudge's hook drags Sherwood Huntress in!",
+     "Sherwood Huntress takes 5 damage.",
+     "Pudge Butcher takes 2 damage.",
+     "Sherwood Huntress dies. (killed by Pudge Butcher)"
+    ]
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "change": -268,
+    "log": [
+     "— Turn 25: You —",
+     "You draws a card from their spellbook.",
+     "You casts Frostbolt.",
+     "Colicky Dragonettes takes 1 damage.",
+     "You gains 1 life (now 15).",
+     "Pudge Butcher takes 3 damage.",
+     "Ice spreads from the impact.",
+     "You casts Shatter.",
+     "Colicky Dragonettes takes 1 damage.",
+     "You gains 1 life (now 16).",
+     "Pudge Butcher dies. (killed by Interrogator)",
+     "You casts Order of the Sacred Oak.",
+     "Colicky Dragonettes takes 1 damage.",
+     "You gains 1 life (now 17).",
+     "Colicky Dragonettes dies. (killed by Interrogator)",
+     "Interrogator shoots Lavamancer.",
+     "Lavamancer takes 1 damage (life 9).",
+     "You draws a card from their spellbook.",
+     "— Turn 26: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Vile Imp moves to a4.",
+     "Vile Imp attacks Thin Ice!",
+     "You loses 2 life (now 15).",
+     "Thin Ice is struck for 2."
+    ]
+   },
+   {
+    "turn": 29,
+    "player": 0,
+    "change": -121,
+    "log": [
+     "— Turn 28: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Colicky Dragonettes.",
+     "Vile Imp moves to a3.",
+     "Vile Imp attacks Lone Tower!",
+     "You loses 2 life (now 15).",
+     "Lone Tower is struck for 2.",
+     "Computer plays Funeral Pyre at (4,4).",
+     "The pyre consumes 0 card(s) from Computer's cemetery.",
+     "Computer casts Earthquake.",
+     "The quake swallows everything into the earth.",
+     "The White Death dies.",
+     "Polar Bears dies.",
+     "Interrogator takes 1 damage (life 14).",
+     "— Turn 29: You —",
+     "You draws a card from their spellbook.",
+     "You casts Freeze.",
+     "Lavamancer takes 1 damage (life 3).",
+     "You gains 1 life (now 15).",
+     "Order of the Sacred Oak moves to b3.",
+     "Order of the Sacred Oak attacks Lavamancer!",
+     "Lavamancer takes 3 damage (life 0).",
+     "Lavamancer is at death's door!",
+     "Order of the Sacred Oak takes 1 damage."
+    ]
+   },
+   {
+    "turn": 31,
+    "player": 0,
+    "change": 573,
+    "log": [
+     "— Turn 30: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Vile Imp moves to a4.",
+     "Vile Imp attacks Thin Ice!",
+     "You loses 2 life (now 14).",
+     "Thin Ice is struck for 2.",
+     "Lavamancer moves to b2.",
+     "Lavamancer: Pull apart a partial row or column (Rubble, 1 damage nearby).",
+     "🌋 The land is pulled apart — Rubble boils up at (1,2)!",
+     "Order of the Sacred Oak takes 1 damage.",
+     "Computer casts Ground Slam.",
+     "Vast Desert is struck for 1.",
+     "Sling Pixies takes 2 damage.",
+     "Order of the Sacred Oak takes 2 damage.",
+     "Interrogator takes 2 damage (life 12).",
+     "Colicky Dragonettes takes 2 damage.",
+     "Order of the Sacred Oak dies. (killed by Lavamancer)",
+     "Sling Pixies dies. (killed by Lavamancer)",
+     "— Turn 31: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator moves to b3."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 24,
+    "played": [
+     "SPRING your face-down trap Spike Trap at d1",
+     "CAST Vile Imp at d1",
+     "Colicky Dragonettes at d2 moves to d3 and ATTACKS THE SITE there {may be defended by: Sherwood Huntress (2)}",
+     "ABILITY \"rift\" of Lavamancer at d2",
+     "ABILITY \"hook\" of Pudge Butcher at d3",
+     "Avatar: tap to PLAY Steppe at d2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Ground Slam targeting Lavamancer at d2",
+    "same": false
+   },
+   {
+    "turn": 28,
+    "played": [
+     "CAST Colicky Dragonettes at c2",
+     "Vile Imp at e1 moves to e2 and ATTACKS THE SITE there {no defender in reach}",
+     "Avatar: tap to PLAY Funeral Pyre at b1",
+     "CAST Earthquake",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Colicky Dragonettes at d2",
+    "same": false
+   }
+  ],
+  "rejected": 5
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795979865185,
