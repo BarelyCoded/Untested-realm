@@ -1,11 +1,425 @@
 {
- "savedAt": "2026-11-29T20:08:40.296Z",
+ "savedAt": "2026-11-29T20:08:41.128Z",
  "codeCommit": "988d1ab",
  "finished": true,
  "winner": "You",
  "turns": 21,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": null,
+  "turns": 14,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -192
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -248
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -179
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -291
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -155
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": -209
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     7
+    ],
+    "score": -57
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     7
+    ],
+    "score": -198
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     3,
+     5
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     4,
+     10
+    ],
+    "score": -68
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     7,
+     10
+    ],
+    "score": -189
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     7,
+     10
+    ],
+    "score": -164
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     11,
+     10
+    ],
+    "score": -252
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     11,
+     15
+    ],
+    "score": -107
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     20,
+     10
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     5,
+     4
+    ],
+    "power": [
+     11,
+     13
+    ],
+    "score": -280
+   }
+  ],
+  "swings": [
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 98,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their spellbook.",
+     "You plays Spore Spouts at (2,1).",
+     "Spores drift across the realm — small things may sprout anywhere this turn.",
+     "You casts Sissi Marksmen.",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Arid Desert at (2,3).",
+     "Highland Falconer takes 1 damage.",
+     "Jussi Puffins takes 1 damage.",
+     "Highland Falconer dies.",
+     "Computer casts Autumn Unicorn."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "change": -96,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "You plays Pond at (4,1).",
+     "Sissi Marksmen shoots Imposter.",
+     "Imposter takes 2 damage (life 13).",
+     "You draws a card from their spellbook.",
+     "You casts Polar Bears.",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Gift of the Serpent.",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Avatar of Earth from the collection and dons their face."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 9,
+    "played": [
+     "Avatar: tap to PLAY Arid Desert at b1",
+     "CAST The Inquisition at d2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Arid Desert at b2",
+    "same": false
+   }
+  ],
+  "rejected": 72
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795982143176,
