@@ -1,11 +1,1004 @@
 {
- "savedAt": "2026-11-29T18:18:40.991Z",
+ "savedAt": "2026-11-29T18:18:42.718Z",
  "codeCommit": "2d7e2d1",
  "finished": true,
  "winner": "You",
  "turns": 31,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 31,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -174
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -257
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -169
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -239
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     4
+    ],
+    "score": -90
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     18
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     4
+    ],
+    "score": -210
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     17,
+     18
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": 23
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     17,
+     18
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": -151
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     3,
+     5
+    ],
+    "life": [
+     17,
+     18
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": -25
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     17,
+     18
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -161
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     6
+    ],
+    "life": [
+     14,
+     18
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     7
+    ],
+    "score": 39
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -75
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     7
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     10
+    ],
+    "score": 184
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     5,
+     7
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": -21
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     5,
+     8
+    ],
+    "life": [
+     10,
+     16
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     14
+    ],
+    "score": 275
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     10,
+     14
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 240
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     2,
+     14
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     16
+    ],
+    "score": 712
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     9,
+     14
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     10
+    ],
+    "score": 196
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     5,
+     14
+    ],
+    "hand": [
+     4,
+     0
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     12
+    ],
+    "score": 432
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     8
+    ],
+    "life": [
+     5,
+     14
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": 208
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     7,
+     8
+    ],
+    "life": [
+     5,
+     14
+    ],
+    "hand": [
+     3,
+     0
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": 258
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     14
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     8,
+     4
+    ],
+    "score": 196
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     14
+    ],
+    "hand": [
+     2,
+     0
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     2
+    ],
+    "score": 209
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     12
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     6,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": 116
+   },
+   {
+    "turn": 25,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     12
+    ],
+    "hand": [
+     3,
+     0
+    ],
+    "units": [
+     6,
+     1
+    ],
+    "power": [
+     8,
+     4
+    ],
+    "score": 141
+   },
+   {
+    "turn": 26,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     5
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     6,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": -21
+   },
+   {
+    "turn": 27,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     5
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     6,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": -81
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     0
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     7,
+     0
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -434
+   },
+   {
+    "turn": 29,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     7,
+     1
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -370
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     7,
+     1
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -281
+   },
+   {
+    "turn": 31,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     5,
+     0
+    ],
+    "hand": [
+     4,
+     0
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 13,
+    "player": 1,
+    "change": 145,
+    "log": [
+     "— Turn 12: You —",
+     "You draws a card from their spellbook.",
+     "You plays Arid Desert at (2,1).",
+     "Màzuj Ifrit takes 1 damage.",
+     "You casts Bury.",
+     "Redcap Powries is buried!",
+     "Redcap Powries dies. (killed by Archimago)",
+     "Mover of Mountains moves to d3.",
+     "Mover of Mountains attacks Ruins!",
+     "Computer loses 2 life (now 16).",
+     "Ruins is struck for 2.",
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Leadworks.",
+     "Computer plays Leadworks at (1,2).",
+     "The Leadworks dampen all magic nearby — sites fall silent.",
+     "Computer casts Siege Giant.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Mover of Mountains takes 2 damage.",
+     "Mover of Mountains dies. (killed by Quarrelsome Kobolds)"
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": 437,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You casts Mad Dash.",
+     "You draws a card from their spellbook.",
+     "Root Spider moves to a2 underground.",
+     "You casts Quarrelsome Kobolds.",
+     "You plays Pebbled Paths at (4,1).",
+     "War Horse takes 2 damage.",
+     "War Horse dies. (killed by Quarrelsome Kobolds)",
+     "— Turn 17: Computer —",
+     "Computer loses 2 life (now 14).",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Shatter Strike.",
+     "Archimago takes 4 damage (life 6).",
+     "Computer casts Siege Giant.",
+     "Màzuj Ifrit moves to c1.",
+     "Màzuj Ifrit attacks Quarrelsome Kobolds!",
+     "Quarrelsome Kobolds takes 4 damage.",
+     "Màzuj Ifrit takes 2 damage.",
+     "Quarrelsome Kobolds dies. (killed by Màzuj Ifrit)",
+     "Quarrelsome Kobolds moves to c2.",
+     "Quarrelsome Kobolds attacks Arid Desert!",
+     "You loses 2 life (now 4).",
+     "Arid Desert is struck for 2."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "change": -280,
+    "log": [
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "You casts Earthquake.",
+     "The earth heaves — the sites grind into a new arrangement.",
+     "The quake swallows everything into the earth.",
+     "Màzuj Ifrit dies.",
+     "Quarrelsome Kobolds dies.",
+     "You casts Divine Healing.",
+     "You gains 7 life (now 9).",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "You draws a card from their atlas.",
+     "— Turn 19: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Siege Giant moves to b1.",
+     "Siege Giant attacks Arid Desert!",
+     "You loses 4 life (now 5).",
+     "Arid Desert is struck for 4.",
+     "Computer casts Vile Imp.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "No adjacent void or rubble.",
+     "Computer casts The Great Famine.",
+     "Baba Yaga's Hut: Swap with an empty back-row site.",
+     "Baba Yaga's Hut strides to c4 on its chicken legs!",
+     "The Great Famine passes on."
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "change": -174,
+    "log": [
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "You plays Sinkhole at (5,2).",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Archimago echoes Earthquake.",
+     "You casts Earthquake.",
+     "The earth heaves — the sites grind into a new arrangement.",
+     "The quake swallows everything into the earth.",
+     "Lord of Destruction dies.",
+     "Siege Giant dies.",
+     "Vile Imp dies.",
+     "Root Spider moves to a1 underground.",
+     "You casts Kettletop Leprechaun.",
+     "— Turn 21: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Màzuj Ifrit.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "No adjacent void or rubble.",
+     "Baba Yaga's Hut: Swap with an empty back-row site.",
+     "Baba Yaga's Hut strides to d4 on its chicken legs!"
+    ]
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "change": -413,
+    "log": [
+     "— Turn 27: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "No adjacent void or rubble.",
+     "Baba Yaga's Hut: Swap with an empty back-row site.",
+     "Baba Yaga's Hut strides to c4 on its chicken legs!",
+     "— Turn 28: You —",
+     "You draws a card from their spellbook.",
+     "Root Spider attacks Remote Desert!",
+     "Computer loses 2 life (now 3).",
+     "Remote Desert is struck for 2.",
+     "Kettletop Leprechaun attacks Sinkhole!",
+     "Computer loses 2 life (now 1).",
+     "Sinkhole is struck for 2.",
+     "Foot Soldier attacks Sinkhole!",
+     "Computer loses 1 life (now 0).",
+     "Pathfinder is at death's door!",
+     "Sinkhole is struck for 1.",
+     "You casts Kettletop Leprechaun.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 31,
+    "player": 1,
+    "change": -1130,
+    "log": [
+     "— Turn 30: You —",
+     "💋 Thaïs's bargain: Computer plays this turn for You!",
+     "You draws a card from their spellbook.",
+     "Archimago moves to b1.",
+     "Root Spider moves to b1.",
+     "Kettletop Leprechaun moves to c2.",
+     "Foot Soldier moves to c2.",
+     "Foot Soldier moves to d2.",
+     "Foot Soldier moves to b2.",
+     "Foot Soldier moves to b1.",
+     "Kettletop Leprechaun moves to c1.",
+     "— Turn 31: Computer —",
+     "💋 Thaïs's bargain: You plays this turn for Computer!",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder moves to a2.",
+     "Courtesan Thaïs moves to a2.",
+     "Computer casts Ring of Morrigan.",
+     "Computer casts Vile Imp.",
+     "Death blow! Pathfinder is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 17,
+    "played": [
+     "CAST Shatter Strike targeting Màzuj Ifrit at c3, Archimago (enemy) at c4",
+     "CAST Siege Giant at e4",
+     "Màzuj Ifrit at c3 moves to c4 and ATTACKS Quarrelsome Kobolds (enemy) at c4 {no defender in reach}",
+     "Quarrelsome Kobolds at b3 moves to c3 and ATTACKS THE SITE there {no defender in reach}",
+     "ABILITY \"blaze\" of Pathfinder at e4",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Shatter Strike targeting Màzuj Ifrit at c3, Archimago (enemy) at c4",
+    "same": true
+   },
+   {
+    "turn": 27,
+    "played": [
+     "ABILITY \"blaze\" of Pathfinder at e4",
+     "ABILITY \"walk\" of Baba Yaga's Hut at b1",
+     "END YOUR TURN"
+    ],
+    "engine": "ABILITY \"blaze\" of Pathfinder at e4",
+    "same": true
+   },
+   {
+    "turn": 29,
+    "played": [
+     "CAST Courtesan Thaïs at e4",
+     "ABILITY \"blaze\" of Pathfinder at e4",
+     "ABILITY \"walk\" of Baba Yaga's Hut at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Courtesan Thaïs at e4",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795975291175,
