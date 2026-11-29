@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T19:37:09.956Z",
+ "savedAt": "2026-11-29T19:37:28.119Z",
  "codeCommit": "16caab7",
  "finished": true,
  "winner": "You",
@@ -1029,6 +1029,7 @@
   ],
   "rejected": 5
  },
+ "review": "The game came down to a long attrition fight in which your spells outlasted the bot's, and the bot's own area damage finally took its avatar to death's door. The log ends with your Shatter killing Lavamancer on turn 33, so it looks like a win, though the header says unfinished.\n\nKey moments:\n- Turn 10 (you erred): you left Stygian Archers next to the Sulfur Vents trap and put Sissi Marksmen in front of Slumbering Giantess. The bot's Blaze killed the Archers, and the Giantess then killed Sissi. Keeping the shooter away from the trap, or holding Sissi back, avoids a two-for-one.\n- Turn 16 (you erred): your Polar Bears attacked into Slag Slug and traded, then Blaze killed Sherwood Huntress. The bot's score swung by +203.\n- Turn 24 (you erred): Aino moved onto a tile holding the bot's face-down Spike Trap and died, a +353 swing. Before stepping into unexplored enemy sites, check what could be hidden there. The bot's own line was messy, and the engine preferred Ground Slam on Lavamancer.\n- Turns 27-30: you took the bot from 8 life to 4 with attacks on Sulfur Vents. Order of the Sacred Oak then hit Lavamancer on turn 29, a strong tempo play. The bot's Ground Slam on turn 30 killed your Oak and Sling Pixies but also hurt its own avatar, which was already at death's door.\n\nFor you: the Vile Imp hit your sites for 2 almost every turn (turns 26, 28, 30, 32), taking you from 17 to 10. Kill it with a cheap spell, or guard those sites, so the bot's cheap damage doesn't accumulate. On turn 31 you only moved Interrogator while the bot's avatar was at death's door. The log doesn't show whether you could have finished it a turn earlier.\n\nFor the bot: it uses area effects like Earthquake (turn 28), Ground Slam and the rift ability without weighing the cost to its own side. Ground Slam hit its own avatar at death's door, and its rifts damaged its own Vile Imp and Pudge Butcher. It also lets minions run into repeat attacks instead of defending its avatar.\n\nOn the simulator: the turn 29 report says Lavamancer went to life 3 from a Freeze, but the log shows life 1. That, together with the five refused replay actions, suggests the report doesn't match the log exactly.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795979865185,
