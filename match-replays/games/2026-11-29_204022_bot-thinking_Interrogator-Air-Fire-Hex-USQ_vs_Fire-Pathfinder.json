@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T20:48:18.405Z",
+ "savedAt": "2026-11-29T20:48:37.087Z",
  "codeCommit": "fb7d036",
  "finished": true,
  "winner": "You",
@@ -641,6 +641,7 @@
   ],
   "rejected": 0
  },
+ "review": "Your pressure on the Computer's avatar decided it. Pathfinder kept standing at d3 and was worn down from 12 life to 0 over turns 10-16, and your Snapjaw Raptor finished it on turn 18.\n\nKey moments:\n- Turn 9: the Computer cast Immolation, which cost Pathfinder 3 life, and killed your Sturmgeist. That left its avatar at 12 life and in reach, and the engine score moved 81 points your way.\n- Turns 10 and 12: Snapjaw Raptor and War Horse, then Saracen Raiders and War Horse, hit the avatar directly. That took it from 12 to 8, then 6 and 4. This was the right plan.\n- Turn 14: Grapple Shot killed Sinterfee, then Raiders and Quarrelsome Kobolds took Pathfinder to 1. This was your strongest turn. Playing Fields of Phyxis on the Vindictive Nation's land cost you 1 life, though.\n- Turns 11, 13 and 17: the engine would have cast Torshammar Trinket (T11), Redmane Hyena (T13) and Hyena's move (T17) differently from the Computer's actual plays. The log doesn't show why, so I can't say how much each cost it.\n\nFor you: on turn 16 Raiders attacked Pathfinder with Colicky Dragonettes on defence. Raiders died and the avatar survived at 0 life. You then ended the game on turn 18 with a stealthy Raptor. Look for a stealth or ranged finisher, or hold the attack until the defender is gone. You also ended several turns holding 7-8 cards, so check that mana wasn't going unused.\n\nFor the bot:\n- It keeps its avatar on the front line at very low life. From turn 12 on it sat at 6 life or less with a thin board, and it never retreated.\n- It lets the avatar take damage from its own spell (Immolation, T9) and then repeatedly tries the \"play adjacent site\" ability when there is no legal target.\n- On turn 17 it spent its last minion, Redmane Hyena, on a trade with Raiders at 0 life.\n\nI see no clear rules error by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795984822571,
