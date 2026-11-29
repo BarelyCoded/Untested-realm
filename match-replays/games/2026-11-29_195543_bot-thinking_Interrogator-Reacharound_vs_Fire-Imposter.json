@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T20:08:41.128Z",
+ "savedAt": "2026-11-29T20:08:59.310Z",
  "codeCommit": "988d1ab",
  "finished": true,
  "winner": "You",
@@ -420,6 +420,7 @@
   ],
   "rejected": 72
  },
+ "review": "The human won through steady ranged pressure: Sissi Marksmen pinged the Imposter almost every turn until the Computer's avatar was at death's door and defeated on turn 21. The header says the game was not finished, but the log ends with \"Imposter is defeated\". Also, 72 recorded actions were refused on replay, so the tempo numbers are only a rough guide.\n\nKey moments:\n- Turn 6-7 (+98 for the Computer): You moved Highland Falconer to c2, and the Computer's Arid Desert at (2,3) killed it. The log doesn't show the Falconer's health, so I can't say whether keeping it back would have saved it.\n- Turn 9: The engine would have put the Desert at b2, not where the Computer did. The log also shows a Desert at (4,4), so the replay may not match the real game. The Inquisition banished your Atlantean Fate, which hurt you a little.\n- Turn 14: You attacked the Imposter with Polar Bears and Puffins, cracking its Avatar of Earth mask and dropping it to 8 life. The Computer answered by banishing the Bears with Disintegrate and killing the Puffins, so the attacks cost you two minions.\n- Turn 18: You used Bottomless Pit with Displace and Scatter to drop Autumn Unicorn and Order of the White Wing in, and Renatus Trueblood killed a defender and gained you 4 life. This was your best turn.\n\nFor you: The turn 14 attacks traded your minions for 5 damage. At 13 life the Imposter was already being ground down by Sissi, and you could have waited and committed minions only once you could finish the job. Protect Sissi and add pressure only when it is safe.\n\nFor the bot:\n- On turn 21 the Computer moved its own avatar, at death's door, to c3 into your units and died. A basic check for \"can my avatar die here?\" would have prevented it.\n- It let its avatar sit in Sissi's range for many turns without killing or blocking the Marksmen. Pings cracked two masks and took the Imposter from 20 to 2.\n- I see no clear rules errors in the log. The Computer losing 3 life on turns 8 and 20 isn't explained by the log, so I can't tell whether it was correct.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795982143176,
