@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-29T17:06:53.461Z",
+ "savedAt": "2026-11-29T17:07:10.332Z",
  "codeCommit": "2d7e2d1",
  "finished": true,
  "winner": "Computer",
@@ -586,6 +586,7 @@
   "checks": [],
   "rejected": 80
  },
+ "review": "The game was decided on turns 11-15, when the bot's minions hit your sites repeatedly and took you from 11 life to 0, and you never recovered from death's door.\n\nKey moments:\n- Turn 6 (you): You sacrificed three Skeletons to cast Gnarled Wendigo and left the Thin Ice site unguarded. The Ruler of Thul hit it for 3 on turn 7. The Wendigo avenged this by killing the Ruler on turn 8, so this was a cost more than an outright error.\n- Turns 11-13 (you): Coy Nixie and then the Order of the Sacred Oak attacked your sites, and your minions were sitting on b1 and c1 instead of defending. On turn 13 Order, Nixie and Tawny hit the Manor for 6 life, and Mesmerism stole your Daperyll Vampire. That took you from 11 life to 5. Keeping blockers on the square being attacked was the better play.\n- Turn 14 (you): At 5 life you cast Symmetric Suffering, which killed only your own Skeleton and Tawny. Order and Nixie stayed alive and finished you off on turn 15. The report gives no alternative, but removing or blocking those attackers was clearly more urgent.\n- Turn 24 (you): Your Mesmer Demon drowned on the Thin Ice you had just played. The log doesn't show whether you had a choice.\n\nFor you: Once your life is low, count the attackers aimed at your sites each turn and keep enough defenders there. Stay out of the position where any damage kills you, as Whirling Blades did on turn 27. From turn 16 on, the Manor's 3-damage ability did a lot of work for you.\n\nFor the bot: It keeps walking into the Manor's square. Order of the Sacred Oak died there on turn 18, and Bruin died on turn 20. It also let the Questing Beast get picked off by Cloud Spirit plus Thunderstorm. I see no clear rules mistakes. However, the report says the game was unfinished while the log ends with your defeat, and 80 actions were refused on replay, so the log may be unreliable.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1795970852813,
