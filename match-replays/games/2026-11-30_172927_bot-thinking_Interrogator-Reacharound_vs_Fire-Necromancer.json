@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T17:38:26.212Z",
+ "savedAt": "2026-11-30T17:38:49.602Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
@@ -516,6 +516,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by attrition: from turn 8 on, the Computer's minions hit your sites and avatar while you kept losing life, and Morgana's Lava Flow finished it. The Computer was only at 4 life, so it was close.\n\nKey moments:\n- Turn 7 (you): Phase Assassin attacked the Necromancer (10 life) and lost Stealth. On turn 8 Morgana killed it, so you gave up your best attacker for 3 damage. Staying hidden or waiting for support would have been better.\n- Turn 10 (you, in response to the Computer's turn): Ifrit and the Skeleton, which was carrying Torshammar Trinket, hit Wuthering Heights and Sissi Marksmen died, dropping you to 10 life. On turn 9 you played Spire and Scatter with no clear effect in the log, so your board was thin. The Computer erred least here; your turn 9 was the weak spot.\n- Turn 13 (you): at 6 life you cast a second Renatus Trueblood (it cost you 1 life) into Morgana's Lava Flow range. On turn 14 Lava Flow killed Renatus and hit your avatar for 4, then Harpies took you to 0. Spreading your units out, or keeping the avatar out of Morgana's reach, was better.\n- Turn 15-16: you cast Phase Assassin and Highland Falconer at 0 life, and a single Lava Flow killed you. The log is too thin to say whether any safe line existed.\n\nFor you: at low life, stop clustering units and your avatar within one Lava Flow's reach. Also stop leaving The Rack where the Computer can grab it. On turn 12 Kobolds picked it up and the avatar was \"stretched across 2 locations\", costing 2 life.\n\nFor the bot: it lost 2 life on both turn 10 and turn 12, which left it at 4. The log doesn't show the source, but it left the bot one hit from dying. On turn 12 it also walked Ifrit into Renatus's interception, which traded its biggest minion for your 4-life gain. I see no clear rules mistakes by the simulator, though the Rack stretching effect on turn 12 is unexplained in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796059767517,
