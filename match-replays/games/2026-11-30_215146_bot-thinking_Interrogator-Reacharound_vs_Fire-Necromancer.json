@@ -1,11 +1,1124 @@
 {
- "savedAt": "2026-11-30T22:45:44.949Z",
+ "savedAt": "2026-11-30T22:45:46.833Z",
  "codeCommit": "447d466",
  "finished": true,
  "winner": "You",
  "turns": 35,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 35,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -133
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -189
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -76
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -131
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 49
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     16,
+     18
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     6
+    ],
+    "score": -59
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     18
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     10
+    ],
+    "score": 145
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     18
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": -36
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     11,
+     18
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 176
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     11,
+     16
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     10
+    ],
+    "score": 66
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     8,
+     16
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     15
+    ],
+    "score": 366
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     8,
+     12
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 248
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     1,
+     12
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     15
+    ],
+    "score": 706
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     1,
+     12
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     4,
+     9
+    ],
+    "score": 580
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     4,
+     10
+    ],
+    "score": 738
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     7,
+     8
+    ],
+    "score": 690
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 817
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     6
+    ],
+    "score": 660
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     11
+    ],
+    "score": 818
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     8
+    ],
+    "score": 647
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 752
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 631
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 749
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     4,
+     6
+    ],
+    "power": [
+     9,
+     10
+    ],
+    "score": 650
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     0,
+     12
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     3,
+     7
+    ],
+    "power": [
+     7,
+     13
+    ],
+    "score": 786
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     4,
+     6
+    ],
+    "power": [
+     10,
+     11
+    ],
+    "score": 538
+   },
+   {
+    "turn": 28,
+    "player": 1,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     4,
+     8
+    ],
+    "power": [
+     10,
+     15
+    ],
+    "score": 603
+   },
+   {
+    "turn": 29,
+    "player": 0,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     4,
+     6
+    ],
+    "power": [
+     10,
+     9
+    ],
+    "score": 449
+   },
+   {
+    "turn": 30,
+    "player": 1,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     4,
+     7
+    ],
+    "power": [
+     10,
+     10
+    ],
+    "score": 491
+   },
+   {
+    "turn": 31,
+    "player": 0,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     0,
+     5
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     16,
+     4
+    ],
+    "score": 131
+   },
+   {
+    "turn": 32,
+    "player": 1,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     0,
+     5
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     16,
+     9
+    ],
+    "score": 177
+   },
+   {
+    "turn": 33,
+    "player": 0,
+    "sites": [
+     11,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     23,
+     8
+    ],
+    "score": -137
+   },
+   {
+    "turn": 34,
+    "player": 1,
+    "sites": [
+     11,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     7,
+     1
+    ],
+    "power": [
+     23,
+     5
+    ],
+    "score": -457
+   },
+   {
+    "turn": 35,
+    "player": 0,
+    "sites": [
+     11,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     7,
+     1
+    ],
+    "power": [
+     23,
+     5
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 12,
+    "player": 1,
+    "change": 190,
+    "log": [
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You plays Dark Tower at (2,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Skirmishers of Mu.",
+     "Gibbous Nightgaunts moves to d3 void.",
+     "— Turn 12: Computer —",
+     "Computer loses 2 life (now 16).",
+     "Computer draws a card from their spellbook.",
+     "Saracen Raiders attacks Spire!",
+     "You loses 3 life (now 8).",
+     "Spire is struck for 3.",
+     "Computer casts Colicky Dragonettes.",
+     "Computer plays Red Desert at (4,3).",
+     "Màzuj Ifrit moves to d3.",
+     "Màzuj Ifrit attacks Gibbous Nightgaunts!",
+     "Gibbous Nightgaunts takes 4 damage.",
+     "Màzuj Ifrit takes 3 damage.",
+     "Gibbous Nightgaunts dies. (killed by Màzuj Ifrit)",
+     "Computer casts Vile Imp."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": 340,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays Troll Bridge at (5,2).",
+     "You casts Torshammar Trinket.",
+     "You casts Whirling Blades.",
+     "Vile Imp takes 4 damage.",
+     "Màzuj Ifrit takes 4 damage.",
+     "Màzuj Ifrit dies. (killed by Skirmishers of Mu)",
+     "Vile Imp dies. (killed by Skirmishers of Mu)",
+     "Skirmishers of Mu attacks Red Desert!",
+     "Computer loses 4 life (now 12).",
+     "Red Desert is struck for 4.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Colicky Dragonettes moves to b2.",
+     "Colicky Dragonettes attacks Dark Tower!",
+     "You loses 3 life (now 5).",
+     "Dark Tower is struck for 3.",
+     "Saracen Raiders attacks Spire!",
+     "You loses 3 life (now 2).",
+     "Spire is struck for 3.",
+     "Computer casts Morgana le Fay.",
+     "A spell is drawn — only Morgana may cast it."
+    ]
+   },
+   {
+    "turn": 28,
+    "player": 1,
+    "change": -183,
+    "log": [
+     "— Turn 27: You —",
+     "You draws a card from their spellbook.",
+     "You draws a card from their atlas.",
+     "You casts Sturmgeist.",
+     "Springstem Meadow: Spring the trap: fling a unit atop it onto a nearby site.",
+     "Skirmishers of Mu is flung through the air!",
+     "Skirmishers of Mu moves to e3.",
+     "Skirmishers of Mu shoots Quarrelsome Kobolds.",
+     "Quarrelsome Kobolds takes 3 damage.",
+     "Quarrelsome Kobolds dies. (killed by Skirmishers of Mu)",
+     "You casts Torshammar Trinket.",
+     "Lone Wolf moves to c4.",
+     "Lone Wolf attacks Temple of Moloch!",
+     "Computer loses 4 life (now 8).",
+     "Temple of Moloch is struck for 4.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 28: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Saracen Raiders.",
+     "Saracen Raiders pays the troll's toll.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Necromancer moves to c4.",
+     "Computer casts Torshammar Trinket."
+    ]
+   },
+   {
+    "turn": 31,
+    "player": 0,
+    "change": -318,
+    "log": [
+     "— Turn 30: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to b3.",
+     "Skeleton moves to b3.",
+     "Computer draws a card from their atlas.",
+     "— Turn 31: You —",
+     "You draws a card from their spellbook.",
+     "You casts Toolbox.",
+     "You draws a card from their atlas.",
+     "Lone Wolf attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Lone Wolf takes 1 damage.",
+     "Skeleton dies. (killed by Lone Wolf)",
+     "Sturmgeist moves to c4.",
+     "Sturmgeist attacks Necromancer!",
+     "Necromancer takes 3 damage (life 5).",
+     "Sturmgeist takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "You casts Ruler of Thul.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Murder of Crows."
+    ]
+   },
+   {
+    "turn": 33,
+    "player": 0,
+    "change": -268,
+    "log": [
+     "— Turn 32: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Siege Giant.",
+     "Necromancer cannot attack: only Airborne units can attack an Airborne unit",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 33: You —",
+     "You draws a card from their spellbook.",
+     "Highland Falconer moves to c4.",
+     "Highland Falconer attacks Necromancer!",
+     "Necromancer takes 2 damage (life 3).",
+     "Highland Falconer takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "Lone Wolf attacks Necromancer!",
+     "Necromancer takes 4 damage (life 0).",
+     "Necromancer is at death's door!",
+     "Lone Wolf takes 1 damage.",
+     "You casts Torshammar Trinket.",
+     "You plays Lighthouse at (5,4).",
+     "Skirmishers of Mu moves to e4.",
+     "Skirmishers of Mu's shot hits nothing.",
+     "You casts Lone Wolf.",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void."
+    ]
+   },
+   {
+    "turn": 35,
+    "player": 0,
+    "change": -1363,
+    "log": [
+     "— Turn 34: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Siege Giant moves to d4.",
+     "Computer casts Toolbox.",
+     "Siege Giant picks up Toolbox.",
+     "Necromancer moves to d4.",
+     "Siege Giant: Hurl a weaker ally to a nearby location.",
+     "Necromancer sails through the air!",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton picks up Torshammar Trinket.",
+     "Computer casts Ring of Morrigan.",
+     "Necromancer picks up Ring of Morrigan.",
+     "Skeleton drops Torshammar Trinket.",
+     "Siege Giant moves to a2.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "Computer casts Gift of the Serpent with Siege Giant.",
+     "Siege Giant takes 4 damage.",
+     "Siege Giant dies. (killed by Sturmgeist)",
+     "Computer draws a card from their spellbook.",
+     "Skeleton: Sacrifice this minion to Moloch → gain ②.",
+     "Moloch is pleased. ② granted.",
+     "Skeleton dies. (killed by Skeleton)"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 30,
+    "played": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Skeleton at d1 moves to d2",
+     "Skeleton at d1 moves to d2",
+     "Avatar: tap to DRAW a site from the atlas",
+     "END YOUR TURN"
+    ],
+    "engine": "ABILITY \"raise\" of Necromancer at c1",
+    "same": true
+   },
+   {
+    "turn": 32,
+    "played": [
+     "CAST Siege Giant at c1",
+     "Necromancer at c1 stays and ATTACKS Sturmgeist (enemy) at c1 {no defender in reach}",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Siege Giant at c1",
+    "same": true
+   },
+   {
+    "turn": 34,
+    "played": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Siege Giant at c1 moves to b1",
+     "CAST Toolbox at b1",
+     "Siege Giant at b1 PICKS UP Toolbox",
+     "Necromancer at c1 moves to b1",
+     "ABILITY \"hurl\" of Siege Giant at b1",
+     "CAST Torshammar Trinket at c1",
+     "Skeleton at c1 PICKS UP Torshammar Trinket",
+     "CAST Ring of Morrigan at c1",
+     "Necromancer at c1 PICKS UP Ring of Morrigan",
+     "Skeleton at c1 DROPS what it carries",
+     "Siege Giant at d3 moves to e3"
+    ],
+    "engine": "ABILITY \"raise\" of Necromancer at c1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796075506368,
