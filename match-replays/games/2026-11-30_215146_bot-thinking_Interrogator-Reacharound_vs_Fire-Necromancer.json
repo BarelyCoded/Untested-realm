@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T22:45:46.833Z",
+ "savedAt": "2026-11-30T22:46:07.173Z",
  "codeCommit": "447d466",
  "finished": true,
  "winner": "You",
@@ -1119,6 +1119,7 @@
   ],
   "rejected": 0
  },
+ "review": "You were at 0 life from turn 16, but the Computer never landed a blow on your Avatar. You stabilised, ground out its board, and killed its Avatar on turn 35.\n\nKey moments:\n- Turns 11-12 (you): Gibbous Nightgaunts moved into the void at d3 and Màzuj Ifrit killed it. Pushing a unit alone into reach of a bigger attacker cost you a card and tempo, and the Computer's score rose by 190. Holding it back was better.\n- Turns 12-14 (Computer's pressure, your defence): Saracen Raiders, Colicky Dragonettes and Wild Fanatic kept striking your sites, and each hit cost you life. That took you from 11 to 2 by turn 14. Your turn 13 was good, since Whirling Blades killed both Ifrit and Vile Imp. But you had no blockers for the Raiders on Spire, so the damage went through. This was the Computer's best stretch, with the score swinging by 340.\n- Turn 15 (you): Skirmishers of Mu shot Dragonettes dead, then attacked into Wild Fanatic. Morgana le Fay defended, and Skirmishers died in the trade. It killed Morgana, but a shooter that lives is worth more than the trade while you are at 1 life.\n- Turns 31-33 (you): Lone Wolf, Sturmgeist, Highland Falconer and Murder of Crows took the Necromancer to 0 life and cleared its Skeletons. In turn 33, Sturmgeist attacked Siege Giant instead of the Necromancer. I can't tell from the log whether Sturmgeist could reach the Necromancer. If it could, that was the winning blow a turn early.\n\nFor you: before attacking sites or units, check the attack's cost against your life total. At 0 life you could not afford to leave your sites open. Keep a ranged unit alive as a blocker, and once the enemy Avatar is at 0, put every available attacker on it.\n\nFor the bot:\n- It attacked sites for 19 turns instead of finishing your Avatar at 0 life.\n- In turn 34 it cast Gift of the Serpent on its own Siege Giant, and the log shows the Giant dying from it. The log attributes the death to Sturmgeist, which looks odd, but it is not clearly a simulator rules error.\n- It left its Avatar at death's door at the front, where Lone Wolf could reach it.\n\nThe engine's first moves on turns 30, 32 and 34 matched what the Computer played, so those turns were not clear mistakes.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796075506368,
