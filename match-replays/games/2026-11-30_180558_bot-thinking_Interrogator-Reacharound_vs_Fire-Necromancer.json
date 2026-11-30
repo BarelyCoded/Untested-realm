@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T18:12:16.443Z",
+ "savedAt": "2026-11-30T18:12:33.722Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
@@ -541,6 +541,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by tempo. The Computer's Necromancer made a free Skeleton nearly every turn, while you trade one card for one and fell behind on board. Its minion power went from 3 to 14 and yours never got above 3.\n\nKey moments:\n- Turns 1-5: You mulliganed 3 and cast no spell until turn 5, while the Computer had a Skeleton on turn 2 and War Horse on turn 4. This is the first big swing (+122 over turns 2-3). The log doesn't show your hand, so I can't say whether a different keep was available.\n- Turn 7 (your error, probably): Polar Bears attacked War Horse into the Barghest and traded for the Barghest alone. War Horse survived, and the Computer's board was still ahead afterwards (+61). Letting them attack into your minions, as the Nightgaunts did on turn 8, would likely have gone better.\n- Turns 9-10 (your error): Ruler of Thul hit the Necromancer for 3, then was left exposed and died to Kobolds with the Trinket. That was a +255 swing. The report gives no engine alternative here, but a lone 3-power minion in the open looks unprotected.\n- Turn 15: The +1298 swing is only your concession, which scores as 1500. You were at 10 life against 14 with 4 cards in hand, so the game was lost on board, but the engine did not say it was over.\n\nFor you: Keep your minions near your Avatar and your sites so they defend rather than attack alone. Also deal with the Skeleton engine early, since the Computer got one every turn from the Red Desert.\n\nFor the bot: It spent most of its attacks on Pond, Spire and Lighthouse, which is chip damage on sites. It also pushed through a board of 7 minions while you had none. I can't see any clear simulator rules mistakes. Some \"Interrogator takes N damage\" lines on turns 10, 12 and 14 give no source, so I can't check them.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796061958120,
