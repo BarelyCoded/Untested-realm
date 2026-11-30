@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T23:48:21.967Z",
+ "savedAt": "2026-11-30T23:48:37.376Z",
  "codeCommit": "1a75852",
  "finished": true,
  "winner": "You",
@@ -760,6 +760,7 @@
   ],
   "rejected": 0
  },
+ "review": "The human won by pressuring the Computer's Necromancer avatar directly until it hit 0 life on turn 20, then finishing it with a Sissi Marksmen shot on turn 22. The engine score favoured the human all game.\n\nKey moments:\n- Turn 11: the Computer's Clamor of Harpies killed your Vampire Bats on arrival, a clean play that cost you your early evasive attacker. The turn 12 swing was small (+70).\n- Turn 14: your best turn. Polar Bears hit the Necromancer for 3 and Grapple Shot did 3 more (16 to 10). The Computer's Firebolts on turn 13 had killed Highland Falconer, but you ignored the setback and kept going at the avatar.\n- Turns 17-18: Clamor of Harpies hit Wuthering Heights twice for 3 each (you went 16 to 13). On turn 18 you answered with Sissi shots and Jussi Puffins, taking the Necromancer to 5. This was a -148 swing in your favour.\n- Turns 20-22: the Necromancer went to 0 on turn 20. The Computer's turn 21 did nothing to protect it, so one shot ended the game on turn 22. The log doesn't show whether you had lethal available on turn 20, so I can't judge that.\n\nFor you: Polar Bears attacked the Necromancer on turns 12, 16, 18 and 20, and a Skeleton token chump-blocked every time. The Bears did no damage to the avatar those turns. Ranged shots (Sissi, Skirmishers) and Grapple Shot reached it directly. Prioritise those, and hold melee attackers until the token is gone or you have a second attacker. On turn 20 Gibbous Nightgaunts traded with Clamor of Harpies, which was fine, but Phase Assassin moved without attacking.\n\nFor the bot:\n- It kept its avatar in reach of ranged damage and made no attempt to protect it. It was at death's door on turn 21 and still cast Barghest and Torshammar Trinket instead of defending.\n- It wastes mana on Torshammar Trinket (cast twice on turn 13, with pointless pick-up and drop loops, and again on turn 21).\n- The engine re-check agreed with its first move on turns 17, 19 and 21, so there are no clear individual blunders.\n- I saw no rules mistakes in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796081193539,
