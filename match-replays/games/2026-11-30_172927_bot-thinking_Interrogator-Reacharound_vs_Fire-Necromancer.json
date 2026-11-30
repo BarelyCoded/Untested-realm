@@ -1,11 +1,521 @@
 {
- "savedAt": "2026-11-30T17:38:25.788Z",
+ "savedAt": "2026-11-30T17:38:26.212Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
  "turns": 16,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 16,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -125
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -185
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -72
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     1
+    ],
+    "score": -215
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     3,
+     7
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -82
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     10
+    ],
+    "hand": [
+     6,
+     7
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -234
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     16,
+     10
+    ],
+    "hand": [
+     6,
+     6
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     8
+    ],
+    "score": -36
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     16,
+     6
+    ],
+    "hand": [
+     6,
+     6
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     8
+    ],
+    "score": -185
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     10,
+     6
+    ],
+    "hand": [
+     6,
+     7
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     10
+    ],
+    "score": 98
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     10,
+     4
+    ],
+    "hand": [
+     5,
+     7
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     4,
+     10
+    ],
+    "score": -21
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     7,
+     4
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     10
+    ],
+    "score": 200
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     6,
+     4
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     4,
+     10
+    ],
+    "score": 165
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     4
+    ],
+    "hand": [
+     4,
+     7
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     8
+    ],
+    "score": 615
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     4
+    ],
+    "hand": [
+     3,
+     7
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     6,
+     8
+    ],
+    "score": 468
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     4
+    ],
+    "hand": [
+     3,
+     7
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     6,
+     8
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 126,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Active Volcano at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Wuthering Heights at (3,2).",
+     "You casts Sissi Marksmen."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 164,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer loses 2 life (now 6).",
+     "Computer draws a card from their spellbook.",
+     "Màzuj Ifrit moves to c2.",
+     "Màzuj Ifrit attacks Wuthering Heights!",
+     "You loses 4 life (now 12).",
+     "Wuthering Heights is struck for 4.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Computer casts Torshammar Trinket.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Skeleton picks up Torshammar Trinket.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Wuthering Heights!",
+     "You loses 2 life (now 10).",
+     "Wuthering Heights is struck for 2.",
+     "Sissi Marksmen takes 2 damage.",
+     "Sissi Marksmen dies. (killed by Quarrelsome Kobolds)",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You plays River Rapids at (4,2).",
+     "River Rapids: Push a minion along the Rivers.",
+     "No minion rides the Rivers."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": 415,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays Spore Spouts at (2,2).",
+     "Spores drift across the realm — small things may sprout anywhere this turn.",
+     "You casts Renatus Trueblood.",
+     "You loses 1 life (now 6).",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Morgana le Fay moves to c2.",
+     "Computer casts Lava Flow with Morgana le Fay.",
+     "Interrogator takes 4 damage (life 2).",
+     "Quarrelsome Kobolds takes 4 damage.",
+     "Renatus Trueblood takes 4 damage.",
+     "Renatus Trueblood dies.",
+     "Quarrelsome Kobolds dies.",
+     "Clamor of Harpies moves to d2.",
+     "Clamor of Harpies attacks River Rapids!",
+     "You loses 3 life (now 0).",
+     "Interrogator is at death's door!",
+     "River Rapids is struck for 3."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "change": 885,
+    "log": [
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator picks up The Rack.",
+     "Interrogator moves to b1.",
+     "You casts Phase Assassin.",
+     "You casts Highland Falconer.",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Lava Flow with Morgana le Fay.",
+     "Death blow! Interrogator is defeated.",
+     "Phase Assassin takes 4 damage.",
+     "Highland Falconer takes 4 damage.",
+     "Vampire Bats takes 4 damage."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796059767517,
