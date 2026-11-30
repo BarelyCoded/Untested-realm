@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T17:57:11.436Z",
+ "savedAt": "2026-11-30T17:57:33.075Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
@@ -908,6 +908,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by chip damage: Skeleton hits on your sites, Firebolts and the Mobbed Court's life-loss trigger took you from 20 to 0 life by turn 18, so every later turn was played at death's door.\n\nKey moments:\n- Turn 5: you cast The White Death into the Mobbed Court and paid 2 life. On turn 6 Firebolts killed Jussi Puffins and a Skeleton began hitting Spire. Every Skeleton attack on a site costs you life, so you needed to stop them early. That mistake was yours.\n- Turn 15: Man-made Ice Age cost 2 life at 6 life (down to 4). The log shows no visible effect from it. At that life total, spending life for an unclear payoff was very costly, and that was your error.\n- Turn 18: Redcap Powries hit your Pond for 3, which took you from 3 life to 0. Frost Breath on turn 17 killed two Skeletons but left the board open. The Computer then used Firebolts to kill Phase Assassin. You needed blockers or a way to protect the Pond.\n- Turns 24 and 26: Poison Nova killed seven minions and Lava Flow killed four more. You kept adding small minions into those sweepers, and that is what cost you the late game.\n\nFor you: the Necromancer sat at 3 life from turn 21 until the end, and Sissi Marksmen had already shot it down twice. On turn 23 you moved her instead of shooting again, and on turn 27 you did nothing with 5 cards in hand. The log is too thin to say whether lethal was available. Next time, check whether you can finish the Necromancer before you build the board.\n\nFor the bot:\n- It wastes mana on Torshammar Trinket, which flew back to its owner without doing anything on turns 20, 22 and 24.\n- It cast Blaze of Glory at 3 life, paying 2, which left it at 1. It won, but one more damage would have killed it.\n- Possible simulator oddity: on turn 10 \"Rift Valley at (3,3)\" is logged twice, and the Mobbed Court's trigger still fires afterwards. That looks like a bug in how the site on that tile was handled.\n- The engine re-check of turn 20 starts with the same first move as the bot, so I found no clear error there.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796060496141,
