@@ -1,11 +1,913 @@
 {
- "savedAt": "2026-11-30T17:57:10.533Z",
+ "savedAt": "2026-11-30T17:57:11.436Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
  "turns": 28,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 28,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -133
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -193
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": -101
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": -149
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": 22
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -97
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     15,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 101
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     15,
+     14
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -92
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     13,
+     14
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 120
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     13,
+     14
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": 35
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     10,
+     14
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 189
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     10,
+     11
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     6,
+     6
+    ],
+    "score": 34
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     6,
+     11
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     7
+    ],
+    "power": [
+     6,
+     10
+    ],
+    "score": 247
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     4,
+     8
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     6
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": 236
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     2,
+     8
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 425
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     2,
+     8
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     5,
+     7
+    ],
+    "score": 395
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     8
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     2,
+     11
+    ],
+    "score": 731
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     6
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     6
+    ],
+    "power": [
+     8,
+     11
+    ],
+    "score": 529
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     6
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     6
+    ],
+    "power": [
+     8,
+     9
+    ],
+    "score": 461
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     11,
+     7
+    ],
+    "score": 206
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     4,
+     5
+    ],
+    "power": [
+     11,
+     11
+    ],
+    "score": 282
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     14,
+     6
+    ],
+    "score": 113
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": 318
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     1
+    ],
+    "score": 172
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": 395
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": 325
+   },
+   {
+    "turn": 28,
+    "player": 1,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 6,
+    "player": 1,
+    "change": 123,
+    "log": [
+     "— Turn 5: You —",
+     "You draws a card from their spellbook.",
+     "You plays Spire at (4,2).",
+     "You casts The White Death.",
+     "You loses 2 life (now 18).",
+     "The Mobbed Court bays for blood — 2 life lost.",
+     "Jussi Puffins moves to c4.",
+     "— Turn 6: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Arid Desert at (4,3).",
+     "Computer casts Firebolts.",
+     "Jussi Puffins takes 1 damage.",
+     "Jussi Puffins takes 1 damage.",
+     "Jussi Puffins dies. (killed by Necromancer)",
+     "Interrogator takes 1 damage (life 17).",
+     "Redmane Hyena moves to c3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Skeleton moves to d2.",
+     "Skeleton attacks Spire!",
+     "You loses 1 life (now 16).",
+     "Spire is struck for 1."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 127,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "🌋 The land itself is pulled apart — a rift opens at (3,3)!",
+     "Computer plays Rift Valley at (3,3).",
+     "Computer plays Rift Valley at (3,3).",
+     "Computer casts Firebolts.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf dies. (killed by Necromancer)",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton attacks Spire!",
+     "You loses 1 life (now 14).",
+     "Spire is struck for 1.",
+     "Skeleton moves to b2.",
+     "Skeleton attacks Pond!",
+     "You loses 1 life (now 13).",
+     "Pond is struck for 1.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You plays Troll Bridge at (2,1).",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": 202,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Colicky Dragonettes.",
+     "Skeleton attacks Spire!",
+     "You loses 1 life (now 9).",
+     "Spire is struck for 1.",
+     "Skeleton attacks Pond!",
+     "You loses 1 life (now 8).",
+     "Pond is struck for 1.",
+     "Skeleton attacks Troll Bridge!",
+     "You loses 1 life (now 7).",
+     "Troll Bridge is struck for 1.",
+     "Vile Imp moves to d3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Interrogator takes 1 damage (life 6).",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "You plays Pond at (5,2).",
+     "You casts Man-made Ice Age.",
+     "You loses 2 life (now 4).",
+     "The Mobbed Court bays for blood — 2 life lost.",
+     "Phase Assassin attacks Necromancer!"
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "change": 306,
+    "log": [
+     "— Turn 17: You —",
+     "You draws a card from their atlas.",
+     "You plays Babbling Brook at (1,1).",
+     "The Babbling Brook lulls nearby minions into stupor.",
+     "You casts Sissi Marksmen.",
+     "You casts Frost Breath.",
+     "Skeleton takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Phase Assassin takes 1 damage.",
+     "Colicky Dragonettes takes 1 damage.",
+     "Skeleton dies.",
+     "Skeleton dies.",
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redcap Powries.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Firebolts.",
+     "Phase Assassin takes 1 damage.",
+     "Phase Assassin takes 1 damage.",
+     "Phase Assassin takes 1 damage.",
+     "Phase Assassin dies.",
+     "Redcap Powries moves to e2.",
+     "Redcap Powries attacks Pond!"
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "change": -323,
+    "log": [
+     "— Turn 20: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer plays Temple of Moloch at (2,4).",
+     "Skeleton moves to b2.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton picks up Torshammar Trinket.",
+     "Skeleton moves to b3.",
+     "Denied their violence, the Redcap Powries turn on themselves.",
+     "Redcap Powries dies.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 21: You —",
+     "You draws a card from their spellbook.",
+     "You plays Lone Tower at (4,1).",
+     "Lone Tower hums with power: +① this turn.",
+     "Skirmishers of Mu moves to b1.",
+     "Skirmishers of Mu shoots Skeleton.",
+     "Skeleton takes 3 damage.",
+     "Skeleton dies. (killed by Skirmishers of Mu)",
+     "Skirmishers of Mu's quarry slipped away — its attack finds no target.",
+     "Sturmgeist moves to b2.",
+     "Sturmgeist attacks Skeleton!"
+    ]
+   },
+   {
+    "turn": 28,
+    "player": 1,
+    "change": 1105,
+    "log": [
+     "— Turn 27: You —",
+     "You draws a card from their spellbook.",
+     "You draws a card from their atlas.",
+     "— Turn 28: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Blaze of Glory.",
+     "Computer loses 2 life (now 1).",
+     "The Mobbed Court bays for blood — 2 life lost.",
+     "Necromancer charges into a blaze of glory (1 foes)!",
+     "Death blow! Interrogator is defeated.",
+     "Necromancer takes 1 damage (life 0).",
+     "Necromancer is at death's door!"
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 20,
+    "played": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Avatar: tap to PLAY Temple of Moloch at d1",
+     "Skeleton at d2 moves to d3",
+     "ABILITY \"gust\" of Wuthering Heights at c1",
+     "CAST Torshammar Trinket at c1",
+     "Skeleton at c1 PICKS UP Torshammar Trinket",
+     "Skeleton at d1 moves to d2",
+     "END YOUR TURN"
+    ],
+    "engine": "ABILITY \"raise\" of Necromancer at c1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796060496141,
