@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T23:17:10.578Z",
+ "savedAt": "2026-11-30T23:17:30.218Z",
  "codeCommit": "1a75852",
  "finished": true,
  "winner": "You",
@@ -901,6 +901,7 @@
   ],
   "rejected": 0
  },
+ "review": "The Computer pushed you to 0 life by turn 15 mostly by hitting your sites, but you stabilised with Renatus and Phase Assassin, and its Necromancer died on turn 26 after it let its own avatar get exposed.\n\nKey moments\n- Turns 9-15, you erred. Your life went from 18 to 0 through hits on Lone Tower, Troll Bridge and Babbling Brook, not through attacks on the Interrogator. On turn 11 the Computer's Infiltrate stole your Nightgaunts and its Skeleton and War Horse hit Troll Bridge. On turn 15 Siege Giant hit Babbling Brook for 4, then Nightgaunts and War Horse finished the job. Siege Giant was cast on turn 13, and you answered with Phase Assassin on a Wild Fanatic instead of preparing a defence for it. The log is too thin to say exactly what the right defence was.\n- Turn 16-18, the Computer erred. Renatus Trueblood came down and intercepted Redcap Powries, then killed Siege Giant on turn 18. The Computer's turn 17 matched the engine's first move, so I can't call it a clear misplay. It also never finished you while you sat at 0 life.\n- Turn 24, you got close. Renatus took the Necromancer to death's door, but the follow-up Phase Assassin attack was blocked by \"immune to damage this turn\". You took back the Bearserker attack, though the log doesn't show why.\n- Turn 25, the Computer erred. The engine's first move was to raise a Skeleton at c1. The Computer instead moved the Necromancer next to Renatus (the log says b4, the report says d1), and one Skeleton defender couldn't save it on turn 26.\n\nFor you\nProtect your life total before you build your board. From turn 9 you were losing life to attacks on your sites. Keep a defender or an interceptor next to your sites, and kill or block the big attackers when they arrive instead of racing.\n\nFor the bot\n- It casts Torshammar Trinket almost every turn, a cast that does nothing useful each time, and it did this while behind.\n- It ends its turn with its death's-door avatar reachable by Renatus.\n- It could not convert having you at 0 life. It took no lethal line on turns 17-23.\n\nI can't verify the \"immune to damage this turn\" ruling on turn 24 against the rules from this log, so it's worth a check.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796079099280,
