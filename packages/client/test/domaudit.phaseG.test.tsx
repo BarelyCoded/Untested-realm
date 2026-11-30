@@ -15,7 +15,7 @@
 //
 // Path classification (see gsetups.ts + the report):
 //   (a) hand-castable with a board precondition — the bulk. Driven via the hand click.
-//   (c) cast-from-cemetery-only — Second Wind, The Hexham Haunts — driven via the ⚰
+//   (c) cast-from-cemetery-only — Second Wind, The Hexham Haunts — driven via the cemetery pile
 //       cemetery viewer ([data-cast-cemetery]) path proven in Phase C.3.
 //   (b) response-window-only — NONE of the 93 are response-window casts (their scripts
 //       are onCast/genesis, not onUnitAttacked). The (b) DOM path is still exercised and
@@ -40,15 +40,15 @@ afterEach(() => {
   active = null
 })
 
-// cards cast from the cemetery (path c) — driven via the ⚰ viewer, not the hand click.
+// cards cast from the cemetery (path c) — driven via the cemetery viewer, not the hand click.
 const CEMETERY_CARDS = new Set(['Second Wind', 'The Hexham Haunts'])
 
-/** the ⚰ cemetery button in MY PlayerBar (first button containing ⚰). */
+/** the cemetery pile in MY PlayerBar ([data-cempile]) — it replaced the old ⚰ button and
+ *  opens the same cemetery viewer on click. */
 function cemeteryButton(root: HTMLElement): HTMLButtonElement | null {
   const bar = root.querySelector('.playerbar.me')
   if (!bar) return null
-  for (const b of bar.querySelectorAll('button')) if ((b.textContent ?? '').includes('⚰')) return b as HTMLButtonElement
-  return null
+  return bar.querySelector('button[data-cempile]') as HTMLButtonElement | null
 }
 
 /** drive whatever mode/prompt is pending to quiescence (used after a cemetery cast
@@ -89,10 +89,10 @@ function buildBoard(name: string, entry: GSetup): { h: GameHarness; g: GameState
   return { h, g }
 }
 
-/** drive a cemetery-cast card via the ⚰ viewer [data-cast-cemetery] button. */
+/** drive a cemetery-cast card via the cemetery viewer's [data-cast-cemetery] button. */
 function castFromCemeteryDom(h: GameHarness, cardId: string): Finding {
   const cem = cemeteryButton(h.container)
-  if (!cem) return { card: cardId, kind: 'NO_AFFORDANCE', detail: 'no ⚰ cemetery button in PlayerBar', trace: [] }
+  if (!cem) return { card: cardId, kind: 'NO_AFFORDANCE', detail: 'no cemetery pile [data-cempile] in PlayerBar', trace: [] }
   h.click(cem)
   h.rerender()
   const castBtn = h.container.querySelector(`[data-cast-cemetery="${cardId}"]`) as HTMLButtonElement | null

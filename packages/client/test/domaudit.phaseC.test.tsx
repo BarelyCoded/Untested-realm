@@ -810,12 +810,12 @@ function driveToDone(h: GameHarness, budget = 40): { ok: boolean; detail: string
   return { ok: false, detail: 'budget exhausted' }
 }
 
-/** the ⚰ cemetery button in MY PlayerBar (first button containing ⚰). */
+/** the cemetery pile in MY PlayerBar ([data-cempile]) — it replaced the old ⚰ button and
+ *  opens the same cemetery viewer on click. */
 function cemeteryButton(root: HTMLElement): HTMLButtonElement | null {
   const bar = root.querySelector('.playerbar.me')
   if (!bar) return null
-  for (const b of bar.querySelectorAll('button')) if ((b.textContent ?? '').includes('⚰')) return b as HTMLButtonElement
-  return null
+  return bar.querySelector('button[data-cempile]') as HTMLButtonElement | null
 }
 
 /** a board whose player-0 avatar is Avatar of Fire with kindle already used, so fire
@@ -834,7 +834,7 @@ function fireAvatarBoard(): GameState {
 }
 
 describe('C.3 — remaining flows proven through the DOM', () => {
-  it('cemetery cast: a castFromCemetery card casts via the ⚰ viewer [data-cast-cemetery] button', () => {
+  it('cemetery cast: a castFromCemetery card casts via the cemetery viewer [data-cast-cemetery] button', () => {
     const g = board()
     const avatar = g.players[0].avatarUnitId
     const id = handInject(g, 'Ghostfire') // Magic, castFromCemetery, no targets
@@ -845,7 +845,7 @@ describe('C.3 — remaining flows proven through the DOM', () => {
     const h = new GameHarness(g).mount()
     active = h
     const cem = cemeteryButton(h.container)
-    expect(cem, 'the ⚰ cemetery button renders in my PlayerBar').not.toBeNull()
+    expect(cem, 'the cemetery pile [data-cempile] renders in my PlayerBar').not.toBeNull()
     h.click(cem!)
     h.rerender()
     const castBtn = h.container.querySelector(`[data-cast-cemetery="${id}"]`) as HTMLButtonElement | null
