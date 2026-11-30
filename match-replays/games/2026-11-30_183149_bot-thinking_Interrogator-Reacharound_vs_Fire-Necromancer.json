@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T18:55:49.327Z",
+ "savedAt": "2026-11-30T18:55:57.307Z",
  "codeCommit": "8337022",
  "finished": true,
  "winner": "You",
@@ -1123,6 +1123,7 @@
   ],
   "rejected": 0
  },
+ "review": "Decided by: you stabilised at 4 life around turn 14, then Renatus Trueblood's lifegain and attacks on the enemy sites dropped the Computer to 2 life by turn 20. The Computer never found an answer, and you finished it at death's door on turn 36.\n\nKey moments:\n- Turn 9 (your error, and the Computer's best turn): you cast Gibbous Nightgaunts on turn 8 into an open Infiltrate, and the Computer took control of it. The log doesn't show whether you held another play or could have held the Nightgaunts back. The Computer also killed your Phase Assassin with Clamor of Harpies the same turn. The score swung +149.\n- Turns 10-11 (your error): Renatus Trueblood cost you life through Mobbed Court's bay-for-blood effect, and you left Spire at (5,1) open. Saracen Raiders hit it, and the Necromancer's Skeleton hit you, leaving you at 6 life. The score swung +263. Keeping a defender near that site, or delaying the cast, looks better, but the log is thin on what else you held.\n- Turns 14-15 (you): Grapple Shot, two Torshammar Trinkets and Renatus killed Saracen Raiders and Quarrelsome Kobolds. You also traded your Nightgaunts for Barging Barghest, and this swung the score by 369 in your favour.\n- Turn 20 (you): Renatus hit River of Flame for 6, taking the Computer to 2 life. This was the decisive blow.\n\nFor you: you were slow to finish a Computer sitting at 2 life from turn 20, and it was 0 only on turn 34. Count lethal reach each turn. Sissi Marksmen and Jussi Puffins could have been pointed at the Necromancer earlier.\n\nFor the bot: it uses Necromancer's raise and Skeleton moves rather than protecting its own avatar at 2 life. On turn 13 it attacked a site with Saracen Raiders when the engine agreed that was the move, but it left a Mobbed Court that drains its own life, and that cost it 1-2 life repeatedly. Nothing in the log looks like a simulator rules error.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796063509770,
