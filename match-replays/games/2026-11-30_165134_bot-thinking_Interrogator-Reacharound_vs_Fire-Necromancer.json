@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T17:08:03.628Z",
+ "savedAt": "2026-11-30T17:08:22.149Z",
  "codeCommit": "bf93beb",
  "finished": true,
  "winner": "You",
@@ -939,6 +939,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on the Computer's Necromancer. It was taken from 17 life to death's door on turn 23, and you finished it on turn 28 once it walked into reach.\n\nKey moments:\n\nTurn 10: You sent Gibbous Nightgaunts at the Necromancer. Clamor of Harpies defended, and both died. The report counts the turns 9-10 swing at +81 for the Computer. That attack gave up your best flyer for a token-level blocker, so it was your error.\n\nTurn 20-21: You attacked with everything, left Bearserker, Nightgaunts and Sturmgeist wounded and in range, and Poison Nova wiped them out. The engine would also have cast Poison Nova, so the Computer played correctly. The nova also cost its own Necromancer 3 life. Wounded 1-toughness units were exposed to a sweeper, which was your error.\n\nTurn 23: At 2 life the Necromancer attacked Sissi Marksmen, took 2 damage and dropped to 0 life, death's door. Nothing forced the attack, so this was a Computer error.\n\nTurn 27: The Computer moved the Necromancer to c3 and cast the Trinket. The engine's choice for that turn was to send only Slobbermaw at the site. Your Polar Bears then reached the Necromancer and Frost Breath ended the game. This was a Computer error.\n\nFor you: From turn 24 to 28 the Necromancer sat at 0 life and you did not kill it. On turn 24 you added Polar Bears and Lone Wolf. On turn 26 Atlantean Fate drowned your own Lone Wolf along with the skeletons. The log doesn't show whether a lethal strike was available earlier. Next time, check whether a ranged or airborne hit can reach the avatar before spending the turn on development or a sweeper.\n\nFor the bot: It treats its avatar as an ordinary fighter. It attacked at 2 life and then walked into range at 0. It also keeps sending Skeletons at your sites for 1 damage a turn while you stabilize. I saw no clear simulator rules errors.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796057494678,
