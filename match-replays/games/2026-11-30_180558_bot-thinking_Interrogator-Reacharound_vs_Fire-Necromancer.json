@@ -1,11 +1,546 @@
 {
- "savedAt": "2026-11-30T18:12:16.020Z",
+ "savedAt": "2026-11-30T18:12:16.443Z",
  "codeCommit": "98b50af",
  "finished": true,
  "winner": "Computer",
  "turns": 15,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 15,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -133
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -189
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -140
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -207
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": -23
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -125
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 38
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     14
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -143
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     15,
+     14
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 112
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     15,
+     14
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": 112
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     14
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     10
+    ],
+    "score": 284
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     14
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     10
+    ],
+    "score": 202
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     10,
+     14
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     0,
+     7
+    ],
+    "power": [
+     0,
+     14
+    ],
+    "score": 419
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     10,
+     14
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     7
+    ],
+    "power": [
+     0,
+     14
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 122,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Red Desert at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays River Rapids at (4,1)."
+    ]
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "change": 117,
+    "log": [
+     "— Turn 5: You —",
+     "You draws a card from their atlas.",
+     "You plays Pond at (3,2).",
+     "You casts Polar Bears.",
+     "— Turn 6: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Rift Valley at (2,3).",
+     "Computer casts Barging Barghest.",
+     "Skeleton moves to c4."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": 61,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their spellbook.",
+     "You plays Spire at (2,1).",
+     "You casts Gibbous Nightgaunts.",
+     "Polar Bears moves to c3.",
+     "Polar Bears attacks War Horse!",
+     "Barging Barghest defends!",
+     "Barging Barghest takes 3 damage.",
+     "Polar Bears takes 3 damage.",
+     "Polar Bears takes 2 damage.",
+     "Barging Barghest dies. (killed by Polar Bears)",
+     "Polar Bears dies. (killed by Barging Barghest and War Horse)",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays River of Blood at (2,2).",
+     "Computer casts Colicky Dragonettes.",
+     "War Horse moves to c2.",
+     "War Horse attacks Pond!",
+     "Gibbous Nightgaunts defends!",
+     "Gibbous Nightgaunts takes 2 damage.",
+     "War Horse takes 3 damage.",
+     "War Horse dies. (killed by Gibbous Nightgaunts)",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 255,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Colicky Dragonettes moves to b1.",
+     "Colicky Dragonettes attacks Spire!",
+     "You loses 3 life (now 17).",
+     "Spire is struck for 3.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Pond!",
+     "You loses 1 life (now 16).",
+     "Pond is struck for 1.",
+     "Computer casts Torshammar Trinket.",
+     "Quarrelsome Kobolds picks up Torshammar Trinket.",
+     "Interrogator takes 1 damage (life 15).",
+     "Ruler of Thul takes 3 damage.",
+     "Ruler of Thul dies. (killed by Quarrelsome Kobolds)",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You plays Lighthouse at (4,2).",
+     "You casts Acid Rain.",
+     "You casts Jussi Puffins."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": 90,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Red Desert at (2,4).",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Computer casts Colicky Dragonettes.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Colicky Dragonettes moves to c1.",
+     "Quarrelsome Kobolds moves to c2.",
+     "Interrogator takes 1 damage (life 14).",
+     "Jussi Puffins takes 2 damage.",
+     "Jussi Puffins dies. (killed by Quarrelsome Kobolds)",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "You casts Vampire Bats.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": 1298,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Redcap Powries.",
+     "Colicky Dragonettes moves to c3.",
+     "Redcap Powries moves to c2.",
+     "Redcap Powries attacks Pond!",
+     "Vampire Bats defends!",
+     "You gains 2 life (now 16).",
+     "Vampire Bats takes 3 damage.",
+     "Redcap Powries takes 2 damage.",
+     "Vampire Bats dies. (killed by Redcap Powries)",
+     "Quarrelsome Kobolds attacks Pond!",
+     "You loses 2 life (now 14).",
+     "Pond is struck for 2.",
+     "Skeleton moves to c1.",
+     "Skeleton attacks Lighthouse!",
+     "You loses 1 life (now 13).",
+     "Lighthouse is struck for 1.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Interrogator takes 1 damage (life 12).",
+     "Interrogator takes 2 damage (life 10).",
+     "— Turn 15: You —"
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796061958120,
