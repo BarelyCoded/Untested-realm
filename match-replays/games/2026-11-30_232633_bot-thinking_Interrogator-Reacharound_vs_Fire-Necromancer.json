@@ -1,11 +1,765 @@
 {
- "savedAt": "2026-11-30T23:48:20.248Z",
+ "savedAt": "2026-11-30T23:48:21.967Z",
  "codeCommit": "1a75852",
  "finished": true,
  "winner": "You",
  "turns": 22,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 22,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -135
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     1
+    ],
+    "score": -232
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     1
+    ],
+    "score": -163
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     1
+    ],
+    "score": -228
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     3,
+     4
+    ],
+    "score": -121
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     18
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -221
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     18
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": -112
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -220
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": -131
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     9,
+     2
+    ],
+    "score": -275
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     7,
+     6
+    ],
+    "score": -104
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     7,
+     5
+    ],
+    "score": -205
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     19,
+     16
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -169
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     19,
+     10
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     8,
+     5
+    ],
+    "score": -290
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     10
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     5
+    ],
+    "power": [
+     8,
+     9
+    ],
+    "score": -121
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     10
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     13,
+     5
+    ],
+    "score": -268
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     13,
+     10
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     13,
+     9
+    ],
+    "score": -159
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     13,
+     5
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     7,
+     3
+    ],
+    "power": [
+     18,
+     5
+    ],
+    "score": -416
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     13,
+     5
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     7,
+     6
+    ],
+    "power": [
+     18,
+     9
+    ],
+    "score": -413
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     13,
+     0
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     15,
+     2
+    ],
+    "score": -924
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     13,
+     0
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     6,
+     4
+    ],
+    "power": [
+     15,
+     6
+    ],
+    "score": -840
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     13,
+     0
+    ],
+    "hand": [
+     7,
+     4
+    ],
+    "units": [
+     6,
+     4
+    ],
+    "power": [
+     15,
+     6
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 12,
+    "player": 0,
+    "change": 70,
+    "log": [
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Red Desert at (4,3).",
+     "Computer casts Clamor of Harpies.",
+     "Vampire Bats takes 3 damage.",
+     "Vampire Bats dies. (killed by Clamor of Harpies)",
+     "Skeleton moves to c3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "— Turn 12: You —",
+     "You draws a card from their spellbook.",
+     "You casts Toolbox.",
+     "Polar Bears drops Toolbox.",
+     "Interrogator picks up Toolbox.",
+     "You casts Torshammar Trinket.",
+     "Polar Bears moves to c4.",
+     "Polar Bears attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 4 damage.",
+     "Polar Bears takes 1 damage.",
+     "Skeleton dies. (killed by Polar Bears)",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "change": -85,
+    "log": [
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Firebolts.",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies. (killed by Necromancer)",
+     "Highland Falconer takes 1 damage.",
+     "Highland Falconer dies.",
+     "Interrogator takes 1 damage (life 19).",
+     "Clamor of Harpies moves to c3.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "Computer casts Torshammar Trinket.",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton moves to c4.",
+     "Skeleton picks up Torshammar Trinket.",
+     "Skeleton drops Torshammar Trinket.",
+     "Skeleton picks up Torshammar Trinket.",
+     "Skeleton drops Torshammar Trinket.",
+     "Necromancer picks up Torshammar Trinket.",
+     "The Torshammar Trinket flies back to its owner.",
+     "The Torshammar Trinket flies back to its owner."
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "change": -148,
+    "log": [
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Gift of the Serpent.",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Colicky Dragonettes.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "Clamor of Harpies attacks Wuthering Heights!",
+     "You loses 3 life (now 13).",
+     "Wuthering Heights is struck for 3.",
+     "Computer draws a card from their atlas.",
+     "Skeleton moves to a4.",
+     "Skeleton moves to c4.",
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "Polar Bears attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Polar Bears takes 1 damage.",
+     "Skeleton dies. (killed by Polar Bears)",
+     "Skirmishers of Mu shoots Colicky Dragonettes.",
+     "Colicky Dragonettes takes 3 damage."
+    ]
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "change": -508,
+    "log": [
+     "— Turn 19: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Wild Fanatic.",
+     "Computer plays River of Flame at (1,3).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "Skeleton moves to c3.",
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "Gibbous Nightgaunts moves to b2.",
+     "Gibbous Nightgaunts attacks Clamor of Harpies!",
+     "Clamor of Harpies takes 3 damage.",
+     "Gibbous Nightgaunts takes 3 damage.",
+     "Clamor of Harpies dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts dies. (killed by Clamor of Harpies)",
+     "Phase Assassin moves to b2.",
+     "Skirmishers of Mu moves to d3.",
+     "Skirmishers of Mu shoots Skeleton.",
+     "Skeleton takes 3 damage.",
+     "Skeleton dies. (killed by Skirmishers of Mu)"
+    ]
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "change": -576,
+    "log": [
+     "— Turn 21: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Barging Barghest.",
+     "Computer draws a card from their atlas.",
+     "Skeleton moves to b3.",
+     "Computer casts Torshammar Trinket.",
+     "Barging Barghest picks up Torshammar Trinket.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to b4.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 22: You —",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Necromancer.",
+     "Death blow! Necromancer is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 17,
+    "played": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "CAST Gift of the Serpent targeting Skeleton at d1",
+     "CAST Colicky Dragonettes at b2",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "Clamor of Harpies at d3 stays and ATTACKS THE SITE there {may be defended by: Jussi Puffins (2)}",
+     "Avatar: tap to DRAW a site from the atlas",
+     "Skeleton at d1 moves to e1",
+     "Skeleton at c2 moves to c1",
+     "END YOUR TURN"
+    ],
+    "engine": "ABILITY \"raise\" of Necromancer at c1",
+    "same": true
+   },
+   {
+    "turn": 19,
+    "played": [
+     "CAST Wild Fanatic at d1",
+     "Avatar: tap to PLAY River of Flame at e2",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "Skeleton at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Wild Fanatic at d1",
+    "same": true
+   },
+   {
+    "turn": 21,
+    "played": [
+     "CAST Barging Barghest at c1",
+     "Avatar: tap to DRAW a site from the atlas",
+     "Skeleton at e2 moves to d2",
+     "CAST Torshammar Trinket at c1",
+     "Barging Barghest at c1 PICKS UP Torshammar Trinket",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Skeleton at e1 moves to d1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Barging Barghest at c1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796081193539,
