@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-11-30T16:33:35.046Z",
+ "savedAt": "2026-11-30T16:33:57.289Z",
  "codeCommit": "bf93beb",
  "finished": true,
  "winner": "Computer",
@@ -733,6 +733,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided on turns 10-16, when the Computer's stream of Skeletons and small minions kept hitting your sites, and through them your life, while you stopped developing the board.\n\nKey moments:\n\nTurn 10-11 (your error, probably): Lone Wolf died to Kobolds plus Torshammar Trinket, and on turn 11 you only played Accursed Desert with 4 cards in hand. The engine rated the next two turns +237 for the Computer. The log doesn't show your hand, so I can't say whether you had a castable minion. If you did, putting a body on the board then was clearly better.\n\nTurn 13 (your error): Lightning Bolt killed a Clamor of Harpies, but the Kobolds and Skeleton stayed alive. The Computer recast Clamor next turn and took you from 13 to 7. The Bolt was a poor trade for a recastable card while the real damage dealers survived.\n\nTurn 15 (mixed): You spent Saracen Raiders and Snapjaw Raptor to trade one-for-one with Clamor and Kobolds, but at 7 life you left yourself no blockers. Turn 16 then added Firebolts and a Skeleton hit, which took you to 2.\n\nTurn 21-22 (your error): At 0 life you moved Interrogator to b1. The Computer's Wuthering Heights flew a Skeleton there for the kill. I can't tell from the log why you moved. Keeping the avatar out of reach of the flight site was the safer option.\n\nFor you: once you're below about 10 life, protect your life total first. Keep a blocker back and put your removal on the minions that actually hit you, instead of trading your only attackers evenly.\n\nFor the bot: it exposed its Necromancer to Lone Wolf on turns 7 and 9 and lost 6 life. It also cast Siege Giant and Colicky Dragonettes into immediate answers. I saw no clear rules mistakes. The Mobbed Court \"2 life lost\" message on turn 21 doesn't say whose life dropped, so that one is worth checking.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796055615985,
