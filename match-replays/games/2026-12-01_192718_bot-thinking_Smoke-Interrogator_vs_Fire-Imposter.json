@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T19:33:51.913Z",
+ "savedAt": "2026-12-01T19:34:11.689Z",
  "codeCommit": "22eac7a",
  "finished": true,
  "winner": "You",
@@ -645,6 +645,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turns 12 to 18, when you went after the Computer's Avatar and it never stabilised at 10 life or below.\n\nKey moments:\n- Turn 11 (Computer): it was at its peak (+90 in score) with The Inquisition banishing Hotwheel. The engine agrees with its first move, so this was not an error. It was simply its best moment.\n- Turn 12 (You): this was your best turn. Meat Hook pulled the Imposter in, the Interrogator attacked, and the Hyena's swell took the Computer from 15 life to 10. The score swung 205 points your way. The weak point is that the Kobolds and Hyena both died to Poison Nova next turn, so you put two small bodies into a sweeper.\n- Turn 15 (Computer): the engine would have put Active Volcano at b2, not e2. It also sent the Dragonettes at your site while its Avatar sat at 6 life. The log is too thin to say how much this mattered.\n- Turns 16 to 18 (both): you took the Imposter to 0 life with the Hyena and Raiders. On turn 17 the Computer moved its Avatar to b1 while at death's door, and on turn 18 the Raiders attacked it there. Its Dragonettes blocked, but the death blow still landed. That move put its Avatar within reach and decided the game.\n\nFor you: keep a minion or two back when the Computer holds mana for Poison Nova. On turn 12 you could have attacked with the Interrogator and Meat Hook first, then held the Hyena until the sweeper was spent.\n\nFor the bot: it left its Avatar exposed at low life. It spent its turn 15 on an attack at a site instead of defending. It also recast the Dragonettes as a lone blocker rather than protecting the Avatar.\n\nPossible simulator oddities, which I can't confirm from the log:\n- Poison Nova deaths are credited as \"killed by Imposter\".\n- Gargantula's death to Zap! is credited to the Interrogator.\n- Whirling Blades reports the Imposter as immune to damage that turn.\n\nThese look like attribution quirks, but they are worth checking.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796153238849,
