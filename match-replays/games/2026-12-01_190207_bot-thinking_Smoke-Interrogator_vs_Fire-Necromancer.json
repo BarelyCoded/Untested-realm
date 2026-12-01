@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T19:13:56.172Z",
+ "savedAt": "2026-12-01T19:14:12.870Z",
  "codeCommit": "22eac7a",
  "finished": true,
  "winner": "You",
@@ -737,6 +737,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won a race. Sissi Marksmen chipped the Necromancer every turn, Poison Nova cleared the board on T19, and Sinterfee landed the death blow on T21 after the Computer left its avatar at 0 life.\n\nKey moments:\n\nTurn 13-14 (your error): You cast Morgana le Fay, then played City of Glass, which made her lose Stealth. Firebolts killed her on T14, and the Redcap Powries and Gyre Hippogriffs she was holding were discarded. That was about +163 for the Computer. The log doesn't show whether you had a safer play, but keeping Stealth or waiting until Firebolts was less likely would have kept two cards in your hand.\n\nTurn 16-17: The Computer's Siege Giant and hurled Skeleton were fine, and the engine agrees with its first move. Your T17 answer, Sinterfee, Kobolds and a Marksmen shot, took the Necromancer from 7 to 4 and swung things about 287 back to you.\n\nTurn 18 (Computer): It attacked sites with Skeleton, Redcap Powries and War Horse, taking you from 11 to 6. It also traded Siege Giant for your Hyena, while its own avatar sat at 4 life. The engine preferred Lava Flow. With its avatar that low, holding blockers back looks wiser.\n\nTurn 19-21: Poison Nova killed three of its minions. Kobolds and Sinterfee then put the Necromancer at death's door (0 life, not dead). The Computer did nothing to protect it, and Infiltrate plus Sinterfee finished the job on T21. This was a good sequence by you.\n\nFor you: your life fell from 15 to 6 over T14-T18 while you spent cards on Morgana. Before committing a key minion, count the opponent's reach and keep a blocker or defender back so you aren't racing at low life.\n\nFor the bot: it ignores its own avatar's safety. It stayed at 4 life, then at 0, with Sinterfee next to it, and kept attacking sites. It also left its Marksmen (taken by Infiltrate) exposed to a counterattack. One log oddity: on T18 \"Sissi Marksmen attacks Sissi Marksmen\" shows two Marksmen dying with a \"returns to its owner\" message. That is hard to read and worth checking as a possible simulator quirk.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796151727897,
