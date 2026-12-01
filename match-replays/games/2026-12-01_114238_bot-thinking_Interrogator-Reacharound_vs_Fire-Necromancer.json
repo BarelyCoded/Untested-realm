@@ -1,11 +1,561 @@
 {
- "savedAt": "2026-12-01T11:52:16.586Z",
+ "savedAt": "2026-12-01T11:52:17.016Z",
  "codeCommit": "6be1f57",
  "finished": true,
  "winner": "Computer",
  "turns": 17,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 17,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     19,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     1
+    ],
+    "score": -185
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     19,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     1,
+     3
+    ],
+    "score": -101
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     19,
+     16
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -206
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     18,
+     16
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": -51
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     16
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -118
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 42
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -101
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     13,
+     14
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": 30
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     13,
+     11
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -83
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     7,
+     11
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": 210
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     7,
+     11
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     9,
+     6
+    ],
+    "score": 77
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     1,
+     10
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     10
+    ],
+    "score": 485
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     1,
+     7
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     6
+    ],
+    "score": 383
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     7
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 709
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     7
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": 526
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     0,
+     7
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 93,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their spellbook.",
+     "You plays Wuthering Heights at (2,2).",
+     "You casts Polar Bears.",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Arid Desert at (2,4).",
+     "Computer casts Firebolts.",
+     "Interrogator takes 1 damage (life 17).",
+     "Interrogator takes 1 damage (life 16).",
+     "Interrogator takes 1 damage (life 15).",
+     "Computer casts Gift of the Serpent.",
+     "Computer draws a card from their spellbook.",
+     "Interrogator takes 1 damage (life 14)."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "change": 180,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their atlas.",
+     "You plays Pond at (4,1).",
+     "You casts Toolbox.",
+     "Interrogator picks up Toolbox.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Grapple Shot.",
+     "Colicky Dragonettes takes 3 damage.",
+     "Colicky Dragonettes dies. (killed by Lone Wolf)",
+     "Lone Wolf loses Stealth.",
+     "Lone Wolf attacks Necromancer!",
+     "Necromancer takes 3 damage (life 11).",
+     "Lone Wolf takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "Polar Bears moves to c4.",
+     "Polar Bears attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Polar Bears takes 1 damage.",
+     "Skeleton dies. (killed by Polar Bears)",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Morgana le Fay moves to b2.",
+     "Morgana le Fay attacks Wuthering Heights!"
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "change": 306,
+    "log": [
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Morgana le Fay attacks Wuthering Heights!",
+     "You loses 3 life (now 4).",
+     "Wuthering Heights is struck for 3.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Infiltrate.",
+     "Computer loses 1 life (now 10).",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "Computer gains control of Phase Assassin!",
+     "Saracen Raiders moves to c1.",
+     "Saracen Raiders attacks Interrogator!",
+     "Interrogator takes 3 damage (life 1).",
+     "Saracen Raiders takes 1 damage.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 14: You —",
+     "You draws a card from their spellbook.",
+     "You casts Scatter.",
+     "Morgana le Fay pays the troll's toll.",
+     "Polar Bears attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Polar Bears takes 1 damage."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": 791,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "Lone Wolf moves to c3.",
+     "Lone Wolf attacks Quarrelsome Kobolds!",
+     "Quarrelsome Kobolds takes 3 damage.",
+     "Lone Wolf takes 2 damage.",
+     "Quarrelsome Kobolds dies. (killed by Lone Wolf)",
+     "Interrogator moves to c2.",
+     "You casts Gibbous Nightgaunts.",
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Rift Valley at (1,3).",
+     "Computer casts War Horse.",
+     "War Horse moves to c3.",
+     "War Horse attacks Lone Wolf!",
+     "Lone Wolf takes 2 damage.",
+     "War Horse takes 3 damage.",
+     "War Horse dies. (killed by Lone Wolf)",
+     "Computer casts Firebolts.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf dies. (killed by Necromancer)",
+     "Death blow! Interrogator is defeated."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796125358701,
