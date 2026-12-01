@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T22:46:09.079Z",
+ "savedAt": "2026-12-01T22:46:27.071Z",
  "codeCommit": "2361d59",
  "finished": true,
  "winner": "Computer",
@@ -583,6 +583,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won by flooding the board with cheap minions (Skeletons, Redcap Powries, Saracen Raiders, Morgana) and hitting your undefended sites. You went from 20 life to 0 by turn 15 while fielding only 1-2 minions to its 4-9.\n\nKey moments:\n- Turns 4-6 (you): Gnome Hollows took 3 damage from a Skeleton and War Horse with nothing defending it. You played a site on turn 4 and nothing on turn 6 except Root Spider. Your board never caught up.\n- Turn 10 (you): you drew two cards and played nothing, with six cards in hand and three sites. The report doesn't show what the engine would have played, but a skipped turn at that point is costly.\n- Turn 14 (you): at 8 life you attacked with Root Spider into War Horse. It killed only a Skeleton token and left your sites undefended. The score jumped +535 over turns 14-15. On turn 15, three attackers (Redcap, Morgana, Raiders) each hit for 3, taking you from 8 to 0. Keeping Root Spider and the Blink and Gift of the Wolf mana back as defenders was likely better, though the report doesn't show the engine's choice.\n- Turn 16 (you): at 0 life you cast Paladins of Bazia and Tithe, and Firebolts finished you on turn 17. I can't judge from the log whether any line survived by then.\n\nFor you: once the opponent has more minions than you, stop spending turns on land alone or on attacks. Cast creatures first and keep them home to block, since every unblocked hit on a site came straight off your life.\n\nFor the bot: it plays simply but effectively. It sacrifices Sinkhole to destroy a site, keeps summoning Skeletons with the Necromancer, and keeps attacking sites to drain life. Small inefficiencies appear in the log: its own Firebolts killed its War Horse, and Colicky Dragonettes damaged its own Redcap Powries. I see nothing in the log that looks like a simulator rules error. The take-back on turn 14 was an explicit undo.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796164734281,
