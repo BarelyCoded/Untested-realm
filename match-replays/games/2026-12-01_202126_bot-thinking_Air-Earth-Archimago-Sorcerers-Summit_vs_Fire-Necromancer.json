@@ -1,11 +1,1088 @@
 {
- "savedAt": "2026-12-01T20:44:45.951Z",
+ "savedAt": "2026-12-01T20:44:47.695Z",
  "codeCommit": "68385c2",
  "finished": true,
  "winner": "You",
  "turns": 34,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 34,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -199
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -103
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -179
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 32
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -69
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 132
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -3
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 209
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 166
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     11,
+     20
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 342
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     11,
+     20
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": 207
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     7,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 462
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     7,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 263
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     5,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     7
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 465
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 146
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     10,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     8
+    ],
+    "score": 252
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     10,
+     14
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 130
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     8,
+     14
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 235
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     9,
+     12
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": 121
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     6,
+     12
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": 299
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     7,
+     11
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": 247
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     7,
+     11
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": 247
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     8,
+     11
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     6,
+     1
+    ],
+    "score": 3
+   },
+   {
+    "turn": 25,
+    "player": 1,
+    "sites": [
+     9,
+     7
+    ],
+    "life": [
+     6,
+     11
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": 236
+   },
+   {
+    "turn": 26,
+    "player": 0,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     10,
+     8
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     10,
+     4
+    ],
+    "score": -56
+   },
+   {
+    "turn": 27,
+    "player": 1,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     4,
+     8
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     8,
+     3
+    ],
+    "score": 245
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "sites": [
+     10,
+     7
+    ],
+    "life": [
+     3,
+     3
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": 6
+   },
+   {
+    "turn": 29,
+    "player": 1,
+    "sites": [
+     10,
+     8
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": 340
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "sites": [
+     11,
+     8
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": 297
+   },
+   {
+    "turn": 31,
+    "player": 1,
+    "sites": [
+     11,
+     6
+    ],
+    "life": [
+     0,
+     3
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 499
+   },
+   {
+    "turn": 32,
+    "player": 0,
+    "sites": [
+     11,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     1
+    ],
+    "score": 94
+   },
+   {
+    "turn": 33,
+    "player": 1,
+    "sites": [
+     11,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 274
+   },
+   {
+    "turn": 34,
+    "player": 0,
+    "sites": [
+     11,
+     6
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 10,
+    "player": 0,
+    "change": 169,
+    "log": [
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to c2.",
+     "Redcap Powries attacks Fields of Phyxis!",
+     "You loses 3 life (now 14).",
+     "Fields of Phyxis is struck for 3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 10: You —",
+     "You draws a card from their atlas.",
+     "You plays Shallow Grave at (4,2).",
+     "You mills 2 from their spellbook.",
+     "You casts Order of the White Wing."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": -213,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their atlas.",
+     "You plays Shallow Grave at (5,1).",
+     "You mills 2 from their spellbook.",
+     "You casts Divine Healing.",
+     "You gains 7 life (now 12).",
+     "You casts Lightning Bolt.",
+     "Clamor of Harpies takes 3 damage.",
+     "Clamor of Harpies dies. (killed by Archimago)",
+     "Order of the White Wing moves to c3.",
+     "Order of the White Wing attacks Wild Fanatic!",
+     "Wild Fanatic takes 3 damage.",
+     "Order of the White Wing takes 2 damage.",
+     "Wild Fanatic dies. (killed by Order of the White Wing)",
+     "You casts Common Sense.",
+     "You reveals Research and puts it into their hand.",
+     "You casts Research.",
+     "You draws 2 cards from their spellbook.",
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Clamor of Harpies.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Fields of Phyxis!",
+     "You loses 1 life (now 11)."
+    ]
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "change": -244,
+    "log": [
+     "— Turn 23: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Skeleton moves to d2.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to c3.",
+     "Computer plays Arid Desert at (1,3).",
+     "Skeleton takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Skeleton dies.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "Computer casts Toolbox.",
+     "Skeleton picks up Toolbox.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "Computer casts Gift of the Serpent with Skeleton.",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Toolbox.",
+     "Necromancer picks up Toolbox.",
+     "— Turn 24: You —",
+     "You draws a card from their spellbook.",
+     "You casts Gargantula.",
+     "Skeleton takes 1 damage."
+    ]
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "change": 291,
+    "log": [
+     "— Turn 29: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Slobbermaw.",
+     "Skeleton dies.",
+     "Computer casts Blaze of Glory.",
+     "Slobbermaw charges into a blaze of glory (3 foes)!",
+     "Archimago takes 4 damage (life 0).",
+     "Archimago is at death's door!",
+     "Archimago flees to the Sanctuary and is warded.",
+     "Slobbermaw takes 1 damage.",
+     "Gargantula takes 4 damage.",
+     "Slobbermaw takes 4 damage.",
+     "Gargantula dies. (killed by Slobbermaw)",
+     "Paladins of Bazia takes 4 damage.",
+     "Slobbermaw takes 4 damage.",
+     "Paladins of Bazia dies. (killed by Slobbermaw)",
+     "Slobbermaw dies.",
+     "Computer plays Sinkhole at (1,4).",
+     "— Turn 30: You —",
+     "You draws a card from their spellbook.",
+     "You casts Order of the White Wing.",
+     "You plays Fields of Phyxis at (5,3)."
+    ]
+   },
+   {
+    "turn": 32,
+    "player": 0,
+    "change": -203,
+    "log": [
+     "— Turn 31: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Siege Giant.",
+     "Necromancer moves to b4.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Sinkhole: Sacrifice → Destroy a nearby site.",
+     "Arid Desert is destroyed and reduced to rubble.",
+     "Sinkhole is destroyed and reduced to rubble.",
+     "The ground gives way with a roar.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "— Turn 32: You —",
+     "You draws a card from their spellbook.",
+     "You casts Cave-In.",
+     "The earth swallows everything!",
+     "Siege Giant dies. (killed by Archimago)",
+     "Order of the White Wing moves to c3.",
+     "Order of the White Wing attacks Court of Equity!",
+     "Computer loses 3 life (now 0).",
+     "Necromancer is at death's door!",
+     "Court of Equity is struck for 3.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 34,
+    "player": 0,
+    "change": -1594,
+    "log": [
+     "— Turn 33: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Clamor of Harpies.",
+     "Skeleton moves to c3.",
+     "Necromancer moves to a4.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "— Turn 34: You —",
+     "You draws a card from their spellbook.",
+     "You casts Toolbox.",
+     "Archimago picks up Toolbox.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Zap!.",
+     "Death blow! Necromancer is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 15,
+    "played": [
+     "Skeleton at c2 moves to c3 and ATTACKS THE SITE there {no defender in reach}",
+     "Avatar: tap to PLAY Arid Desert at b2",
+     "CAST Clamor of Harpies at c2",
+     "Skeleton at c2 moves to c3 and ATTACKS THE SITE there {no defender in reach}",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "ABILITY \"gust\" of Wuthering Heights at d1",
+     "Wild Fanatic at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Arid Desert at b2",
+    "same": false
+   },
+   {
+    "turn": 23,
+    "played": [
+     "Skeleton at b2 moves to b3",
+     "ABILITY \"raise\" of Necromancer at d2",
+     "Skeleton at c1 moves to c2",
+     "Avatar: tap to PLAY Arid Desert at e2",
+     "ABILITY \"gust\" of Wuthering Heights at d1",
+     "CAST Toolbox at c2",
+     "Skeleton at c2 PICKS UP Toolbox",
+     "ABILITY \"rummage\" of Toolbox",
+     "CAST Toolbox at d2",
+     "Necromancer at d2 PICKS UP Toolbox",
+     "END YOUR TURN"
+    ],
+    "engine": "Skeleton at b2 moves to b3 and ATTACKS THE SITE there {no defender in reach}",
+    "same": false
+   },
+   {
+    "turn": 33,
+    "played": [
+     "CAST Clamor of Harpies at b2",
+     "Skeleton at b2 moves to c2",
+     "Necromancer at d1 moves to e1",
+     "ABILITY \"raise\" of Necromancer at e1",
+     "ABILITY \"gust\" of Wuthering Heights at d1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Clamor of Harpies at b2",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796156486065,
