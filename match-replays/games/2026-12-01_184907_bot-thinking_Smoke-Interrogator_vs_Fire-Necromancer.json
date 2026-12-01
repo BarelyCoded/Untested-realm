@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T18:59:26.124Z",
+ "savedAt": "2026-12-01T18:59:45.056Z",
  "codeCommit": "22eac7a",
  "finished": true,
  "winner": "Computer",
@@ -616,6 +616,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won a damage race: from turn 7 it kept chipping your life through attacks on Wuthering Heights and Fields of Phyxis, while your trades left you with no board to stop it.\n\nKey moments:\n- Turn 6 (you): Redcap Powries attacked into Màzuj Ifrit, then Quarrelsome Kobolds finished the Ifrit. That cost you two minions for one. The Computer's new Redcap Powries killed the Kobolds on turn 7, and the score swung by 246. The report doesn't show what the engine preferred, so I can't name a better line.\n- Turn 12 (you): The log shows you took back Poison Nova and Meat Hook, then sent Monstrous Lion into Quarrelsome Kobolds. Clamor of Harpies defended and the Lion died in the trade. On turn 14 Poison Nova killed a Skeleton, the Kobolds and a Wild Fanatic at once. Casting it earlier might have saved life, though I can't see your mana or hand.\n- Turn 13 (Computer): Two Wild Fanatics plus the Skeleton and Kobolds took you from 10 to 3. Sir Lamorak blocked only one attacker.\n- Turns 14 and 16 (you): At 3 life, Sir Lamorak went to attack Active Volcano for 4 and the Computer fell to 10. That did not threaten lethal. It left you open, and Redcap Powries took you to 0 on turn 15. On turn 16 you sent Lamorak at the Necromancer again, and Saracen Raiders killed you.\n\nFor you: once you are at 3 life or lower, count the Computer's possible attackers and keep a blocker next to your avatar. Your attacks were not close to lethal, so they were not worth the exposure.\n\nFor the bot: it overextends into area damage, with three small units lost to one Poison Nova. On turn 8 it also left its avatar open to Saracen Raiders for 3. Its pressure was good, though: it kept summoning Skeletons and attacked sites to drain your life. I see nothing in the log that looks like a simulator rules error.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796150947228,
