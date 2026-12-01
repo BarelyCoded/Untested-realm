@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T20:44:47.695Z",
+ "savedAt": "2026-12-01T20:44:56.616Z",
  "codeCommit": "68385c2",
  "finished": true,
  "winner": "You",
@@ -1083,6 +1083,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by attrition: the Computer's early Redcap Powries and Siege Giant raids dropped you to 5 life, but your removal and the Archimago's recursion outlasted its threats, and a Zap! finished the Necromancer.\n\nKey moments:\nTurn 9-11: The Computer's Redcap Powries hit your Fields of Phyxis and then Perilous Bridge for 3 each, which took you from 17 to 11. You had no minion out until Order of the White Wing on turn 10. That was a slow start, and a blocker or a trade earlier would have saved life. You did answer well with Lightning Bolt and Cave-In.\n\nTurn 15: The Computer left Skeletons attacking Fields of Phyxis and Windmill for 1 each, putting you at 5. The engine would have started with Arid Desert instead. Its actual line was low-impact, and it let you recover with Divine Healing (+7) on turn 16. The Computer erred mildly here.\n\nTurn 18: Order of the White Wing attacked the Necromancer into Clamor of Harpies and died, trading 1-for-1 with the Harpies. Arcane Barrage then cleared the Skeletons and chipped the Necromancer down to 14. The attack gave up your only body, and the log doesn't show whether holding it back was better.\n\nTurn 29: Slobbermaw plus Blaze of Glory took you to 0 life (death's door) and killed Gargantula and Paladins of Bazia. It was the Computer's best turn, a clean 3-for-2 in cards. Your clumped minions at c2/d2 were hit all at once, and keeping them spread would have blunted it.\n\nFor you: Keep your minions spread out when the Computer holds mana for area damage like Blaze of Glory. Also, several take-backs (Lightning Bolt, Research, Banish) suggest you were rushing decisions, so plan your sequencing first.\n\nFor the bot: It spent turns on low-value Skeleton pokes at sites and played lands such as Arid Desert while you were at 5 life. It also kept summoning Skeletons into the White Wing's anti-conjuring effect on turn 17 and wasted the activation. On turn 33 it was at 0 life at death's door and made no real attempt to protect the Necromancer, which then died to Zap!. I see no clear rules errors in the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796156486065,
