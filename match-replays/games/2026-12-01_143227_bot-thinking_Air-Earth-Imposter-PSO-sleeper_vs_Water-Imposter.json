@@ -1,11 +1,891 @@
 {
- "savedAt": "2026-12-01T15:08:51.526Z",
+ "savedAt": "2026-12-01T15:08:53.166Z",
  "codeCommit": "b9892d4",
  "finished": true,
  "winner": "You",
  "turns": 27,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 27,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -253
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -124
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -223
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -138
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -221
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     3,
+     7
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": -108
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -301
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -134
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -185
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -70
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -183
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -118
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -178
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     1,
+     5
+    ],
+    "score": -21
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": -329
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": -212
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": -102
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     7
+    ],
+    "score": -35
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -228
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     6,
+     7
+    ],
+    "life": [
+     17,
+     15
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     9
+    ],
+    "score": -3
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     6,
+     7
+    ],
+    "life": [
+     17,
+     13
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     8,
+     9
+    ],
+    "score": -160
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     6,
+     7
+    ],
+    "life": [
+     13,
+     13
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     8,
+     11
+    ],
+    "score": -30
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     6,
+     7
+    ],
+    "life": [
+     13,
+     9
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     15,
+     9
+    ],
+    "score": -188
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     9,
+     9
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     13,
+     9
+    ],
+    "score": -47
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     9,
+     0
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     13,
+     5
+    ],
+    "score": -590
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     6,
+     0
+    ],
+    "hand": [
+     2,
+     0
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     13,
+     5
+    ],
+    "score": -524
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "sites": [
+     6,
+     8
+    ],
+    "life": [
+     6,
+     0
+    ],
+    "hand": [
+     3,
+     0
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     13,
+     5
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 9,
+    "player": 0,
+    "change": 116,
+    "log": [
+     "— Turn 8: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Troll Bridge at (4,4).",
+     "Computer casts Pollimorph.",
+     "Order of the White Wing transforms into a Frog.",
+     "— Turn 9: You —",
+     "You draws a card from their spellbook.",
+     "You casts Amethyst Core.",
+     "Imposter: Tap → Draw a spell.",
+     "You draws a card from their spellbook.",
+     "Skeleton attacks Active Volcano!",
+     "Computer loses 1 life (now 15).",
+     "Active Volcano is struck for 1.",
+     "Frog moves to c3.",
+     "Frog attacks Active Volcano!"
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": -151,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Questing Beast.",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "You casts Gargantula.",
+     "Questing Beast is wrapped in silk!",
+     "Questing Beast is revealed — its Stealth is broken.",
+     "Imposter: Tap → Draw a spell.",
+     "You draws a card from their spellbook.",
+     "You casts Blink.",
+     "You draws a card from their spellbook.",
+     "Skeleton moves to c2.",
+     "Frog moves to c1."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "change": 227,
+    "log": [
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Remote Desert at (1,3).",
+     "Computer casts The Green Knight.",
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "The Green Knight compels Skeleton — it must attack!",
+     "Skeleton moves to c3.",
+     "Skeleton attacks The Green Knight!",
+     "The Green Knight takes 1 damage.",
+     "Skeleton takes 3 damage.",
+     "Skeleton dies. (killed by The Green Knight)",
+     "The Green Knight compels Gargantula — it must attack!",
+     "Gargantula attacks The Green Knight!",
+     "The Green Knight tumbles clear — the attack finds nothing!",
+     "Gargantula's attack finds no one there.",
+     "The Green Knight compels Frog — it must attack!",
+     "Frog moves to c2.",
+     "Frog attacks The Green Knight!",
+     "Frog takes 3 damage.",
+     "Frog dies. (killed by The Green Knight)",
+     "You casts Lightning Bolt.",
+     "The Green Knight takes 3 damage.",
+     "You casts Grapple Shot."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "change": -126,
+    "log": [
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Vile Imp.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "No avatar remains in your collection to mask.",
+     "Computer draws a card from their atlas.",
+     "— Turn 19: You —",
+     "You draws a card from their spellbook.",
+     "Gargantula moves to c3.",
+     "Gargantula attacks Vile Imp!",
+     "Vile Imp takes 4 damage.",
+     "Gargantula takes 2 damage.",
+     "Vile Imp dies. (killed by Gargantula)",
+     "You casts Kettletop Leprechaun.",
+     "You casts Browse.",
+     "You takes a spell.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Interrogator from the collection and dons their face.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "change": -402,
+    "log": [
+     "— Turn 24: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Gargantula moves to c1.",
+     "Gargantula attacks Imposter!",
+     "Imposter takes 4 damage (life 9).",
+     "The Imposter's mask of Interrogator cracks and falls away.",
+     "Computer plays Babbling Brook at (5,3).",
+     "The Babbling Brook lulls nearby minions into stupor.",
+     "Sister Stefánia loses its ward.",
+     "Computer casts Minor Explosion.",
+     "Sister Stefánia takes 3 damage.",
+     "Sister Stefánia dies. (killed by Imposter)",
+     "Gargantula picks up Amethyst Core.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "No avatar remains in your collection to mask.",
+     "— Turn 25: You —",
+     "You draws a card from their spellbook.",
+     "Pudge Butcher: Throw the hook (projectile drag).",
+     "Pudge's hook drags Gargantula in!",
+     "Gargantula takes 5 damage.",
+     "Pudge Butcher takes 4 damage.",
+     "Gargantula dies. (killed by Pudge Butcher)",
+     "Pudge Butcher picks up Amethyst Core.",
+     "You casts Common Sense."
+    ]
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "change": -910,
+    "log": [
+     "— Turn 26: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Imposter cannot attack: only Airborne units can attack an Airborne unit",
+     "Computer casts Minor Explosion.",
+     "Imposter takes 3 damage (life 6).",
+     "Pudge Butcher takes 3 damage.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "No avatar remains in your collection to mask.",
+     "Computer casts Key to the City.",
+     "Imposter picks up Key to the City.",
+     "Computer casts Ring of Morrigan.",
+     "— Turn 27: You —",
+     "You draws a card from their spellbook.",
+     "Hounds of Ondaros attacks Imposter!",
+     "Death blow! Imposter is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 14,
+    "played": [
+     "Avatar: tap to DRAW a site from the atlas",
+     "CAST Questing Beast at c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "same": true
+   },
+   {
+    "turn": 24,
+    "played": [
+     "Gargantula at c3 moves to c4 and ATTACKS Imposter (enemy) at c4 {may be defended by: Pudge Butcher (5)}",
+     "Avatar: tap to PLAY Babbling Brook at a2",
+     "CAST Minor Explosion targeting b1",
+     "Gargantula at c4 PICKS UP Amethyst Core",
+     "ABILITY \"imposter:mask\" of Imposter at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Gargantula at c3 moves to c4 and ATTACKS Imposter (enemy) at c4 {may be defended by: Pudge Butcher (5)}",
+    "same": true
+   },
+   {
+    "turn": 26,
+    "played": [
+     "Imposter at c1 stays and ATTACKS Hounds of Ondaros (enemy) at c1 {no defender in reach}",
+     "CAST Minor Explosion targeting c3",
+     "ABILITY \"imposter:mask\" of Imposter at c1",
+     "CAST Key to the City at c1",
+     "Imposter at c1 PICKS UP Key to the City",
+     "CAST Ring of Morrigan at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Minor Explosion targeting c3",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796135547576,
