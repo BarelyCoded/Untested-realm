@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T21:57:34.342Z",
+ "savedAt": "2026-12-01T21:57:50.134Z",
  "codeCommit": "2361d59",
  "finished": true,
  "winner": "You",
@@ -1108,6 +1108,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by survival: you sat at 0 life from turn 30 on, the Computer never finished you, and a Craterize on turn 35 killed its Necromancer, who was also at death's door.\n\nKey moments:\n- Turn 15 (you, good): Cave-In plus Pillar of Zeiros and Magic Missiles cleared the board and gained 5 life, a swing of about 280 in your favour. Archimago's recasts did most of the work.\n- Turns 25-26 (you, risky): with the Computer's Mobbed Court in play, Browse and Gargantula cost you 3 life, taking you from 10 to 7. Skeleton and War Horse hits then dropped you to 4. Gargantula was strong, but the log is too thin to say what the alternative was. Spending life under Mobbed Court at that total was the cost.\n- Turn 30 (Computer, missed kill): Saracen Raiders hit Lone Tower and took you to 0. Only the Sanctuary ward saved you. The engine agrees with its first move, so the miss is that it never got past the ward afterwards.\n- Turn 33 (you, dubious): Terraform replaced Mount Ussar Sanctuary while you were at 0 life, removing your protection. It also cost 2 life to Mobbed Court. The Computer did not punish it.\n\nFor you: at 0 life, count every Mobbed Court trigger and every site you give up before casting. Keep your Sanctuary and protection intact until the Computer is dead, and finish it with the cheapest line. Also, several takebacks appear in the log (turns 19 and 31). Plan the turn before clicking.\n\nFor the bot:\n- It repeatedly spent mana on \"Summon a Skeleton\" while Order of the White Wing turned each one away (turns 30, 32, 34).\n- It kept casting Torshammar Trinket, which flew back to its hand each time.\n- On turn 34 it cast Ring of Morrigan under its own Mobbed Court at 1 life, losing 2 life and putting itself at 0.\n- On turn 34 the engine would have placed Wild Fanatic at c3 instead of c1, though the log doesn't show whether that mattered.\n\nI see no obvious simulator rules errors.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796161077536,
