@@ -1,11 +1,588 @@
 {
- "savedAt": "2026-12-01T22:46:08.238Z",
+ "savedAt": "2026-12-01T22:46:09.079Z",
  "codeCommit": "2361d59",
  "finished": true,
  "winner": "Computer",
  "turns": 17,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 17,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -199
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -128
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -170
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 11
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     5
+    ],
+    "score": -113
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     8
+    ],
+    "score": 98
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     4,
+     8
+    ],
+    "score": -8
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     7
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 139
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     2,
+     7
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 43
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     11,
+     20
+    ],
+    "hand": [
+     6,
+     6
+    ],
+    "units": [
+     2,
+     8
+    ],
+    "power": [
+     4,
+     15
+    ],
+    "score": 221
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     11,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     2,
+     7
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 122
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     8,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     9
+    ],
+    "power": [
+     4,
+     16
+    ],
+    "score": 354
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     8,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     8
+    ],
+    "power": [
+     4,
+     15
+    ],
+    "score": 394
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     2,
+     9
+    ],
+    "power": [
+     4,
+     18
+    ],
+    "score": 889
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     6,
+     6
+    ],
+    "units": [
+     3,
+     9
+    ],
+    "power": [
+     8,
+     18
+    ],
+    "score": 717
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     6,
+     6
+    ],
+    "units": [
+     3,
+     8
+    ],
+    "power": [
+     8,
+     16
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 5,
+    "player": 1,
+    "change": 139,
+    "log": [
+     "— Turn 4: You —",
+     "You draws a card from their spellbook.",
+     "You plays Gnome Hollows at (3,2).",
+     "— Turn 5: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Rift Valley at (2,3).",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Gnome Hollows!",
+     "You loses 1 life (now 19).",
+     "Gnome Hollows is struck for 1.",
+     "Computer casts War Horse.",
+     "War Horse moves to c2.",
+     "War Horse attacks Gnome Hollows!",
+     "You loses 2 life (now 17).",
+     "Gnome Hollows is struck for 2.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "change": 105,
+    "log": [
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Sinkhole: Sacrifice → Destroy a nearby site.",
+     "Gnome Hollows is destroyed and reduced to rubble.",
+     "Sinkhole is destroyed and reduced to rubble.",
+     "The ground gives way with a roar.",
+     "Computer plays River of Blood at (2,4).",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to b2.",
+     "Redcap Powries attacks Sinkhole!",
+     "You loses 3 life (now 14).",
+     "Sinkhole is struck for 3.",
+     "— Turn 8: You —",
+     "You draws a card from their atlas.",
+     "You plays Perilous Bridge at (2,1).",
+     "You casts Root Spider."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "change": 82,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "You draws a card from their atlas.",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Saracen Raiders.",
+     "Computer draws a card from their atlas.",
+     "Saracen Raiders moves to c1.",
+     "Saracen Raiders attacks Archimago!",
+     "Archimago takes 3 damage (life 11).",
+     "Saracen Raiders takes 1 damage."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "change": 133,
+    "log": [
+     "— Turn 12: You —",
+     "You draws a card from their spellbook.",
+     "You plays Mountain Peaks at (4,1).",
+     "You casts Lightning Bolt.",
+     "Saracen Raiders takes 3 damage.",
+     "Saracen Raiders dies. (killed by Archimago)",
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Boulevard of Bones at (4,3).",
+     "Computer casts Saracen Raiders.",
+     "Saracen Raiders attacks Mountain Peaks!",
+     "You loses 3 life (now 8).",
+     "Mountain Peaks is struck for 3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "change": 535,
+    "log": [
+     "— Turn 14: You —",
+     "You draws a card from their atlas.",
+     "You plays Windmill at (1,1).",
+     "You casts Gift of the Wolf.",
+     "You draws a card from their spellbook.",
+     "Root Spider moves to c2.",
+     "Root Spider attacks War Horse!",
+     "Skeleton defends!",
+     "Skeleton takes 4 damage.",
+     "Root Spider takes 1 damage.",
+     "Skeleton dies. (killed by Root Spider)",
+     "You casts Blink.",
+     "You draws a card from their atlas.",
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Redcap Powries attacks Sinkhole!",
+     "You loses 3 life (now 5).",
+     "Sinkhole is struck for 3.",
+     "Morgana le Fay moves to b2.",
+     "Morgana le Fay attacks Sinkhole!",
+     "Morgana le Fay loses Stealth.",
+     "You loses 3 life (now 2).",
+     "Sinkhole is struck for 3.",
+     "Saracen Raiders attacks Mountain Peaks!"
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": 611,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You plays Fertile Earth at (5,1).",
+     "You casts Paladins of Bazia.",
+     "You casts Tithe.",
+     "You draws 3 cards from their atlas.",
+     "Root Spider moves to c2 underground.",
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Firebolts.",
+     "War Horse takes 1 damage.",
+     "War Horse takes 1 damage.",
+     "War Horse dies. (killed by Necromancer)",
+     "Death blow! Archimago is defeated."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796164734281,
