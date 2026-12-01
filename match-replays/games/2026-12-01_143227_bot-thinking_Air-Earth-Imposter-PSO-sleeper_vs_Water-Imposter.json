@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T15:08:53.166Z",
+ "savedAt": "2026-12-01T15:09:16.844Z",
  "codeCommit": "b9892d4",
  "finished": true,
  "winner": "You",
@@ -886,6 +886,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by grinding the Computer's life from 9 to 0 in one burst on turn 25 and finishing it on turn 27, after its stolen Gargantula had nearly killed you.\n\nKey moments:\n- Turn 8: the Computer's Pollimorph turned your Order of the White Wing, your best attacker, into a Frog. That was a strong Computer play and cost you the early initiative.\n- Turns 16-17: the Computer's Green Knight forced your Skeleton, Gargantula and Frog to attack. You lost the Skeleton and Frog, and its deathrite hit you for 3. You did kill it with Lightning Bolt and Grapple Shot, so you recovered, but it was a costly exchange.\n- Turn 20: the Computer's Mesmerism took Gargantula. It then hit you for 4 on turn 22 and for 4 on turn 24, taking you from 17 to 9.\n- Turn 25: this decided the game. Pudge's hook killed the stolen Gargantula, and Grapple Shot, Hounds of Ondaros and Magic Missiles put the Computer's avatar at 0 life. You played this well.\n\nFor you: the Computer's Water deck steals and compels your creatures. Do not invest your biggest minion in the middle of the board while its control spells are likely, and keep a cheap answer ready to kill or hook a stolen creature right away. The stolen Gargantula took 8 of your life, and nothing in the log shows you attacking the Computer's avatar before turn 25.\n\nFor the bot:\n- On turn 26 it sat at 0 life and spent its turn on Key to the City and Ring of Morrigan. The engine's first choice was the Minor Explosion, which it did cast. The extra spells did nothing about the Hounds of Ondaros, and they cost it the game one turn later.\n- It keeps trying the Imposter mask ability with no avatar left in its collection, which wastes actions every turn.\n- The same turn it tried an illegal attack (\"only Airborne units can attack an Airborne unit\").\n\nI see no clear rules error by the simulator. The turn 17 and 25 outcomes look consistent with the card text shown.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796135547576,
