@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-01T11:52:17.016Z",
+ "savedAt": "2026-12-01T11:52:33.830Z",
  "codeCommit": "6be1f57",
  "finished": true,
  "winner": "Computer",
@@ -556,6 +556,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by life loss through site strikes. Morgana le Fay and Saracen Raiders repeatedly hit your sites for 3 each, which drained you from 13 to 0 life while your attacks only took the Necromancer to 11.\n\nKey moments:\n- Turn 7: Firebolts plus the follow-up took you from 18 to 14, the first real swing (+93). The log doesn't show whether you could have avoided it, so I can't judge that.\n- Turn 10-11: You attacked well, killing Dragonettes and a Skeleton and putting the Necromancer to 11. But your attackers were out of position. Morgana hit Wuthering Heights and Raiders hit Pond for 6 life in one turn (13 to 7). The engine rated this as a +180 swing against you. The error was yours: you traded damage on the enemy avatar for much more damage to your own life.\n- Turn 13-14: You cast Phase Assassin and the Computer took it with Infiltrate. Raiders then hit you down to 1. On turn 14 you killed Morgana, which was good. But Raiders were left alive, and on turn 15 they hit Pond for exactly lethal-range damage (life 0). Killing or blocking Raiders mattered more.\n- Turn 16-17: At 0 life you attacked with Lone Wolf and moved your avatar forward. War Horse and Firebolts killed Lone Wolf, and then you died. The log doesn't show what dealt the final damage.\n\nFor you: Once you're low, treat each enemy minion that can reach your sites as a threat to your life total. Keep a defender near your sites, and spend removal like Grapple Shot on whichever minion threatens the next site strike, not the one that is easiest to kill.\n\nFor the bot: It pays a lot of self-damage. Mobbed Court cost it 1 life on turn 13, 2 on turn 9 and 1 on turn 2, and Morgana cost it 2 more, so it dropped to 7 on its own. It also left Saracen Raiders and Morgana exposed to a counterattack. I see no clear simulator rules mistake, though the final-turn damage sequence is unclear in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796125358701,
