@@ -1,11 +1,710 @@
 {
- "savedAt": "2026-12-02T14:10:54.433Z",
+ "savedAt": "2026-12-02T14:10:56.149Z",
  "codeCommit": "2361d59",
  "finished": true,
  "winner": "You",
  "turns": 20,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 20,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -184
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -240
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -171
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -233
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -134
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -155
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -136
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     5,
+     0
+    ],
+    "score": -330
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     2,
+     6
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -224
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     11
+    ],
+    "hand": [
+     2,
+     6
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -264
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     11
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     5,
+     7
+    ],
+    "score": -176
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     11
+    ],
+    "hand": [
+     0,
+     5
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     11,
+     7
+    ],
+    "score": -278
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     11
+    ],
+    "hand": [
+     0,
+     6
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     8,
+     11
+    ],
+    "score": -14
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     9
+    ],
+    "hand": [
+     1,
+     6
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     11,
+     7
+    ],
+    "score": -201
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     14,
+     9
+    ],
+    "hand": [
+     1,
+     7
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     11,
+     7
+    ],
+    "score": -111
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     14,
+     1
+    ],
+    "hand": [
+     1,
+     7
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     17,
+     7
+    ],
+    "score": -486
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     11,
+     1
+    ],
+    "hand": [
+     1,
+     5
+    ],
+    "units": [
+     7,
+     3
+    ],
+    "power": [
+     17,
+     9
+    ],
+    "score": -340
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     11,
+     0
+    ],
+    "hand": [
+     1,
+     5
+    ],
+    "units": [
+     7,
+     3
+    ],
+    "power": [
+     17,
+     9
+    ],
+    "score": -466
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     8
+    ],
+    "life": [
+     8,
+     0
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     11,
+     6
+    ],
+    "score": -376
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     8
+    ],
+    "life": [
+     8,
+     0
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     11,
+     6
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 6,
+    "player": 0,
+    "change": 78,
+    "log": [
+     "— Turn 5: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Pebbled Paths at (2,4).",
+     "Computer casts Lightning Bolt.",
+     "Jussi Puffins takes 3 damage.",
+     "Jussi Puffins dies. (killed by Archimago)",
+     "— Turn 6: You —",
+     "You draws a card from their atlas.",
+     "You casts Sissi Marksmen.",
+     "You plays Babbling Brook at (2,1).",
+     "The Babbling Brook lulls nearby minions into stupor."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "change": -175,
+    "log": [
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mirror Realm at (2,3).",
+     "The Mirror Realm becomes a perfect image of Shallow Grave.",
+     "Computer mills 2 from their spellbook.",
+     "Computer casts Research.",
+     "Computer draws 2 cards from their spellbook.",
+     "— Turn 8: You —",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Archimago.",
+     "Archimago takes 2 damage (life 18).",
+     "Computer loses 3 life (now 15).",
+     "You casts The White Death.",
+     "You plays Dark Tower at (3,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Grapple Shot.",
+     "Archimago takes 2 damage (life 13).",
+     "You draws a card from their spellbook.",
+     "Highland Falconer moves to c2."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "change": 66,
+    "log": [
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Paladins of Bazia.",
+     "Computer draws a card from their atlas.",
+     "— Turn 10: You —",
+     "You draws a card from their atlas.",
+     "You plays Spire at (4,2).",
+     "You casts Whirling Blades.",
+     "Archimago takes 2 damage (life 11).",
+     "Paladins of Bazia's ward breaks.",
+     "You draws a card from their spellbook.",
+     "The White Death moves to c1."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "change": 162,
+    "log": [
+     "— Turn 12: You —",
+     "You draws a card from their atlas.",
+     "You plays Troll Bridge at (2,2).",
+     "Sissi Marksmen moves to c1.",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void.",
+     "You casts Lone Wolf.",
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Archangel Michael.",
+     "Lone Wolf takes 4 damage.",
+     "Lone Wolf dies. (killed by Archangel Michael)",
+     "Order of the White Wing moves to d2.",
+     "Order of the White Wing attacks Spire!",
+     "You loses 3 life (now 17).",
+     "Spire is struck for 3.",
+     "Computer draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "change": -285,
+    "log": [
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Order of the White Wing attacks Spire!",
+     "You loses 3 life (now 14).",
+     "Spire is struck for 3.",
+     "Computer casts Landmass.",
+     "Computer draws a card from their atlas.",
+     "Computer plays Fertile Earth at (4,4).",
+     "Computer casts Research.",
+     "Computer draws 2 cards from their spellbook.",
+     "Archangel Michael moves to c4.",
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "The White Death shoots Archimago.",
+     "Archimago takes 2 damage (life 7).",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Archimago.",
+     "Archimago takes 2 damage (life 5).",
+     "You draws a card from their spellbook.",
+     "You casts Gibbous Nightgaunts.",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void.",
+     "You plays Pond at (1,2).",
+     "Phase Assassin moves to b3."
+    ]
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "change": -1034,
+    "log": [
+     "— Turn 19: Computer —",
+     "Computer draws a card from their atlas.",
+     "Root Spider moves to d3 underground.",
+     "Computer casts Common Sense.",
+     "Computer reveals Bury and puts it into their hand.",
+     "Computer casts Bury.",
+     "Gibbous Nightgaunts is buried!",
+     "Gibbous Nightgaunts dies. (killed by Archimago)",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Archimago echoes Lightning Bolt.",
+     "Computer casts Lightning Bolt.",
+     "Interrogator takes 3 damage (life 8).",
+     "Order of the White Wing attacks Troll Bridge!",
+     "Phase Assassin defends!",
+     "Phase Assassin takes 3 damage.",
+     "Order of the White Wing takes 3 damage.",
+     "Phase Assassin dies. (killed by Order of the White Wing)",
+     "Order of the White Wing dies. (killed by Phase Assassin)",
+     "Computer plays Mountain Peaks at (1,3).",
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Archimago.",
+     "Death blow! Archimago is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 7,
+    "played": [
+     "Avatar: tap to PLAY Mirror Realm at d2",
+     "CAST Research",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Mirror Realm at d2",
+    "same": true
+   },
+   {
+    "turn": 15,
+    "played": [
+     "Order of the White Wing at b3 stays and ATTACKS THE SITE there {no defender in reach}",
+     "CAST Landmass",
+     "Avatar: tap to PLAY Fertile Earth at b1",
+     "CAST Research",
+     "Archangel Michael at d1 moves to c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Order of the White Wing at b3 stays and ATTACKS THE SITE there {no defender in reach}",
+    "same": true
+   },
+   {
+    "turn": 19,
+    "played": [
+     "Root Spider at c2 moves to b2 (underground)",
+     "CAST Common Sense",
+     "CAST Bury targeting Gibbous Nightgaunts (enemy) at b4",
+     "ABILITY \"echo\" of Archimago at c1",
+     "Order of the White Wing at d3 stays and ATTACKS THE SITE there {may be defended by: Highland Falconer (1), Phase Assassin (3)}",
+     "Avatar: tap to PLAY Mountain Peaks at e2",
+     "END YOUR TURN"
+    ],
+    "engine": "Root Spider at c2 moves to b2 (underground)",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796219928009,
