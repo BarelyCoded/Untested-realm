@@ -1,11 +1,405 @@
 {
- "savedAt": "2026-12-02T23:21:39.109Z",
+ "savedAt": "2026-12-02T23:21:39.529Z",
  "codeCommit": "0cb2db9",
  "finished": true,
  "winner": "Computer",
  "turns": 12,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 12,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -151
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -175
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -92
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -152
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     5
+    ],
+    "score": -28
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -129
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": 16
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 15
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     10,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 254
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 227
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     4,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     6
+    ],
+    "score": 613
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     4,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     6
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 5,
+    "player": 1,
+    "change": 64,
+    "log": [
+     "— Turn 4: You —",
+     "You draws a card from their spellbook.",
+     "You plays Dark Tower at (3,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Jussi Puffins.",
+     "— Turn 5: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Arid Desert at (2,3).",
+     "Computer casts Wild Fanatic.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "change": 238,
+    "log": [
+     "— Turn 8: You —",
+     "You draws a card from their atlas.",
+     "You plays Spore Spouts at (4,2).",
+     "Spores drift across the realm — small things may sprout anywhere this turn.",
+     "You casts Magellan Globe.",
+     "Sturmgeist moves to c4.",
+     "Sturmgeist attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Sturmgeist takes 1 damage.",
+     "Skeleton dies. (killed by Sturmgeist)",
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Wild Fanatic moves to c1.",
+     "Wild Fanatic attacks Interrogator!",
+     "Interrogator takes 2 damage (life 18).",
+     "Wild Fanatic takes 1 damage.",
+     "Quarrelsome Kobolds moves to c2.",
+     "Quarrelsome Kobolds attacks Dark Tower!",
+     "You loses 2 life (now 16).",
+     "Dark Tower is struck for 2.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Skeleton moves to c1."
+    ]
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "change": 1273,
+    "log": [
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mobbed Court at (4,4).",
+     "Computer casts Saracen Raiders.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Saracen Raiders moves to c1.",
+     "Saracen Raiders attacks Lighthouse!",
+     "You loses 3 life (now 6).",
+     "Lighthouse is struck for 3.",
+     "Quarrelsome Kobolds attacks Dark Tower!",
+     "Jussi Puffins defends!",
+     "Jussi Puffins takes 2 damage.",
+     "Quarrelsome Kobolds takes 2 damage.",
+     "Jussi Puffins dies. (killed by Quarrelsome Kobolds)",
+     "Quarrelsome Kobolds dies. (killed by Jussi Puffins)",
+     "Skeleton attacks Highland Falconer!",
+     "Highland Falconer takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Highland Falconer dies. (killed by Skeleton)",
+     "Skeleton dies. (killed by Highland Falconer)",
+     "Wild Fanatic moves to c2.",
+     "Wild Fanatic attacks Dark Tower!",
+     "You loses 2 life (now 4)."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796253358941,
