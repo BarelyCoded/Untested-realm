@@ -1,0 +1,880 @@
+{
+ "savedAt": "2026-12-02T15:58:31.908Z",
+ "codeCommit": "17743b2",
+ "finished": true,
+ "winner": "Computer",
+ "turns": 12,
+ "botDifficulty": "thinking",
+ "flags": [],
+ "replay": {
+  "replayVersion": 1,
+  "createdAt": 1796226799887,
+  "mode": "bot",
+  "decks": [
+   {
+    "name": "You Grab My A$$?! I Know Your Tricks!",
+    "avatar": "Interrogator",
+    "spellbook": {
+     "Arctic Fox": 3,
+     "Plague of Frogs": 1,
+     "Ring of Morrigan": 1,
+     "Highland Falconer": 2,
+     "Jussi Puffins": 3,
+     "Pied Piper of Hameln": 1,
+     "Sissi Marksmen": 3,
+     "Toolbox": 3,
+     "Aino": 1,
+     "Grapple Shot": 3,
+     "Lone Wolf": 3,
+     "Lugbog Cat": 3,
+     "Phase Assassin": 3,
+     "Polar Bears": 3,
+     "Scatter": 1,
+     "Sphere of Animosity": 2,
+     "Sturmgeist": 2,
+     "Swap": 2,
+     "Dank Omphalos": 1,
+     "Ruler of Thul": 1,
+     "Sacred Stag": 2,
+     "Swealand Longship": 3,
+     "Abundance": 2,
+     "Atlantean Fate": 1,
+     "Hounds of Ondaros": 2,
+     "Lilith": 1,
+     "Questing Beast": 1,
+     "When the Peaks Fell": 1,
+     "Whirling Blades": 3,
+     "Lord of Fear": 2
+    },
+    "atlas": {
+     "Avalanche": 2,
+     "Dark Alley": 2,
+     "Dark Tower": 1,
+     "Deep Sea": 3,
+     "Fields of Phyxis": 2,
+     "Floodplain": 1,
+     "Gothic Tower": 1,
+     "Lighthouse": 3,
+     "Lone Tower": 1,
+     "Mountain Peaks": 3,
+     "Pond": 4,
+     "River Rapids": 2,
+     "Troll Bridge": 3,
+     "Wuthering Heights": 2
+    },
+    "collection": {
+     "Zap!": 1,
+     "Blink": 1,
+     "Disenchant": 1,
+     "Displace": 1,
+     "Lightning Bolt": 1,
+     "Pith Imp": 1,
+     "Return to Nature": 1,
+     "Grapple Shot": 1,
+     "Research": 1,
+     "Arc Lightning": 1
+    },
+    "art": {
+     "Toolbox": "008-toolbox-pd-s",
+     "Deep Sea": "008-deep_sea-pd-s",
+     "Lighthouse": "008-lighthouse-pd-s",
+     "Mountain Peaks": "008-mountain_peaks-pd-s",
+     "River Rapids": "008-river_rapids-pd-s",
+     "Wuthering Heights": "008-wuthering_heights-pd-s",
+     "Disenchant": "008-disenchant-pd-s",
+     "Displace": "008-displace-pd-s",
+     "Lightning Bolt": "008-lightning_bolt-pd-s",
+     "Arc Lightning": "008-arc_lightning-pd-s"
+    },
+    "source": "https://sorcerytcg.com/decks/cmwml1ev100ob08jpwynqg9pk",
+    "id": "starter:You Grab My A$$?! I Know Your Tricks!"
+   },
+   {
+    "name": "Fire Necromancer",
+    "avatar": "Necromancer",
+    "spellbook": {
+     "Ring of Morrigan": 1,
+     "Toolbox": 3,
+     "Torshammar Trinket": 3,
+     "Jihad": 1,
+     "Barging Barghest": 3,
+     "Clamor of Harpies": 3,
+     "Colicky Dragonettes": 3,
+     "Morgana le Fay": 1,
+     "Màzuj Ifrit": 2,
+     "Quarrelsome Kobolds": 3,
+     "Redcap Powries": 3,
+     "Redmane Hyena": 1,
+     "Saracen Raiders": 3,
+     "Siege Giant": 3,
+     "Slobbermaw": 1,
+     "Vile Imp": 4,
+     "War Horse": 3,
+     "Wild Fanatic": 4,
+     "Blaze of Glory": 1,
+     "Firebolts": 4,
+     "Gift of the Serpent": 3,
+     "Infiltrate": 2,
+     "Lava Flow": 3,
+     "Poison Nova": 2
+    },
+    "atlas": {
+     "Active Volcano": 3,
+     "Arid Desert": 4,
+     "Boulevard of Bones": 2,
+     "Court of Equity": 2,
+     "Mirror Realm": 1,
+     "Mobbed Court": 2,
+     "Red Desert": 4,
+     "Rift Valley": 2,
+     "River of Blood": 3,
+     "River of Flame": 1,
+     "Sinkhole": 2,
+     "Temple of Moloch": 1,
+     "Wizard's Den": 1,
+     "Wuthering Heights": 2
+    },
+    "collection": {
+     "Gift of the Serpent": 1,
+     "Bury": 1,
+     "Dispel": 1,
+     "Exorcism": 1,
+     "Mad Dash": 1,
+     "Minor Explosion": 1,
+     "Detonate": 1,
+     "Entombed": 1,
+     "Flame Strike": 1,
+     "Vandal Imp": 1
+    },
+    "id": "starter:Fire Necromancer"
+   }
+  ],
+  "names": [
+   "You",
+   "Computer"
+  ],
+  "seed": 3335904004,
+  "firstPlayer": 1,
+  "clock": null,
+  "secondSeer": false,
+  "actions": [
+   {
+    "seat": 1,
+    "action": {
+     "t": "mulligan",
+     "back": [
+      "c151"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "mulligan",
+     "back": [
+      "c73",
+      "c45",
+      "c49"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p185",
+     "choice": "c155"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p189",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p190",
+     "choice": "c70"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p192",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c183",
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c132",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 3,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p195",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c91",
+     "x": 1,
+     "y": 0
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c13",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u188",
+     "path": [],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p198",
+     "choice": [
+      "u194"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p199",
+     "choice": false
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p200",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c177",
+     "x": 1,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c135",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 3,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p203",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c75",
+     "x": 3,
+     "y": 0
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c16",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p206",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c169",
+     "x": 1,
+     "y": 3
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p208",
+     "choice": []
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c122",
+     "casterId": "u94",
+     "at": {
+      "x": 1,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u194",
+     "path": [
+      {
+       "x": 2,
+       "y": 2,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p210",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c85",
+     "x": 1,
+     "y": 1
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "u205",
+     "ability": "ranged",
+     "extra": {
+      "direction": "s"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p212",
+     "choice": [
+      "u94"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p213",
+     "choice": "pay 3 life"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c12",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p215",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "draw"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c108",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 2,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p217",
+     "choice": [
+      "u214"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p218",
+     "choice": true
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u209",
+     "path": [
+      {
+       "x": 2,
+       "y": 0,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u197"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "s193",
+     "ability": "gust"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p219",
+     "choice": [
+      "u194"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p220",
+     "choice": {
+      "x": 1,
+      "y": 2
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u194",
+     "path": [
+      {
+       "x": 1,
+       "y": 1,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s211"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p221",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c87",
+     "x": 4,
+     "y": 0
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c34",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "u205",
+     "ability": "ranged",
+     "extra": {
+      "direction": "s"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p224",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u216",
+     "path": [
+      {
+       "x": 1,
+       "y": 1,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s211"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c168",
+     "x": 3,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c119",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 2,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c102",
+     "casterId": "u94",
+     "at": {
+      "x": 1,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u209",
+     "path": [],
+     "attack": {
+      "unit": "u223"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u194",
+     "path": [
+      {
+       "x": 1,
+       "y": 0,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s196"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "s193",
+     "ability": "gust"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p228",
+     "choice": [
+      "u226"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p229",
+     "choice": {
+      "x": 1,
+      "y": 1
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u226",
+     "path": [],
+     "attack": {
+      "site": "s211"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p230",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c17",
+     "casterId": "u2",
+     "extra": {
+      "giveTo": "u2"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "a231",
+     "ability": "rummage"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p232",
+     "choice": "Lightning Bolt"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p234",
+     "choice": {
+      "x": 1,
+      "y": 0
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "concede"
+    }
+   }
+  ],
+  "winner": 1
+ }
+}
