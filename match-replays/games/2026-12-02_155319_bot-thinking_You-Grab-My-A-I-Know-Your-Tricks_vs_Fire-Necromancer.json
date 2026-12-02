@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T15:58:32.336Z",
+ "savedAt": "2026-12-02T15:58:50.336Z",
  "codeCommit": "17743b2",
  "finished": true,
  "winner": "Computer",
@@ -395,6 +395,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by tempo: the Computer put out more minions every turn (power 17 against 2 by turn 11) and then attacked your sites, and your life, directly.\n\nKey moments:\n- Turn 4 (You): Pied Piper took the Skeleton, and you sent it straight into Necromancer. Vile Imp defended and killed it. You lost a free body for almost no damage. Keeping it home as a blocker was probably better, though the report has no engine line for this turn.\n- Turn 9 (mostly Computer's good play): Clamor of Harpies killed Jussi Puffins and Saracen Raiders killed Pied Piper, which left you with almost no board. This was the biggest swing, +171 for the Computer.\n- Turn 11 (You were already behind): Pond and Wuthering Heights took repeated hits from Harpies, Imp and Redcap Powries. Your life went from 18 to 8, and the score swung +1430. The Polar Bears you cast on turn 10 died to the Raiders. A second blocker there would have helped. The report gives no engine alternative, so I can't say what the exact best play was.\n\nFor you: you mulliganed three cards and then developed only one minion a turn. By turn 10 you had played five sites but had only 2 power on board. Next time, keep a hand that can deploy minions early. Also, don't send a token into an untapped defender when it could stay home to protect your sites.\n\nFor the bot: it spent life freely, on Jihad and Mobbed Court (2 life each), which put it at 13 life. A deck that could push damage back at it would punish that. On the simulator side, two log lines look odd: the turn 8 shot shows both \"Necromancer takes 2 damage (life 18)\" and \"Computer loses 3 life (now 15)\", and the turn 12 Lightning Bolt kill is credited to \"Interrogator\", a card that never appears elsewhere. Neither is clearly a rules error, but both are worth checking.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796226799887,
