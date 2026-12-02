@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T22:00:31.707Z",
+ "savedAt": "2026-12-02T22:00:53.209Z",
  "codeCommit": "80e9cf5",
  "finished": true,
  "winner": "Computer",
@@ -817,6 +817,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turns 13-15, when the Computer's minions attacked your sites and took you from 12 life to 0, and you never recovered.\n\nKey moments:\n- Turn 9: The Computer erred on tempo by being passive early, but it won the exchange. Infiltrate stole Jussi Puffins and the Barghest killed Sissi Marksmen, undoing your good turn 8 (Computer down to 15 life, Necromancer hit twice).\n- Turn 12 (you): You played Sinkhole, Phase Assassin and Ferryman's Coin, which left you at 1 card in hand and thin defence. On turn 13 Ifrit, Barghest and Saracen Raiders all hit Troll Bridge and you dropped from 16 to 6. Holding back blockers or a cheap interaction spell would have cost the Computer more.\n- Turn 14 (you): Riptide and Overflow only chipped Saracen Raiders for 1 each. You then put nothing between your sites and its minions, and turn 15 took you to 0 life (\"death's door\"). From there any damage was lethal.\n- Turn 24 (you): Gyre Hippogriffs attacked Vile Imp, but Siege Giant paid the toll and defended, and the Hippogriffs died. Attacking with no check on the defenders was a mistake. After that you conceded, and the log is too thin to say whether a different line existed.\n\nFor you: Count how much damage your sites can absorb before you commit your turn to developing. Once you were at about 6 life, every site was a liability, so you needed to keep blockers back or kill attackers before they reached your sites.\n\nFor the bot: It did not convert quickly. You sat at 0 life for ten turns (T15-T25), and it kept making skeletons and Vile Imps and shuffling Slobbermaw instead of finding the one point of damage. On turn 17 the engine's re-check prefers Vile Imp at c2, not b2, and its Ifrit attack into Gibbous Nightgaunts cost it 3 life of damage for a trade. I saw no clear rules errors. Skeleton sacrifices are logged as \"killed by Skeleton\", and \"Computer loses 2 life\" at the start of several turns is never explained in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796247921034,
