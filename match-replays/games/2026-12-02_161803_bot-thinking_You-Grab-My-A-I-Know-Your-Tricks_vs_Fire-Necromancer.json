@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T16:22:47.707Z",
+ "savedAt": "2026-12-02T16:23:04.218Z",
  "codeCommit": "9524e0e",
  "finished": true,
  "winner": "Computer",
@@ -437,6 +437,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won the race: it put a minion on the board nearly every turn and hit your sites each turn to drain your life, while you had one minion and stalled on four sites.\n\nKey moments:\n- Turns 3-5 (You): You mulliganed to three cards, and your first minion, Polar Bears, only arrived on turn 5. The Computer had two minions by turn 4 and three by turn 6. War Horse started draining your life on turn 4 and the pressure never stopped. Getting a blocker out earlier would have been the better play, though the log doesn't show your hand, so I can't say whether one was available.\n- Turn 7 (You): You cast Sphere of Animosity and sent Polar Bears at the Necromancer for 3. On turn 8 the Computer hit back with Barghest, Redcap and War Horse for 8 life (16 to 8). The engine rates this the biggest swing against you (+232). Keeping Bears home, or adding a second body, would have blunted that.\n- Turn 9 (You): You killed Barghest with Toolbox plus Lightning Bolt, then attacked again with Bears. You were at 8 life, and the Computer's remaining attackers finished you off on turn 10 (+397). You held 5 cards but stayed on 4 sites and cast only one spell. Developing a defender or a second spell would have been better.\n- Turns 11-12: You recast Polar Bears at 0 life, and the Computer took it with Infiltrate. Redcap then killed Interrogator. The position was already nearly lost, so I can't call this a clear error.\n\nFor you: Once you are racing at a life deficit, stop attacking with your only minion and spend your mana on blockers every turn. Your 3 damage a turn couldn't keep up with 6 to 8 incoming.\n\nFor the bot: It never blocked or punished the \"can't be defended\" Polar Bears, taking 6 from them. It also left Barghest exposed to a Lightning Bolt. Neither mattered in the end. I see no clear rules errors in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796228283172,
