@@ -1,11 +1,615 @@
 {
- "savedAt": "2026-12-02T23:28:53.368Z",
+ "savedAt": "2026-12-02T23:28:53.791Z",
  "codeCommit": "0cb2db9",
  "finished": true,
  "winner": "Computer",
  "turns": 18,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 18,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -199
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -111
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": -171
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": -93
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -190
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     5
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": -58
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -97
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     19,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     1,
+     5
+    ],
+    "score": 14
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     20
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -58
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 97
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     18,
+     15
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": -38
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     10,
+     15
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     11
+    ],
+    "score": 308
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     9,
+     15
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     5,
+     11
+    ],
+    "score": 244
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     2,
+     15
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     2,
+     11
+    ],
+    "score": 613
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     1,
+     15
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     2,
+     6
+    ],
+    "power": [
+     4,
+     11
+    ],
+    "score": 719
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     15
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     1,
+     8
+    ],
+    "power": [
+     2,
+     14
+    ],
+    "score": 931
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     15
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     2,
+     8
+    ],
+    "power": [
+     5,
+     14
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 8,
+    "player": 0,
+    "change": 93,
+    "log": [
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mobbed Court at (2,2).",
+     "Computer casts Barging Barghest.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 8: You —",
+     "You draws a card from their atlas.",
+     "You plays Mountain Peaks at (3,2).",
+     "You casts Sissi Marksmen.",
+     "You casts Fine Courser.",
+     "Highland Falconer moves to c2.",
+     "Highland Falconer attacks Barging Barghest!",
+     "Barging Barghest takes 1 damage.",
+     "Highland Falconer takes 3 damage.",
+     "Highland Falconer dies. (killed by Barging Barghest)",
+     "Jussi Puffins moves to c2.",
+     "Jussi Puffins attacks Barging Barghest!",
+     "Barging Barghest takes 2 damage.",
+     "Jussi Puffins takes 3 damage.",
+     "Barging Barghest dies. (killed by Jussi Puffins)",
+     "Jussi Puffins dies. (killed by Barging Barghest)",
+     "Fine Courser picks up Jussi Puffins."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "change": 83,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "You casts Sissi Marksmen.",
+     "You plays Peculiar Port at (4,3).",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Rift Valley at (2,4).",
+     "Computer casts Slobbermaw.",
+     "Skeleton dies.",
+     "Skeleton moves to d3.",
+     "Skeleton moves to d3.",
+     "Skeleton attacks Peculiar Port!",
+     "You loses 1 life (now 18).",
+     "Peculiar Port is struck for 1.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "change": 282,
+    "log": [
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Slobbermaw moves to d3.",
+     "Slobbermaw attacks Peculiar Port!",
+     "You loses 4 life (now 14).",
+     "Peculiar Port is struck for 4.",
+     "Computer casts Redcap Powries.",
+     "Computer draws a card from their atlas.",
+     "Skeleton attacks Peculiar Port!",
+     "You loses 1 life (now 13).",
+     "Peculiar Port is struck for 1.",
+     "Computer casts Firebolts.",
+     "Fine Courser takes 1 damage.",
+     "Fine Courser dies.",
+     "Sissi Marksmen takes 1 damage.",
+     "Sissi Marksmen takes 1 damage.",
+     "Sissi Marksmen dies.",
+     "Redcap Powries moves to b1.",
+     "Redcap Powries attacks Deep Sea!",
+     "You loses 3 life (now 10).",
+     "Deep Sea is struck for 3.",
+     "Wild Fanatic moves to c3.",
+     "— Turn 14: You —",
+     "You draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "change": 475,
+    "log": [
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Slobbermaw attacks Peculiar Port!",
+     "You loses 4 life (now 5).",
+     "Peculiar Port is struck for 4.",
+     "Wild Fanatic moves to d3.",
+     "Wild Fanatic attacks Peculiar Port!",
+     "You loses 2 life (now 3).",
+     "Peculiar Port is struck for 2.",
+     "Skeleton attacks Peculiar Port!",
+     "You loses 1 life (now 2).",
+     "Peculiar Port is struck for 1.",
+     "Computer plays Arid Desert at (1,4).",
+     "Computer casts Quarrelsome Kobolds.",
+     "Redcap Powries moves to c1.",
+     "Redcap Powries attacks Interrogator!",
+     "Sturmgeist defends!",
+     "Sturmgeist takes 3 damage.",
+     "Redcap Powries takes 3 damage.",
+     "Sturmgeist dies. (killed by Redcap Powries)",
+     "Redcap Powries dies. (killed by Sturmgeist)",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Slobbermaw takes 2 damage."
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "change": 781,
+    "log": [
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Slobbermaw moves to d2.",
+     "Slobbermaw attacks Innsmouth Dock!",
+     "You loses 4 life (now 0).",
+     "Interrogator is at death's door!",
+     "Innsmouth Dock is struck for 4.",
+     "Computer casts War Horse.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Quarrelsome Kobolds moves to c2.",
+     "War Horse moves to b1.",
+     "Computer draws a card from their atlas.",
+     "Polar Explorers takes 2 damage.",
+     "Polar Explorers dies. (killed by Quarrelsome Kobolds)",
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "You casts Polar Bears.",
+     "You concedes."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796253700227,
