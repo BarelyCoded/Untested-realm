@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T22:27:23.341Z",
+ "savedAt": "2026-12-02T22:27:45.093Z",
  "codeCommit": "33cfe84",
  "finished": true,
  "winner": "Computer",
@@ -1100,6 +1100,7 @@
   ],
   "rejected": 0
  },
+ "review": "Decided by: the human's avatar was already at death's door by turn 20, so any one hit was lethal, and the computer sat on 2 life for 16 turns without the human finding the last 2 damage. The stolen Wild Fanatic finally got the avatar on turn 36.\n\nKey moments:\n- Turn 14: Poison Nova killed Vile Imp, Sling Pixies and Gibbous Nightgaunts at once. You had spread several low-toughness minions into one sweep. Holding one back or keeping them on separate sites was better. This was your error.\n- Turns 17-18: The computer was at 7 life, but Blaze of Glory with Redcap Powries killed Wild Fanatic and Gyre Hippogriffs and cut your avatar from 9 to 5 once Dragonettes hit it. Sending the Fanatic to attack Wuthering Heights left the board open to that counter. This was a trade against you, not a clear bot misplay.\n- Turn 19-20: You got the computer to 3 life, but Infiltrate stole your freshly cast Wild Fanatic and Dragonettes dropped your avatar to death's door. The computer's own Mobbed Court cost it life, yet it still survived at 2. I can't tell from the log whether you had any way to deal those last 2 points that turn.\n- Turn 36: Your avatar stood at e1 beside the stolen Fanatic. Stealth attacks can't be defended, so it died on the spot. Your turn 35 spent Lone Wolf's attack on a Skeleton token instead. Keeping the avatar away from the Fanatic, or killing the Fanatic, was the safer play.\n\nFor you: once your avatar is at 0 life, treat any stealth unit within one move of it as a lethal threat. Keep the avatar out of its reach, or remove it first. Also don't cast the same cheap Wild Fanatic into a deck that has Infiltrate.\n\nFor the bot: it is sloppy with its own resources. It played Mobbed Court while at 7 life, which then cost it life each turn. It cast Redcap Powries on turn 26 with nothing to attack, so it died \"turning on itself\". It also cast Torshammar Trinket repeatedly just to see it fly back. On turn 24 the engine would have put Saracen Raiders at b3, not d1. I saw no clear rules errors by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796249262884,
