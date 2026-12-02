@@ -1,11 +1,352 @@
 {
- "savedAt": "2026-12-02T23:15:57.906Z",
+ "savedAt": "2026-12-02T23:15:58.348Z",
  "codeCommit": "0cb2db9",
  "finished": true,
  "winner": "Computer",
  "turns": 10,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 10,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -167
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -88
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -139
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 7
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": -20
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     8
+    ],
+    "score": 259
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     8
+    ],
+    "score": 219
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     4,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     8
+    ],
+    "score": 614
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     4,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     8
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 5,
+    "player": 1,
+    "change": 95,
+    "log": [
+     "— Turn 4: You —",
+     "You draws a card from their atlas.",
+     "You plays Deep Sea at (3,2).",
+     "You casts Men of Leng.",
+     "— Turn 5: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Rift Valley at (2,3).",
+     "Computer casts Quarrelsome Kobolds.",
+     "Men of Leng takes 2 damage.",
+     "Men of Leng dies. (killed by Quarrelsome Kobolds)"
+    ]
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 252,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their spellbook.",
+     "You plays Tundra at (4,1).",
+     "You casts Magellan Globe.",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays River of Blood at (4,4).",
+     "Quarrelsome Kobolds moves to c2.",
+     "Quarrelsome Kobolds attacks Deep Sea!",
+     "You loses 2 life (now 18).",
+     "Deep Sea is struck for 2.",
+     "Computer casts Colicky Dragonettes.",
+     "Skeleton moves to c1.",
+     "Skeleton attacks Lighthouse!",
+     "You loses 1 life (now 17).",
+     "Lighthouse is struck for 1.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Deep Sea!",
+     "You loses 1 life (now 16).",
+     "Deep Sea is struck for 1.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Interrogator takes 2 damage (life 14)."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "change": 1281,
+    "log": [
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Saracen Raiders.",
+     "Colicky Dragonettes moves to c1.",
+     "Colicky Dragonettes attacks Polar Bears!",
+     "Polar Bears takes 3 damage.",
+     "Colicky Dragonettes takes 3 damage.",
+     "Polar Bears dies. (killed by Colicky Dragonettes)",
+     "Colicky Dragonettes dies. (killed by Polar Bears)",
+     "Quarrelsome Kobolds moves to c1.",
+     "Quarrelsome Kobolds attacks Lighthouse!",
+     "You loses 2 life (now 12).",
+     "Lighthouse is struck for 2.",
+     "Saracen Raiders moves to c1.",
+     "Saracen Raiders attacks Interrogator!",
+     "Interrogator takes 3 damage (life 9).",
+     "Saracen Raiders takes 1 damage.",
+     "Skeleton attacks Deep Sea!",
+     "You loses 1 life (now 8).",
+     "Deep Sea is struck for 1.",
+     "Skeleton attacks Lighthouse!",
+     "You loses 1 life (now 7).",
+     "Lighthouse is struck for 1."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796253157217,
