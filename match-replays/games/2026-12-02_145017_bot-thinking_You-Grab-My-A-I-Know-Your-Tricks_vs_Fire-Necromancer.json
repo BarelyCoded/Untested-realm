@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T15:06:02.537Z",
+ "savedAt": "2026-12-02T15:06:21.138Z",
  "codeCommit": "5936f51",
  "finished": true,
  "winner": "You",
@@ -623,6 +623,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by wiping the Computer's board with Whirling Blades on turn 11, then pushing its Necromancer to death's door and finishing it on turn 17.\n\nKey moments:\nTurn 10: the Computer sent Skeleton and Morgana le Fay into Troll Bridge. Morgana took 2 damage, and its whole board ended up in reach of one sweep. It is the Computer's worst error here, though the log doesn't show whether it could have known the sweep was coming.\nTurn 11: your best turn (swing of about -417). Whirling Blades killed Morgana, Skeleton and Kobolds and hit the Necromancer for 3. Phase Assassin and Sissi then took it from 8 life to 3. It was well played.\nTurn 15: the key mistake was yours. The Stag hit Mobbed Court and the Computer dropped to 0 life, at death's door. Sissi then shot Wild Fanatic instead of the Necromancer. She had shot the Necromancer on turns 5, 9, 11 and 13, so it was very likely in range, and any damage would probably have won on the spot. The game ran two more turns and you fell to 8 life. I can't confirm the exact range from the log.\nTurn 12: the Computer's Firebolts killed your Phase Assassin, which was a good, cheap answer.\n\nFor you: once the opposing avatar is at 0 life, check every source of damage against it before using anything else. Also, Mobbed Court's \"bays for blood\" cost you about 1 life per spell on turns 13 and 15, so count that cost before casting extra spells.\n\nFor the bot: at 1 life on turn 14, it still spent its turn on Active Volcano and a Wild Fanatic attack into your defenders, instead of protecting its avatar. The engine re-check would have put the Volcano at d2 instead. It also keeps feeding single minions into Troll Bridge tolls and damage. On the simulator side, the Whirling Blades kills were credited to \"Interrogator\" and \"Phase Assassin\", which looks like a log attribution quirk. The turn 5 life loss of 3 for the Computer is also unexplained in the log. I can't say whether either affected the game.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796223017921,
