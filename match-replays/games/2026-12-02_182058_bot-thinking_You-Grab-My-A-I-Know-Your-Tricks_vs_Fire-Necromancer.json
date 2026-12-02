@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T18:26:16.133Z",
+ "savedAt": "2026-12-02T18:26:42.516Z",
  "codeCommit": "9524e0e",
  "finished": true,
  "winner": "Computer",
@@ -527,6 +527,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won a grind in which the human ran out of cards and board presence from turn 9 onward, then lost 3-4 life per turn to attacks on their own sites.\n\nKey moments:\nTurn 9 (You): the board was close (score -29). You spent the turn on Spire and Swap, which just traded Màzuj Ifrit and Barging Barghest, and moved Polar Bears to c1. On turn 10 Ifrit killed Sturmgeist and Barghest hit Spire, a +241 swing for the bot. The report gives no engine alternative here, but Swap gained nothing visible and Sturmgeist was left in Ifrit's reach.\n\nTurn 11 (You): Polar Bears attacked the Necromancer and traded with Colicky Dragonettes, a fair trade. It left you with zero minions and only a land drop (Deep Sea) that turn. From then the bot's Ifrit, Barghest and Siege Giant hit your sites freely.\n\nTurn 13 (You): you cast Atlantean Fate with no minions on your side. The log doesn't show it doing anything, and you didn't develop a defender. The bot's power went 14 to 18 afterward.\n\nFor you: you had 7 sites against 5 but only 0-1 cards in hand from turn 9. Aim to keep cheap minions in hand to hold the line, and avoid spending a turn on a spell that doesn't change the board. After the turn-5 Bears attack and the turn-6 Fox loss, count how much damage each site can take before you commit minions forward.\n\nFor the bot: it loses 2 life every turn from turn 10 (20 down to 8 by turn 14). The log doesn't say why, so it may be a self-inflicted cost or a simulator quirk. It also let Polar Bears hit the Necromancer for 3 on turn 7 and lost a Skeleton on turn 5, so its early defense was loose. Its attacks on sites went unopposed because you had no minions left. I see no clear rules errors; the death's-door message at 0 life is consistent with the game's rules.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796235658006,
