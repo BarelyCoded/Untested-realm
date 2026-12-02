@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T14:10:56.149Z",
+ "savedAt": "2026-12-02T14:11:16.088Z",
  "codeCommit": "2361d59",
  "finished": true,
  "winner": "You",
@@ -705,6 +705,7 @@
   ],
   "rejected": 0
  },
+ "review": "Your ranged minions (Sissi Marksmen and The White Death) pinged Archimago down turn after turn, and the Computer never dealt with them, so you finished it on turn 20.\n\nKey moments:\n- Turn 8: Sissi's shot also cost the Computer 3 life, and Grapple Shot added 2 more, taking it from 20 to 13. That was the biggest swing for you (-175 in the engine score). Good play from you.\n- Turn 12-13: You cast Lone Wolf into an empty board, and Archangel Michael arrived and killed it with 4 damage. Order of the White Wing then hit Spire for 3. The engine score swung +162 to the Computer. I can't tell from the log whether you could have held Lone Wolf back, but your life total started falling here.\n- Turn 16: You took the Computer from 5 to 1 life with two shots and two site attacks. That was one point short of lethal. You spent the rest of the turn on Gibbous Nightgaunts and Phase Assassin, and Bury killed the Nightgaunts next turn.\n- Turn 19: The Computer was at 0 life (death's door). It used Bury and Lightning Bolt to your face (3 damage, to 8) and traded Order of the White Wing for Phase Assassin. It did nothing about your shooters, and Sissi finished it on turn 20.\n\nFor you: when the opponent is at 1 life, count every damage source before committing mana elsewhere. Keep your shooters in reach of the avatar and protected. The same Sissi shot that won on turn 20 was available on turn 16 if one more point of reach had been found. Also, don't cast a lone creature into an open Michael threat.\n\nFor the bot: it repeatedly sent Order of the White Wing at your sites (Spire, Troll Bridge) while its own avatar was being shot to death. It never spent a Lightning Bolt or Bury on Sissi or The White Death. The engine's first move agreed with the bot on turns 7, 15 and 19, so those were not clear errors in the search. I see no simulator rules mistakes; the take-backs in the log were yours.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796219928009,
