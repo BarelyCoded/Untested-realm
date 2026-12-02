@@ -1,11 +1,442 @@
 {
- "savedAt": "2026-12-02T16:22:47.274Z",
+ "savedAt": "2026-12-02T16:22:47.707Z",
  "codeCommit": "9524e0e",
  "finished": true,
  "winner": "Computer",
  "turns": 12,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 12,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -125
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -152
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 10
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -45
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 107
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     16,
+     14
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": 43
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     8,
+     14
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     10
+    ],
+    "score": 339
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     8,
+     11
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": 193
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     0,
+     11
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     9
+    ],
+    "score": 736
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     0,
+     11
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 662
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     0,
+     11
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     6
+    ],
+    "power": [
+     0,
+     12
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 159,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Active Volcano at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Fields of Phyxis at (3,2).",
+     "You casts Toolbox.",
+     "Interrogator picks up Toolbox."
+    ]
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "change": 107,
+    "log": [
+     "— Turn 4: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Arid Desert at (3,3).",
+     "Computer casts War Horse.",
+     "War Horse moves to c2.",
+     "War Horse attacks Fields of Phyxis!",
+     "You loses 2 life (now 18).",
+     "Fields of Phyxis is struck for 2.",
+     "— Turn 5: You —",
+     "You draws a card from their spellbook.",
+     "You plays River Rapids at (4,2).",
+     "You casts Polar Bears."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": 232,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays Mountain Peaks at (2,1).",
+     "You casts Sphere of Animosity.",
+     "Polar Bears moves to c4.",
+     "Polar Bears attacks Necromancer!",
+     "This attack can't be defended.",
+     "Necromancer takes 3 damage (life 17).",
+     "Polar Bears takes 1 damage.",
+     "Computer loses 3 life (now 14).",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Court of Equity at (4,3).",
+     "Barging Barghest moves to c2.",
+     "Barging Barghest attacks Fields of Phyxis!",
+     "You loses 3 life (now 13).",
+     "Fields of Phyxis is struck for 3.",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to c2.",
+     "Redcap Powries attacks Fields of Phyxis!",
+     "You loses 3 life (now 10).",
+     "Fields of Phyxis is struck for 3.",
+     "War Horse attacks River Rapids!",
+     "You loses 2 life (now 8)."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "change": 397,
+    "log": [
+     "— Turn 9: You —",
+     "You draws a card from their spellbook.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Lightning Bolt.",
+     "Barging Barghest takes 3 damage.",
+     "Barging Barghest dies. (killed by Interrogator)",
+     "You draws a card from their atlas.",
+     "Polar Bears attacks Necromancer!",
+     "This attack can't be defended.",
+     "Necromancer takes 3 damage (life 11).",
+     "Polar Bears takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Redcap Powries moves to c1.",
+     "Redcap Powries attacks Interrogator!",
+     "Interrogator takes 3 damage (life 5).",
+     "Redcap Powries takes 1 damage.",
+     "War Horse attacks River Rapids!",
+     "You loses 2 life (now 3).",
+     "River Rapids is struck for 2.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Fields of Phyxis!",
+     "You loses 1 life (now 2)."
+    ]
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "change": 764,
+    "log": [
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You casts Polar Bears.",
+     "Interrogator moves to b1.",
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Wuthering Heights at (2,4).",
+     "Computer casts Infiltrate.",
+     "Computer gains control of Polar Bears!",
+     "Redcap Powries moves to b1.",
+     "Redcap Powries attacks Interrogator!",
+     "Death blow! Interrogator is defeated.",
+     "Redcap Powries takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796228283172,
