@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T20:16:28.141Z",
+ "savedAt": "2026-12-02T20:16:49.432Z",
  "codeCommit": "a7668b9",
  "finished": true,
  "winner": "Computer",
@@ -933,6 +933,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by attrition. A steady stream of 1-damage Skeleton hits took you from 20 life to single digits, while the Computer's Infiltrate stole your best minions, and Blaze of Glory then wiped your board.\n\nKey moments:\n\nTurn 9-10 (+193): You spent the turn on Landmass, Lightning Bolt on a token and a Gibbous Nightgaunts attack. The Computer replied with Infiltrate and took the Nightgaunts. Exposing your best minion to an opponent who had already shown control tricks was your error. The report doesn't say what the engine would have played instead.\n\nTurn 11-12 (+200): You cast Daperyll Vampire, and the Computer Infiltrated it on its next turn. This was the same mistake, and you walked into a repeat. Two stolen minions left you with almost no board while the Skeletons kept coming.\n\nTurn 25-26 (+362): On turn 25 Interrogator attacked a Skeleton and dropped to 5 life. On turn 26 the Computer's Màzuj Ifrit with Blaze of Glory hit three of your minions. It killed Phase Assassin and Fey Changeling and left Interrogator at 0 life. Both sides contributed: you had already lowered your own life total, and the Computer found a clean combo.\n\nTurn 30: Interrogator was at 0 life for four turns and died to Sinkhole. After turn 26 the game was effectively lost, and the log doesn't show whether any defence was available.\n\nFor you: your avatar's life is your clock, so stop attacking with it into chip damage. Keep a cheap defender near the Windmill and Deep Sea edge to kill Skeleton tokens, and hold back your best minion when the opponent has Infiltrate-style tricks.\n\nFor the bot: it pays real life for its own spells through Mobbed Court, going from 17 to 10 on turns 24-26. On turn 24 it cast Màzuj Ifrit and lost it to your Fey Changeling's bounce, which wasted a turn. It also fed Skeletons one at a time into your avatar and minions, giving you free kills. I see no clear rules mistakes in the log. The turn 13 \"took back\" is a simulator undo, and the log doesn't explain how Sinkhole delivered the death blow.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796241561512,
