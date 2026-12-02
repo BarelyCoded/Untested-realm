@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T23:28:53.791Z",
+ "savedAt": "2026-12-02T23:29:11.279Z",
  "codeCommit": "0cb2db9",
  "finished": true,
  "winner": "Computer",
@@ -610,6 +610,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by tempo and life. The Computer's Slobbermaw hit your sites for 4 on turns 13, 15 and 17 and was never blocked or killed, while Firebolts wiped out your small minions.\n\nKey moments:\n- Turn 8 (you): Highland Falconer attacked Barging Barghest first and died for 1 damage. Jussi Puffins then finished it and also died, so you lost two minions for one. Attacking with only one of them, or holding back until the Barghest could be killed cleanly, was better. This was the first real swing, +93 for the Computer.\n- Turns 9 and 13 (you, set-up): Sissi Marksmen died to Firebolts both times, along with Fine Courser. Your small minions were a poor match against a deck with that spell, and the report shows the big swing starting at turn 13.\n- Turns 13-15 (you): Slobbermaw struck Peculiar Port for 4 each turn with no defender. Your turn 14 play, Sturmgeist, did not stop it. The report doesn't show a better line, but nothing was kept back to block or kill it, and that is where the game was lost.\n- Turns 14 and 16 (you): Each minion you cast cost 1 life to the Mobbed Court's \"bays for blood\" effect. At 2 life, casting Polar Explorers was a real cost, and it died to Kobolds the next turn.\n\nFor you: when the Computer has a Mobbed Court and a 4-power minion hitting your sites, deal with the threat before developing more minions. Check the life cost of each cast, and keep a blocker or removal ready for the big attacker.\n\nFor the bot: its play looked sound. Its one questionable move was Redcap Powries on turn 15, which attacked into the Sturmgeist defender and traded evenly. I can't confirm any rules mistakes, but a few log lines look odd. Jussi Puffins \"dies\" on turn 8 and then moves on turn 12. \"Skeleton dies\" appears with no cause on turn 11. Slobbermaw takes 2 damage on turn 15 with no cause shown.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796253700227,
