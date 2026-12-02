@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-02T19:55:19.050Z",
+ "savedAt": "2026-12-02T19:55:41.182Z",
  "codeCommit": "1f39566",
  "finished": true,
  "winner": "Computer",
@@ -858,6 +858,7 @@
   ],
   "rejected": 0
  },
+ "review": "Computer won by wearing you down with undefendable and site attacks, and then finishing your avatar once it sat at death's door.\n\nKey moments:\n- Turns 11-13: Siege Giant hit Troll Bridge for 4, then Rustic Village for 4, and Vile Imp hit Innsmouth Dock for 2, taking you from 18 to 8. On turn 12 you sent Cloud Spirit to hit River of Blood for 2 instead of keeping blockers back to deal with the Giant. That was a bad trade, and Detonate then killed the Spirit. The error was yours.\n- Turn 15: Infiltrate stole your Headless Haunt. On turn 19 it struck Innsmouth Dock for 4 with Stealth, so it could not be defended. Morgana le Fay then did the same to Interrogator, leaving you at 0 life. Putting a Haunt on the board with the opponent holding that steal effect cost you here. The engine's turn 19 re-check starts with an atlas draw, which tells us little.\n- Turn 20: This was your best turn. Arc Lightning killed Siege Giant, the Haunt killed Morgana, and Nightgaunts hit the Necromancer, leaving Computer at 11. It was too late to undo the earlier life loss.\n- Turns 22-25: On turn 22 you moved Interrogator to b2. On turn 25 Saracen Raiders hit it there for the Death blow. The log doesn't show whether you could have defended it, so I can't say what the exact fix was.\n\nFor you: once your avatar is at 0 life, any hit ends the game. Keep it behind blockers, don't step it forward, and treat stealth and ranged threats as lethal. Earlier, hold minions back to defend when your sites are being hit.\n\nFor the bot: it feeds a Skeleton into Interrogator's passive damage nearly every turn, which is free value for you. It also keeps casting Siege Giant into your removal; the Giant died to Arc Lightning on turn 20 and to Nightgaunts on turn 22. I see no clear rules errors, though the Torshammar Trinket sequence on turn 23 looks odd.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796240398846,
