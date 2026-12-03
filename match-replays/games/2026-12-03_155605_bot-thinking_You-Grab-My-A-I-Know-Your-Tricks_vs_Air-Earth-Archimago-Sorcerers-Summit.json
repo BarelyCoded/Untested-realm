@@ -1,11 +1,607 @@
 {
- "savedAt": "2026-12-03T16:08:27.621Z",
+ "savedAt": "2026-12-03T16:08:29.064Z",
  "codeCommit": "e5f00d4",
  "finished": true,
  "winner": "You",
  "turns": 18,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 18,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -191
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -215
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -93
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -120
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -56
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -136
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -67
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     7,
+     2
+    ],
+    "score": -221
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     6
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     7,
+     2
+    ],
+    "score": -229
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     14
+    ],
+    "hand": [
+     0,
+     6
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     12,
+     2
+    ],
+    "score": -345
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     0,
+     4
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     12,
+     6
+    ],
+    "score": -178
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     15,
+     6
+    ],
+    "score": -323
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     1,
+     5
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     12,
+     6
+    ],
+    "score": -202
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     9
+    ],
+    "hand": [
+     1,
+     5
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     15,
+     6
+    ],
+    "score": -466
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     20,
+     9
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     11,
+     8
+    ],
+    "score": -345
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     11,
+     2
+    ],
+    "score": -927
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -996
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 1,
+    "change": 98,
+    "log": [
+     "— Turn 2: You —",
+     "You draws a card from their spellbook.",
+     "You plays Lighthouse at (3,1).",
+     "You casts Ring of Morrigan.",
+     "— Turn 3: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Gnome Hollows at (3,3).",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "Computer casts Highgate Guide."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "change": -162,
+    "log": [
+     "— Turn 8: You —",
+     "You draws a card from their atlas.",
+     "You plays Troll Bridge at (3,2).",
+     "You casts Lone Wolf.",
+     "Lugbog Cat takes 1 damage.",
+     "You gains 1 life (now 20).",
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Highgate Guide moves to b4."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "change": -143,
+    "log": [
+     "— Turn 13: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Magic Missiles with Paladins of Bazia.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf takes 1 damage.",
+     "Lone Wolf dies. (killed by Paladins of Bazia)",
+     "Computer draws a card from their atlas.",
+     "Computer casts Gift of the Wolf.",
+     "Computer draws a card from their spellbook.",
+     "Highgate Guide moves to c4.",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Paladins of Bazia moves to c3.",
+     "— Turn 14: You —",
+     "You draws a card from their spellbook.",
+     "Phase Assassin moves to c4.",
+     "Phase Assassin attacks Archimago!",
+     "Phase Assassin has Stealth: this attack can't be defended.",
+     "Phase Assassin loses Stealth.",
+     "Archimago takes 3 damage (life 17).",
+     "Phase Assassin takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "Lugbog Cat moves to b3.",
+     "Lugbog Cat attacks Wormelow Tump!"
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": -651,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You casts Grapple Shot.",
+     "Paladins of Bazia's ward breaks — the ability cannot touch it.",
+     "Archimago takes 3 damage (life 6).",
+     "Phase Assassin loses Stealth.",
+     "Computer loses 3 life (now 3).",
+     "Jussi Puffins attacks Archimago!",
+     "This attack can't be defended.",
+     "Archimago takes 2 damage (life 1).",
+     "Jussi Puffins takes 1 damage.",
+     "Computer loses 3 life (now 0).",
+     "Archimago is at death's door!",
+     "Phase Assassin attacks Highgate Guide!",
+     "Highgate Guide takes 3 damage.",
+     "Phase Assassin takes 2 damage.",
+     "Highgate Guide dies. (killed by Phase Assassin)",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Lightning Bolt.",
+     "Paladins of Bazia takes 1 damage.",
+     "You gains 1 life (now 20).",
+     "Paladins of Bazia takes 3 damage.",
+     "Paladins of Bazia dies. (killed by Interrogator)",
+     "Highland Falconer moves to c2."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 7,
+    "played": [
+     "Avatar: tap to PLAY Lone Tower at d1",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Lone Tower at d1",
+    "same": true
+   },
+   {
+    "turn": 13,
+    "played": [
+     "CAST Magic Missiles direction backward, cast by Paladins of Bazia at c1",
+     "Avatar: tap to DRAW a site from the atlas",
+     "CAST Gift of the Wolf targeting Paladins of Bazia at c1",
+     "Highgate Guide at d1 moves to c1",
+     "ABILITY \"echo\" of Archimago at c1",
+     "Paladins of Bazia at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Magic Missiles direction backward, cast by Paladins of Bazia at c1",
+    "same": true
+   },
+   {
+    "turn": 15,
+    "played": [
+     "CAST Root Spider at d2 (underground)",
+     "Avatar: tap to PLAY Dark Tower at b1",
+     "CAST Bury targeting Lugbog Cat (enemy) at d2",
+     "Paladins of Bazia at c2 moves to c3",
+     "ABILITY \"echo\" of Archimago at c1",
+     "Highgate Guide at c1 stays and ATTACKS Jussi Puffins (enemy) at c1 {may be defended by: Phase Assassin (3)}",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Root Spider at d2 (underground)",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796313365761,
