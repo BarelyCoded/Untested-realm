@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-03T16:08:29.064Z",
+ "savedAt": "2026-12-03T16:08:31.471Z",
  "codeCommit": "e5f00d4",
  "finished": true,
  "winner": "You",
@@ -602,6 +602,7 @@
   ],
   "rejected": 0
  },
+ "review": "(no review: Not allowed.)",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796313365761,
