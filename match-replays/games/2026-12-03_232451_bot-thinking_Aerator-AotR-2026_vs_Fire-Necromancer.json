@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-03T23:45:22.336Z",
+ "savedAt": "2026-12-03T23:45:41.562Z",
  "codeCommit": "f74873f",
  "finished": true,
  "winner": "You",
@@ -916,6 +916,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by racing the Computer's Necromancer: your evasive attackers took it from 8 to 2 life on turn 24, and a stealth hit and a Rolling Boulder finished it.\n\nKey moments:\n\nTurn 13 (you). Màzuj Ifrit hit Wuthering Heights for 4 and your life dropped to 11. Your turn-12 Arcane Barrage cleared Dragonettes and three Skeletons but left the Ifrit untouched. You did not deal with the real threat until turn 16.\n\nTurn 16 (you). You played Free City and your life went from 11 to 7. You then took back part of the sequence, and your life stayed at 7 for the rest of the game. Whirling Blades killed the Ifrit and Barghest anyway, so the kill was good, but the 4 life was costly. From the log I can't tell exactly what the take-backs did.\n\nTurn 23 (Computer). It moved the Necromancer to c3 and cast Redcap Powries, which could not attack an Airborne unit and killed itself. The Necromancer ended the turn within reach of your flyers. The engine agrees with casting Powries first but not with the rest of the line.\n\nTurn 24 (you). This was the game-winning turn. Bats, Daperyll Vampire and Hippogriffs hit the exposed Necromancer, taking it from 8 to 2 life, a swing of -422 for the Computer.\n\nTurn 25 (you). Lava Flow killed all three attackers at once because they were stacked on c3.\n\nFor you: Against a fire deck (Flame Strike on turn 21, Lava Flow on turn 25), don't leave all your units on one tile. Keep a reserve back, since each sweep cost you two or three units.\n\nFor the bot: It leaves its avatar in range of flyers at low life, and it spends cards on effects that do nothing, such as Powries on turn 23. On turn 27, at 0 life, it again cast Torshammar Trinket for a lone Skeleton to trade with Gossamer Ghost. The engine would have cast Vile Imp at b2 instead of d2 and did not prioritise guarding the avatar. I saw no clear rules mistakes by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796340291543,
