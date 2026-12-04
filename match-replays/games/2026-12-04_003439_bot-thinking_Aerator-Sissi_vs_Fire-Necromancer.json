@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T00:54:11.084Z",
+ "savedAt": "2026-12-04T00:54:34.472Z",
  "codeCommit": "70e5dd9",
  "finished": true,
  "winner": "You",
@@ -996,6 +996,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game came down to a life race in which the Mobbed Court drained both players until each was at 0. You then landed the last blow, Zap on turn 30, while the bot kept spending life on its own spells.\n\nKey moments:\n- T12: Whirling Blades through Forsaken killed War Horse and a Skeleton, and Forsaken hit the Necromancer, taking the bot from 20 to 11. The bot never got ahead on life after that. This was your best swing.\n- T21-22: The bot's Morgana le Fay walked to d3 and could not attack, because only Airborne units can attack an Airborne unit. The engine would have attacked the site at b2, where Stealth meant no defender could stop it. On T22 your Legion of Gall pushed Rolling Boulder through Skeleton, Morgana, Skeleton and the Necromancer, dropping it to 4. This was a bot error followed by a strong play from you.\n- T24-25: You cast Sphere of Animosity (10 life, then drained to 9) and moved Bats and Phase Assassin away from the Manor. On T25 Redcap Powries and two Skeletons hit the Manor, taking you from 10 to 1. Leaving a defender home was the better play.\n- T26: Chaos Twister, plus a Court drain, put you at 0 life, at death's door. It worked this time, but you had no margin left.\n\nFor you: count the Mobbed Court drain as part of every spell's cost. Keep a blocker on the Manor, and avoid casting when it leaves you one hit from losing.\n\nFor the bot:\n- It wastes moves on attacks that cannot work, like Morgana at T21.\n- At 0 life on T29 it cast War Horse, Blaze of Glory and Jihad, which cost it 4 life through the Court. The engine would have cast the War Horse at a different site, and the horse died to its own Blaze of Glory.\n- It never went for your avatar while you were at 0 life.\n\nThe log also shows the T28 Necromancer at life 1 while the Computer is \"now 0\". That looks like a display inconsistency, but the log is too thin to say more.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796344479695,
