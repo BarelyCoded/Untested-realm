@@ -1,11 +1,759 @@
 {
- "savedAt": "2026-12-04T20:49:48.715Z",
+ "savedAt": "2026-12-04T20:49:49.554Z",
  "codeCommit": "ef3507a",
  "finished": true,
  "winner": "Computer",
  "turns": 22,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 22,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -182
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -182
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -228
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -140
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -233
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     3
+    ],
+    "score": -71
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     19
+    ],
+    "hand": [
+     2,
+     6
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": -256
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     19
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": -1
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     19
+    ],
+    "hand": [
+     1,
+     6
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     4
+    ],
+    "score": -168
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     19
+    ],
+    "hand": [
+     1,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 87
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     19
+    ],
+    "hand": [
+     1,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 142
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     19
+    ],
+    "hand": [
+     1,
+     7
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     9
+    ],
+    "score": 286
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     19
+    ],
+    "hand": [
+     1,
+     8
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     9
+    ],
+    "score": 291
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     12,
+     19
+    ],
+    "hand": [
+     1,
+     6
+    ],
+    "units": [
+     0,
+     5
+    ],
+    "power": [
+     0,
+     13
+    ],
+    "score": 475
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     12,
+     15
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": 198
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     8,
+     15
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     8
+    ],
+    "score": 403
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     8,
+     13
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": 195
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     0,
+     10
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 562
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     10
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 378
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     10
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 506
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     10
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": 232
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     0,
+     10
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 9,
+    "player": 0,
+    "change": 88,
+    "log": [
+     "— Turn 8: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Steppe.",
+     "Computer plays Steppe at (5,3).",
+     "Computer casts Infiltrate.",
+     "Computer gains control of Witherwing Hero!",
+     "Infiltrate is consumed by the Kor Crematory's flames.",
+     "Fine Courser takes 1 damage.",
+     "Fine Courser is consumed by the Kor Crematory's flames.",
+     "Fine Courser dies.",
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Open Mausoleum at (5,2).",
+     "A Skeleton token appears.",
+     "You casts The Black Plague.",
+     "Colicky Dragonettes is consumed by the Kor Crematory's flames.",
+     "Colicky Dragonettes dies."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 310,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Saracen Raiders.",
+     "Saracen Raiders moves to d2.",
+     "Saracen Raiders attacks Perilous Bridge!",
+     "You loses 3 life (now 17).",
+     "Perilous Bridge is struck for 3.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Remote Desert.",
+     "Computer plays Remote Desert at (4,3).",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Witherwing Hero moves to c2.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator moves to c2.",
+     "You casts Arcane Barrage.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders is consumed by the Kor Crematory's flames.",
+     "Saracen Raiders dies.",
+     "Arcane Barrage is consumed by the Kor Crematory's flames.",
+     "The Black Plague is consumed by the Kor Crematory's flames."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": 189,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator moves to c3.",
+     "You casts Rolling Boulder.",
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Computer casts Redmane Hyena.",
+     "Vile Imp moves to c3.",
+     "Morgana le Fay moves to e2.",
+     "Morgana le Fay attacks Open Mausoleum!",
+     "Morgana le Fay has Stealth: this attack can't be defended.",
+     "Morgana le Fay loses Stealth.",
+     "You loses 3 life (now 14).",
+     "Open Mausoleum is struck for 3.",
+     "Interrogator takes 2 damage (life 12)."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "change": -72,
+    "log": [
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator: Push the Rolling Boulder.",
+     "Vile Imp takes 4 damage.",
+     "Pathfinder takes 4 damage (life 15).",
+     "Redmane Hyena takes 4 damage.",
+     "The Boulder thunders to a stop at (5,3).",
+     "Vile Imp is consumed by the Kor Crematory's flames.",
+     "Vile Imp dies.",
+     "Redmane Hyena is consumed by the Kor Crematory's flames.",
+     "Redmane Hyena dies.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "Toolbox is consumed by the Kor Crematory's flames.",
+     "You casts Lightning Bolt.",
+     "Morgana le Fay takes 3 damage.",
+     "Lightning Bolt is consumed by the Kor Crematory's flames.",
+     "Morgana le Fay is consumed by the Kor Crematory's flames.",
+     "Morgana le Fay dies. (killed by Interrogator)",
+     "Monstrous Lion is discarded — only its bonded caster could cast it.",
+     "Toolbox is discarded — only its bonded caster could cast it.",
+     "Flame of the First Ones is discarded — only its bonded caster could cast it.",
+     "You casts Bitter Departed.",
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "change": 183,
+    "log": [
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to e2.",
+     "Redcap Powries attacks Open Mausoleum!",
+     "You loses 3 life (now 5).",
+     "Open Mausoleum is struck for 3.",
+     "Witherwing Hero moves to c3.",
+     "Witherwing Hero attacks Interrogator!",
+     "Witherwing Hero has Stealth: this attack can't be defended.",
+     "Witherwing Hero loses Stealth.",
+     "Interrogator takes 4 damage (life 1).",
+     "Witherwing Hero takes 1 damage.",
+     "Witherwing Hero's cover is blown — it returns to its owner.",
+     "Vesuvius: Sacrifice → 3 damage to each unit on nearby sites.",
+     "Quarrelsome Kobolds takes 3 damage.",
+     "Pathfinder takes 3 damage (life 10).",
+     "Bitter Departed takes 3 damage.",
+     "Interrogator takes 3 damage (life 0).",
+     "Interrogator is at death's door!",
+     "Witherwing Hero takes 3 damage.",
+     "Vesuvius is consumed by the Kor Crematory's flames.",
+     "Vesuvius is destroyed and reduced to rubble.",
+     "Witherwing Hero is consumed by the Kor Crematory's flames."
+    ]
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "change": 994,
+    "log": [
+     "— Turn 21: You —",
+     "You draws a card from their spellbook.",
+     "Free City: The city attacks an enemy unit here.",
+     "Free City attacks Monstrous Lion!",
+     "Monstrous Lion takes 3 damage.",
+     "Free City is struck for 4.",
+     "You casts Chaos Twister.",
+     "Monstrous Lion is placed on the back of the hand... and blown east!",
+     "Monstrous Lion crashes down at e3!",
+     "Monstrous Lion takes 4 damage.",
+     "Monstrous Lion is consumed by the Kor Crematory's flames.",
+     "Monstrous Lion dies. (killed by Interrogator)",
+     "Chaos Twister is consumed by the Kor Crematory's flames.",
+     "You casts Sissi Marksmen.",
+     "Interrogator moves to c2.",
+     "— Turn 22: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Betrayal.",
+     "Computer gains control of Sissi Marksmen!",
+     "Betrayal is consumed by the Kor Crematory's flames.",
+     "Sissi Marksmen moves to c2.",
+     "Sissi Marksmen attacks Interrogator!",
+     "Death blow! Interrogator is defeated.",
+     "Sissi Marksmen takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 14,
+    "played": [
+     "CAST Quarrelsome Kobolds at c1",
+     "CAST Redmane Hyena at b2",
+     "Vile Imp at b2 moves to c2",
+     "Morgana le Fay at a2 moves to a3 and ATTACKS THE SITE there {cannot be defended: Stealth}",
+     "END YOUR TURN"
+    ],
+    "engine": "Morgana le Fay at a2 moves to a3 and ATTACKS THE SITE there {cannot be defended: Stealth}",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796416892976,
