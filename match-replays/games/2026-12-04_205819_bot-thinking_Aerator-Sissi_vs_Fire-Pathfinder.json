@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T21:05:35.317Z",
+ "savedAt": "2026-12-04T21:05:51.239Z",
  "codeCommit": "ef3507a",
  "finished": true,
  "winner": "You",
@@ -769,6 +769,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game came down to a race to zero life: both avatars hit 0 on turns 20-21, and your Zap! on turn 23 landed first.\n\nKey moments:\n- Turn 14 (Computer's play, your loss): Vesuvius was sacrificed and killed your fresh Forsaken and Bitter Departed. Its Saracen Raiders and Redmane Hyena also hit your sites, leaving you at 9 life. That was the biggest swing of the game (+354 for the bot). Casting two small minions onto sites near an untouched Vesuvius was risky, and I can't tell from the log whether you could have known.\n- Turn 15 (you): The Black Plague killed the Hyena and turned things back toward you. It was your best turn.\n- Turn 20 (Computer): Warp Spasm on Angry Mob hit Gothic Tower for 6 and put you at 0. The engine would have cast The Great Famine instead. The bot's line also left its own avatar at 0 life and open to any damage, which cost it the game.\n- Turn 21 (you): Whirling Blades hit the Pathfinder for 5. The Legion of Gall attack then took it to 0 too, which set up your finish. Black Plague's discard also stripped its Disintegrate. On turn 22 the engine agrees with the bot's Sinterfee; it just had no way out.\n\nFor you: you lost most of your life to unblocked site attacks. Updraft Ridge alone took 3 damage from Saracen Raiders on turns 10, 14 and 16. Keep a cheap defender near your front sites, and think twice before spending a turn on a lone minion like Phase Assassin on turn 9, which died three turns later. You also relied on take-backs on turns 7 and 9. They won't be there against a stronger opponent.\n\nFor the bot: it lets its avatar's life drop very low. It took 3 from its own Vesuvius on turn 14, and it ended turn 20 at 0 life while you still held a hand with burn and Zap!. It also seems to favour a flashy damage line over the engine's preferred option. I see no clear rules mistakes by the simulator in this log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796417899406,
