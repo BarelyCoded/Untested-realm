@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T00:09:15.643Z",
+ "savedAt": "2026-12-04T00:09:24.227Z",
  "codeCommit": "f74873f",
  "finished": true,
  "winner": "You",
@@ -1140,6 +1140,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on a long grind: the Computer's Poison Nova and burn put you behind, but Sphere of Animosity plus flyers let you grind the Necromancer down while it could not heal or hit back.\n\nKey moments:\nTurn 7 (Computer): Two Firebolts took the Interrogator from 20 to 14. Sinkhole then destroyed your Bottomless Pit. The score swung about 150 toward the Computer. Your Interrogator sat exposed, and that was the earlier setup problem. The Computer played this well.\n\nTurn 13 (Computer): Poison Nova killed Gossamer Ghost, Witherwing Hero and Gyre Hippogriffs together, along with the Skeletons. You had committed three small minions to one area, and a single sweeper wiped out your board. Spreading threats or holding one back was the better play. The score only improved for you once you rebuilt.\n\nTurn 26 (You): Sphere of Animosity was the turning point. The Necromancer could no longer heal, and you could pressure it with Airborne units that it could not block or hit. The log shows it was hit down from 14 to 0 over turns 28 to 34, mostly by the Hippogriffs and Cloud Spirit.\n\nTurns 27 and 31 (Computer): The Hyena and then Morgana hit Wuthering Heights for 4 and 3. That took you from 8 to 0, \"death's door\". Interrogator was never lethally threatened afterward, so you survived by a very thin margin. The Computer did not find a way to get the last point of damage.\n\nFor you: you ran very low on life, reaching 0 on turn 31, and you nearly lost to a single extra hit. Guard your avatar's life earlier, for example by keeping a blocker near Wuthering Heights when the Hyena or Morgana can reach it.\n\nFor the bot: it kept ordering the Necromancer and Skeletons to attack Airborne units they cannot hit (\"Necromancer cannot attack: only Airborne units can attack an Airborne unit\"), which wasted actions. It also stayed in range of your flyers, so you could attack its avatar every turn without a defender. I see no clear rules mistake by the simulator in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796341567143,
