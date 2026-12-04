@@ -1,11 +1,566 @@
 {
- "savedAt": "2026-12-04T20:58:07.692Z",
+ "savedAt": "2026-12-04T20:58:08.125Z",
  "codeCommit": "ef3507a",
  "finished": true,
  "winner": "Computer",
  "turns": 18,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 18,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -182
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -182
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -319
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -142
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -261
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     1,
+     2
+    ],
+    "score": -127
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -310
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     16,
+     13
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": -93
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     16,
+     9
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -304
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     9
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 5
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     9
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 0
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     8,
+     9
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 63
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     8,
+     9
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 203
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 635
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": 249
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 648
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     12
+    ],
+    "score": 564
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     0,
+     9
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     4,
+     13
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": -137,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Vindictive Nation at (3,4).",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Dark Tower at (3,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 304,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Desert Bloom.",
+     "Computer plays Desert Bloom at (5,1).",
+     "Computer casts Colicky Dragonettes.",
+     "Vile Imp moves to c2.",
+     "Vile Imp attacks Dark Tower!",
+     "You loses 2 life (now 14).",
+     "Dark Tower is struck for 2.",
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You plays River Rapids at (4,1).",
+     "You casts Phase Assassin.",
+     "The Black Plague passes on."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": 572,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays Free City at (2,1).",
+     "You casts Rolling Boulder.",
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Colicky Dragonettes moves to c1.",
+     "Colicky Dragonettes attacks Interrogator!",
+     "Interrogator takes 3 damage (life 5).",
+     "Colicky Dragonettes takes 1 damage.",
+     "Computer casts Blaze of Glory.",
+     "Colicky Dragonettes charges into a blaze of glory (1 foes)!",
+     "Interrogator takes 3 damage (life 2).",
+     "Colicky Dragonettes takes 1 damage.",
+     "Vile Imp attacks Dark Tower!",
+     "You loses 2 life (now 0).",
+     "Interrogator is at death's door!",
+     "Dark Tower is struck for 2.",
+     "Pathfinder moves to e3.",
+     "Interrogator is immune to damage this turn."
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "change": 852,
+    "log": [
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "You casts Black Cat.",
+     "You draws a card from their atlas.",
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Betrayal.",
+     "Computer gains control of Black Cat!",
+     "Black Cat attacks Interrogator!",
+     "Death blow! Interrogator is defeated.",
+     "Black Cat takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 2,
+    "played": [
+     "END YOUR TURN"
+    ],
+    "engine": "END YOUR TURN",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796417391962,
