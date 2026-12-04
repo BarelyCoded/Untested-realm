@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T22:18:04.897Z",
+ "savedAt": "2026-12-04T22:18:24.568Z",
  "codeCommit": "ef3507a",
  "finished": true,
  "winner": "You",
@@ -722,6 +722,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by a race: the bot's pressure on your sites and Avatar never became lethal, while your airborne Gyre Hippogriffs hit an Avatar that couldn't defend against them.\n\nKey moments:\n- Turn 5 (you, good): Sissi Marksmen shot Pathfinder, and Forsaken hit Vesuvius for 4. That put the Computer on the back foot early.\n- Turn 6 (Computer): It sacrificed Vesuvius, which killed Forsaken. Using the site that way was fine for the bot. On turns 7 and 9 you added only The White Death and Char Omphalos, a slow stretch that let the bot set up Màzuj Ifrit and Siege Giant.\n- Turn 14 (Computer): Siege Giant and The White Death traded, and Ifrit hit your Den for 4. The log doesn't show whether holding back a defender would have prevented this.\n- Turns 16-17: Disintegrate banished Gibbous Nightgaunts and the Kobolds then killed Sissi Marksmen, an error on your side for leaving it exposed. Your reply, Gyre Hippogriffs, shattered Pathfinder's lance and left it at 2 life, which was the turning point.\n- Turns 19-21: Hippogriffs' attacks can't be defended. They put Pathfinder at death's door and then finished it. The score went from -444 to -1500.\n\nFor you: protect your key damage dealers. Marksmen was one of your best cards, and it died once its only escort was removed. Also, you got your flier out only on turn 17. Earlier evasive pressure would have ended the game sooner.\n\nFor the bot: it kept attacking sites with Kobolds on turn 18 while at 2 life, with no plan against an attack that can't be defended. On turn 20 it cast Monstrous Lion and moved Kobolds into Nightgaunts' interception, where the Kobolds died. It also tried to attack an airborne unit with a non-airborne Lion, which the log rejects, so the action was wasted. At the start of several of its turns it lost 2 life; the log doesn't show the source, and I can't tell whether that was a self-inflicted weakness. The engine agreed with the bot's first move on turns 4, 18 and 20, so those are probably not isolated bugs. I see no clear rules mistake by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796422208575,
