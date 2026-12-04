@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T15:12:39.565Z",
+ "savedAt": "2026-12-04T15:13:01.427Z",
  "codeCommit": "ef3507a",
  "finished": true,
  "winner": "Computer",
@@ -720,6 +720,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on a damage race over sites. The Computer's three-minion strike on turn 15 and its stolen Gyre Hippogriffs on turns 19-21 finished you.\n\nKey moments:\n- Turn 6-7 (you erred, probably): The White Death shot a Skeleton and lost Stealth. Firebolts then killed it and pinged your avatar for 4 more (life 20 to 16). It would likely have been better to keep it hidden. The engine report doesn't give a better line here, so this is a judgment from the log.\n- Turn 10 (you played well): Chaos Twister killed Saracen Raiders and a Skeleton, and Hippogriffs hit the Necromancer. That undid the turn 9 hit, and the score swung 97 your way.\n- Turn 14-15 (you erred): Screamer and Fine Courser went out to hit sites for 5 total. That left your sites open, and Clamor of Harpies, Redcap Powries and War Horse then hit them for 8 life (13 to 5). Keeping one defender back, or removing the Harpies first, was better. The engine's recheck of turn 9 matched the bot's play, so the bot made no error there.\n- Turn 18-21 (you erred): At 0 life, you attacked Court of Equity with Screamer into Barging Barghest, and Screamer died. Gyre Hippogriffs was then left to be taken by Infiltrate. Its Stealth attack on turn 21 could not be defended and killed your avatar. On turn 20 you cast Nightgaunts and Falconer, which did nothing about the threat.\n\nFor you: once you are at death's door, treat the avatar's life as the only thing that matters. Kill or neutralize any Stealth or evasive minion, and don't leave a strong minion where it can be stolen. Also don't trade away defenders for 3-4 points of site damage when the opponent has a faster clock.\n\nFor the bot: it attacked undefended sites every turn, which worked well. It shuffled Skeletons aimlessly on turn 19 (b3, b2, b4). It also let its own life fall to 7-8 while racing. I found no rules errors in the log. Avatar death's door and the Infiltrate steal both look legitimate.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796396515866,
