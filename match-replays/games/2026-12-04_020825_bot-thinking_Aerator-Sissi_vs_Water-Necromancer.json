@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-04T02:27:07.435Z",
+ "savedAt": "2026-12-04T02:27:23.970Z",
  "codeCommit": "2bd1142",
  "finished": true,
  "winner": "You",
@@ -845,6 +845,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won because Phase Assassin's stealth hit on turn 19 and Whirling Blades on turn 21 dropped the Computer's Necromancer to 0 life and wiped its board. Your Marksmen had been pinging the avatar all game, and the engine's score went from +49 to -736 across those turns.\n\nKey moments:\n- Turn 10 (Computer): Hyperparasite hit your Perilous Bridge for 4, and Pollimorph turned your Nightgaunts into a Frog. The score jumped +175 on that move. I can't judge your turn 9 alternatives from the log. The Nightgaunts attack only killed a Skeleton token.\n- Turn 17 (you): Gyre Hippogriffs attacked into Daperyll Vampire. The Computer gained 4 life, and both minions died. Shooting the avatar and holding the Hippogriffs for a safer attack would have been better. The Computer's reply on turn 18 (Dormant Monstrosity, a Succubus hit that took you to 9) swung the score +283.\n- Turn 19 (you): Phase Assassin's stealth attack on Troll Bridge took the Computer to 3 life. This was the key play.\n- Turn 20 (Computer): It cast Hounds and Illusionist and left its 3-life Necromancer within Whirling Blades range. The engine agrees with its first move, so the error was in the later moves. The log doesn't show what the alternative was.\n\nFor you: you went from 20 to 3 life mostly through attacks on your sites, and Perilous Bridge took repeated hits. Keep a defender near the bridge, or kill the attacker first. You also took back several moves. That is harmless against a bot, but plan the turn before you act.\n\nFor the bot:\n- It does not protect its avatar at low life. It stacked cheap minions beside a 3-life Necromancer, where one area spell hit everything. On turn 24 it stayed at 0 life, and Interrogator pushing the Rolling Boulder killed it on turn 25.\n- On turn 24 the engine would have cast Hounds at d3, not c2. The bot spent its attack on River Rapids with Coy Nixie. These are minor misplays.\n- I found no clear rules mistake. One odd line on turn 7: Necromancer \"takes 2 damage (life 18)\" while the Computer \"loses 3 life (now 15)\". That could be a simulator quirk, but the log is too thin to say.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796350105551,
