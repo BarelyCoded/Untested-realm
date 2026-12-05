@@ -30,13 +30,22 @@ describe("the user's habits", () => {
     expect(first(['Bottomless Pit', 'Perilous Bridge', 'Dark Tower'])).toBe('Dark Tower')
   })
 
-  it('draws a site while none is in hand and fewer than five are in play', () => {
-    const g = withHand(['Sissi Marksmen', 'Phase Assassin'])
-    expect(humanDrawPile(g, 0)).toBe('atlas')
-    for (let x = 0; x < 5; x++) placeSite(g, 0, 'Mountain Peaks', x, 0)
-    expect(humanDrawPile(g, 0)).toBe('spellbook')
-    const h = withHand(['Sissi Marksmen', 'Lone Tower'])
-    expect(humanDrawPile(h, 0)).toBe('spellbook')
+  it('draws a spell when the hand can use the turn, a site when mana or an element is what it lacks', () => {
+    const g = withHand(['Sissi Marksmen'])
+    const air = (h: GameState) => { h.flow = { ...(h.flow ?? {}), judgeThresh: { 0: { air: 2, earth: 0, fire: 0, water: 0 } } } as any }
+    air(g); g.players[0].mana = 2
+    expect(humanDrawPile(g, 0)).toBe('spellbook') // casts its 2-drop and the hand is empty: spells are king
+    const h = withHand(['Sissi Marksmen', 'Phase Assassin']); air(h); h.players[0].mana = 2
+    expect(humanDrawPile(h, 0)).toBe('atlas') // next turn's 3-drop is already in hand: a site
+    for (let x = 0; x < 5; x++) placeSite(h, 0, 'Mountain Peaks', x, 0)
+    placeSite(h, 0, 'Mountain Peaks', 0, 1)
+    expect(humanDrawPile(h, 0)).toBe('spellbook') // six sites: levelled out
+    const s = withHand(['Sissi Marksmen', 'Phase Assassin', 'Lone Tower']); air(s); s.players[0].mana = 2
+    expect(humanDrawPile(s, 0)).toBe('spellbook') // a site in hand to play already
+    const t = withHand(['Phase Assassin']); t.players[0].mana = 3
+    expect(humanDrawPile(t, 0)).toBe('atlas') // the mana is there but not the air
+    air(t)
+    expect(humanDrawPile(t, 0)).toBe('spellbook')
   })
 
   it('mulligans for a curve, the way the user did', () => {

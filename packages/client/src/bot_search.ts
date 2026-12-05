@@ -85,7 +85,7 @@ export interface SearchConfig {
    *  bot, which balances spell/site draws by need. Off = the search's own behaviour (fine for aggressive
    *  spell decks like the Interrogator). A toggle for A/B testing. */
   proceduralDraws: boolean
-  /** draw like the user (`humanDrawPile`): a site while none is in hand and fewer than five are in play.
+  /** draw like the user (`humanDrawPile`): a spell when the hand can use the turn, a site when the spells left over already cost a turn of mana.
    *  On unless false; takes precedence over proceduralDraws. */
   humanDraws?: boolean
   /** rank an artifact cast by the best attack it makes possible (set-up moves); on unless false */
@@ -1066,8 +1066,8 @@ function searchBotActionInner(state: GameState, me: PlayerId, cfg: SearchConfig)
   // OFF by default — the search's own behaviour (mostly drawing spells) is fine for aggressive decks like
   // the Interrogator. Flip cfg.proceduralDraws to compare.
   const p0 = state.prompts[0]
-  // the start-of-turn draw, the way the user draws: a site while none is in hand and fewer than five are
-  // in play, otherwise a spell (it covers the old "no site by the third turn" guarantee below)
+  // the start-of-turn draw, the way the user draws: a spell when the hand can use the turn's mana, a site
+  // when the spells left over already cost a turn of mana or are stuck on an element (humanDrawPile)
   if (cfg.humanDraws !== false && p0 && p0.kind === 'drawDeck' && actingSeatFor(state, p0.player) === me) {
     const pile = humanDrawPile(state, me)
     if (legal(state, me, { t: 'prompt', promptId: p0.id, choice: pile })) return { t: 'prompt', promptId: p0.id, choice: pile }

@@ -5,6 +5,7 @@
 import type { GameState, PlayerId } from '../engine/types'
 import { getCard } from '../cards/db'
 import { openingLift } from '../cards/pso'
+import { affinity } from '../engine/statics'
 
 const def = (name: string) => { try { return getCard(name) } catch { return undefined } }
 
@@ -23,19 +24,43 @@ export function humanFirstSite(state: GameState, ids: string[], keepBack: (name:
   return ids.find((id) => isBasicSite(name(id))) ?? ids.find((id) => !keepBack(name(id))) ?? null
 }
 
-/** sites a player wants before drawing spells over them */
-export const SITE_TARGET = 5
+/** sites where most decks level out: past this many the draw is always a spell */
+export const SITE_TARGET = 6
 
-/** The start-of-turn draw (259 of 315 draws; the bot's old rule 240): "spells are priority, but I don't
- *  want to miss a site drop until I'm around 5–6 mana" — a site when none is in hand and fewer than
- *  five are in play, otherwise a spell. */
+type Thr = { air: number; earth: number; fire: number; water: number }
+const ELEMENTS = ['air', 'earth', 'fire', 'water'] as const
+const thr = (t: any): Thr => ({ air: t?.air ?? 0, earth: t?.earth ?? 0, fire: t?.fire ?? 0, water: t?.water ?? 0 })
+const meets = (have: Thr, need: Thr) => ELEMENTS.every((e) => have[e] >= need[e])
+
+/** the most mana a hand of spells can spend this turn: castable cards (threshold met, cost within
+ *  `mana`) packed into the mana available */
+export function handSpend(costs: { cost: number; need: Thr }[], mana: number, aff: Thr): number {
+  const fit = costs.filter((c) => c.cost <= mana && meets(aff, c.need)).map((c) => c.cost)
+  let best = new Set([0])
+  for (const c of fit) for (const v of [...best]) if (v + c <= mana) best.add(v + c)
+  return Math.max(...best)
+}
+
+/** The start-of-turn draw (264 of the user's 315 draws; the old count-only rule 259): "spells are king,
+ *  if they can play their turn efficiently and don't need to draw a site. Spell for turn, then avatar
+ *  tap and draw a site." Sites ramp slowly to five or six.
+ *  The hand is judged by what it can cast: spend this turn's mana on the castable spells (threshold met),
+ *  and if what's left over already costs a full turn of mana, the hand holds next turn's plays and mana
+ *  is the bottleneck: draw a site. Spells stuck on a threshold count as left over, so a hand short of an
+ *  element asks for a site too. Otherwise, a spell. Always a spell with a site already in hand (only one
+ *  is played a turn) or six sites in play. The avatar's tap to draw a site covers the slow ramp. */
 export function humanDrawPile(state: GameState, me: PlayerId): 'atlas' | 'spellbook' {
   const p = state.players[me]
   if (!p.atlas.length) return 'spellbook'
   if (!p.spellbook.length) return 'atlas'
-  const siteInHand = p.hand.some((id) => def(state.cards[id].name)?.type === 'Site')
   const sites = Object.values(state.sites).filter((s) => s.controller === me && !s.isRubble).length
-  return !siteInHand && sites < SITE_TARGET ? 'atlas' : 'spellbook'
+  if (sites >= SITE_TARGET) return 'spellbook'
+  const cards = p.hand.map((id) => def(state.cards[id].name)).filter((d) => !!d)
+  if (cards.some((d) => d!.type === 'Site')) return 'spellbook'
+  const spells = cards.filter((d) => d!.type !== 'Avatar').map((d) => ({ cost: d!.cost ?? 0, need: thr(d!.thresholds) }))
+  const mana = p.mana
+  const left = spells.reduce((t, c) => t + c.cost, 0) - handSpend(spells, mana, thr(affinity(state, me)))
+  return left >= Math.max(mana, 1) ? 'atlas' : 'spellbook'
 }
 
 /** The opening-hand mulligan (per card 99 of 120 in the user's non-plan decks; the bot's old rule 80):
