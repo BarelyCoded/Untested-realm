@@ -1,11 +1,1214 @@
 {
- "savedAt": "2026-12-05T00:09:20.269Z",
+ "savedAt": "2026-12-05T00:09:22.126Z",
  "codeCommit": "3070ea8",
  "finished": true,
  "winner": "You",
  "turns": 40,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 40,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -134
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -194
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": -93
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": -158
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": -20
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -124
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": 13
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     9
+    ],
+    "score": -43
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 92
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": 41
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     9
+    ],
+    "score": 201
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     5,
+     9
+    ],
+    "score": 108
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     5,
+     12
+    ],
+    "score": 207
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     8,
+     10
+    ],
+    "score": 7
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     3,
+     5
+    ],
+    "power": [
+     8,
+     12
+    ],
+    "score": 76
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     9,
+     9
+    ],
+    "score": 19
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": 123
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": 40
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     9,
+     16
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": 145
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     7,
+     3
+    ],
+    "score": 224
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     7,
+     9
+    ],
+    "score": 342
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": 314
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     5,
+     8
+    ],
+    "score": 377
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     5,
+     13
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     9,
+     8
+    ],
+    "score": 282
+   },
+   {
+    "turn": 25,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     4,
+     13
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     9,
+     9
+    ],
+    "score": 312
+   },
+   {
+    "turn": 26,
+    "player": 0,
+    "sites": [
+     8,
+     7
+    ],
+    "life": [
+     4,
+     13
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     5,
+     0
+    ],
+    "score": 193
+   },
+   {
+    "turn": 27,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     13
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": 254
+   },
+   {
+    "turn": 28,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     11
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     6,
+     0
+    ],
+    "score": 90
+   },
+   {
+    "turn": 29,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     11
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": 193
+   },
+   {
+    "turn": 30,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     5
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -177
+   },
+   {
+    "turn": 31,
+    "player": 1,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     5
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     10,
+     0
+    ],
+    "score": -209
+   },
+   {
+    "turn": 32,
+    "player": 0,
+    "sites": [
+     8,
+     8
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     6,
+     0
+    ],
+    "score": -325
+   },
+   {
+    "turn": 33,
+    "player": 1,
+    "sites": [
+     8,
+     9
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     3
+    ],
+    "score": -186
+   },
+   {
+    "turn": 34,
+    "player": 0,
+    "sites": [
+     8,
+     9
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     9,
+     3
+    ],
+    "score": -250
+   },
+   {
+    "turn": 35,
+    "player": 1,
+    "sites": [
+     8,
+     9
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     9,
+     6
+    ],
+    "score": -179
+   },
+   {
+    "turn": 36,
+    "player": 0,
+    "sites": [
+     9,
+     9
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     13,
+     3
+    ],
+    "score": -441
+   },
+   {
+    "turn": 37,
+    "player": 1,
+    "sites": [
+     9,
+     9
+    ],
+    "life": [
+     1,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     13,
+     3
+    ],
+    "score": -258
+   },
+   {
+    "turn": 38,
+    "player": 0,
+    "sites": [
+     9,
+     9
+    ],
+    "life": [
+     1,
+     0
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     7,
+     1
+    ],
+    "power": [
+     17,
+     3
+    ],
+    "score": -338
+   },
+   {
+    "turn": 39,
+    "player": 1,
+    "sites": [
+     9,
+     9
+    ],
+    "life": [
+     1,
+     0
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     17,
+     7
+    ],
+    "score": -171
+   },
+   {
+    "turn": 40,
+    "player": 0,
+    "sites": [
+     9,
+     9
+    ],
+    "life": [
+     1,
+     0
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     18,
+     7
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 11,
+    "player": 1,
+    "change": 109,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "You casts Bitter Departed.",
+     "Interrogator moves to c2.",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Adept Illusionist: Tap → Summon another Adept Illusionist nearby.",
+     "Another Adept Illusionist shimmers into being.",
+     "Tawny moves to c1.",
+     "Tawny attacks Gothic Tower!",
+     "You loses 1 life (now 13).",
+     "Gothic Tower is struck for 1.",
+     "Computer casts Grapple Shot with Tawny.",
+     "Bitter Departed takes 2 damage.",
+     "Bitter Departed dies. (killed by Adept Illusionist)",
+     "Computer draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "change": -131,
+    "log": [
+     "— Turn 14: You —",
+     "You draws a card from their spellbook.",
+     "You casts Torshammar Trinket.",
+     "Legion of Gall moves to b2.",
+     "Legion of Gall attacks Adept Illusionist!",
+     "Adept Illusionist takes 6 damage.",
+     "Legion of Gall takes 2 damage.",
+     "Adept Illusionist dies. (killed by Legion of Gall)",
+     "You casts Highland Falconer.",
+     "You draws a card from their atlas.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Adept Illusionist: Tap → Summon another Adept Illusionist nearby.",
+     "Another Adept Illusionist shimmers into being.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Fey Changeling.",
+     "Floodplain: Flood an adjacent site this turn.",
+     "Lighthouse floods.",
+     "River Rapids: Push a minion along the Rivers.",
+     "No minion rides the Rivers.",
+     "Bruin moves to c3.",
+     "Tawny attacks Highland Falconer!",
+     "Vampire Bats defends!"
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "change": 197,
+    "log": [
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "You casts Torshammar Trinket.",
+     "Interrogator takes 1 damage (life 8).",
+     "Thorns lash out at the intruder.",
+     "Interrogator moves to b4.",
+     "Interrogator attacks Adept Illusionist!",
+     "Fey Changeling defends!",
+     "Adept Illusionist takes 2 damage.",
+     "Interrogator takes 1 damage (life 7).",
+     "Interrogator takes 2 damage (life 5).",
+     "Adept Illusionist dies. (killed by Interrogator)",
+     "Sturmgeist takes 1 damage.",
+     "Thorns lash out at the intruder.",
+     "Sturmgeist moves to b3.",
+     "Sturmgeist attacks Lighthouse!",
+     "Computer loses 3 life (now 13).",
+     "Lighthouse is struck for 3.",
+     "Highland Falconer moves to b1.",
+     "You casts Forsaken.",
+     "You casts Blightstone.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 21: Computer —",
+     "Computer draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 31,
+    "player": 1,
+    "change": -402,
+    "log": [
+     "— Turn 30: You —",
+     "You draws a card from their spellbook.",
+     "You casts Torshammar Trinket.",
+     "You casts Lightning Bolt.",
+     "Hyperparasite takes 3 damage.",
+     "Fine Courser picks up Hounds of Ondaros.",
+     "Fine Courser takes 1 damage.",
+     "Thorns lash out at the intruder.",
+     "Fine Courser moves to b3.",
+     "Fine Courser attacks Hyperparasite!",
+     "Hyperparasite takes 2 damage.",
+     "Fine Courser takes 4 damage.",
+     "Hyperparasite dies. (killed by Fine Courser)",
+     "Fine Courser dies. (killed by Hyperparasite)",
+     "Hounds of Ondaros picks up Torshammar Trinket.",
+     "Hounds of Ondaros takes 1 damage.",
+     "Thorns lash out at the intruder.",
+     "Hounds of Ondaros moves to c4.",
+     "Hounds of Ondaros attacks Druid!",
+     "Druid takes 5 damage (life 6).",
+     "Hounds of Ondaros takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "You casts Sturmgeist.",
+     "You casts Gossamer Ghost."
+    ]
+   },
+   {
+    "turn": 36,
+    "player": 0,
+    "change": -191,
+    "log": [
+     "— Turn 35: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Abaddon Succubus.",
+     "Computer draws a card from their atlas.",
+     "Floodplain: Flood an adjacent site this turn.",
+     "Floodplain floods.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "No one stands on the heights.",
+     "— Turn 36: You —",
+     "You draws a card from their spellbook.",
+     "You casts The Black Plague.",
+     "You plays The Manor at Daperyll Hill at (1,4).",
+     "You casts Bane of Aventis.",
+     "Highland Falconer moves to d1.",
+     "Abaddon Succubus dies."
+    ]
+   },
+   {
+    "turn": 40,
+    "player": 0,
+    "change": -1162,
+    "log": [
+     "— Turn 39: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Lugbog Cat.",
+     "Meat Hook: Tap bearer → Hook a unit in.",
+     "— Turn 40: You —",
+     "You draws a card from their spellbook.",
+     "You casts Torshammar Trinket.",
+     "The White Death loses Stealth.",
+     "The White Death shoots Druid.",
+     "Death blow! Druid is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 29,
+    "played": [
+     "CAST Hyperparasite at d2",
+     "ABILITY \"overflow\" of Floodplain at c2 targeting Lighthouse at c1",
+     "ABILITY \"overflow\" of Floodplain at a1 targeting Dark Tower at b1",
+     "Avatar: tap to DRAW a site from the atlas",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Hyperparasite at c1",
+    "same": false
+   },
+   {
+    "turn": 35,
+    "played": [
+     "CAST Abaddon Succubus at b3",
+     "Avatar: tap to DRAW a site from the atlas",
+     "ABILITY \"overflow\" of Floodplain at c2 targeting Floodplain at c2",
+     "ABILITY \"gust\" of Wuthering Heights at a2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Abaddon Succubus at b3",
+    "same": true
+   },
+   {
+    "turn": 39,
+    "played": [
+     "CAST Lugbog Cat at d1",
+     "ABILITY \"hook\" of Meat Hook",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Lugbog Cat at d1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796427623572,
