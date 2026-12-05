@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-05T00:09:22.126Z",
+ "savedAt": "2026-12-05T00:09:39.164Z",
  "codeCommit": "3070ea8",
  "finished": true,
  "winner": "You",
@@ -1209,6 +1209,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won because you took the Computer's avatar to death's door on turn 32. Its position never recovered, and The White Death shot it on turn 40, even though you were down to 1 life.\n\nKey moments:\n- Turns 19-20: This is where you nearly lost. Meat Hook and the thorns took your avatar down to 9 life, and on turn 20 you attacked with it anyway. It went to 5 life for an Adept Illusionist, which was a poor trade. The Computer's score jumped +197 over turns 20-21, and your avatar stayed under 5 life for the rest of the game. Your error.\n- Turns 14-16: Legion of Gall killed an Adept Illusionist, then Sturmgeist, and the Computer's score dropped by 131. This was your best stretch of trading.\n- Turns 30-32: Lightning Bolt and Fine Courser killed the Hyperparasite. Hounds of Ondaros then hit the Druid for 5 and again for 4, leaving it at 0 life. The Computer's score fell about 400 over turns 30-31. This decided the game.\n- Turn 37: Abaddon Succubus took you to 1 life. The log doesn't show why it wasn't blocked, so I can't say if this was avoidable.\n\nFor you: Keep your avatar out of thorns and out of Meat Hook range, because every thorns tick cost you life. At 1 life you were one hit from losing, and a bit more life would have made turns 36-39 much safer.\n\nFor the bot: Once its avatar was at death's door, it did not protect it. It cast Lugbog Cat on turn 39 and left the Druid exposed to a ranged, Stealth unit. It also wasted actions most turns. It flooded its own Lighthouse and Dark Tower repeatedly, used Wuthering Heights with nobody on it, and flooded its own Floodplain on turn 35. The engine re-check disagreed with the bot only on turn 29, placing Hyperparasite at c1 instead of d2, and the log doesn't show whether that mattered. I see no clear rules mistakes by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796427623572,
