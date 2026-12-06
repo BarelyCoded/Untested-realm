@@ -87,7 +87,7 @@ describe('Testing tab', () => {
     fireEvent.change(screen.getByLabelText('Against'), { target: { value: 'Earth/Fire Archimago' } })
     fireEvent.click(screen.getByRole('button', { name: 'Loss' }))
     fireEvent.click(screen.getByRole('button', { name: 'Log game' }))
-    expect(await screen.findByText(/Logged: Fire Necromancer lost to Earth\/Fire Archimago/)).toBeTruthy()
+    expect(await screen.findByText(/Logged: Fire Necromancer \(Siege 5th\) lost to Earth\/Fire Archimago/)).toBeTruthy()
     expect(screen.getByText('Tested with × against')).toBeTruthy()
     const history = screen.getByText('Game history').closest('section')!
     expect(within(history).getByText('Loss')).toBeTruthy()
