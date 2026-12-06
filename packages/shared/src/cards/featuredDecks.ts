@@ -674,6 +674,7 @@ export const featuredDecks: DeckList[] = [
   // or Amethyst Core), 2 Grapple Shot, 2 Magic Missiles, 2 Tooth Faeries, 2 Skeleton Mage, a third Toolbox. Out: the
   // one-ofs and pairs no Siege deck played or that lost there (Forsaken, Gossamer Ghost, Bitter Departed, Blightstone,
   // Fine Courser, Screamer, The Faerie Queene, Black Cat, Maddening Bells, Grandmaster Wizard, 2 Thundering Giant).
+  // Later (6 Dec): 2 Chaos Twister (6 of 120 Siege decks, none near the top) out for a third Magic Missiles and Lightning Bolt.
   // Atlas and collection unchanged, so the defensive-site plan still applies.
   {
     "name": "Aerator Siege",
@@ -685,8 +686,8 @@ export const featuredDecks: DeckList[] = [
       "Highland Princess": 1,
       "Blink": 1,
       "Highland Falconer": 2,
-      "Lightning Bolt": 2,
-      "Magic Missiles": 2,
+      "Lightning Bolt": 3,
+      "Magic Missiles": 3,
       "Palliburrie Bats": 1,
       "Skeleton Mage": 2,
       "Toolbox": 3,
@@ -703,7 +704,6 @@ export const featuredDecks: DeckList[] = [
       "The Hexham Haunts": 1,
       "Avenging Angel": 1,
       "Bane of Aventis": 1,
-      "Chaos Twister": 2,
       "Char Omphalos": 1,
       "Gyre Hippogriffs": 3,
       "Rolling Boulder": 2,
