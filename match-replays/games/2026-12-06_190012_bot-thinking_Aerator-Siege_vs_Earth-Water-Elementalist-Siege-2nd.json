@@ -1,11 +1,615 @@
 {
- "savedAt": "2026-12-06T19:08:23.827Z",
+ "savedAt": "2026-12-06T19:08:25.461Z",
  "codeCommit": "af696e7",
  "finished": true,
  "winner": "You",
  "turns": 17,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 17,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -279
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -96
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -162
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     5
+    ],
+    "score": -101
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     5
+    ],
+    "score": -177
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     9
+    ],
+    "score": 72
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     9,
+     6
+    ],
+    "score": -189
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     9,
+     7
+    ],
+    "score": -85
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     17,
+     16
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     10,
+     4
+    ],
+    "score": -260
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     16
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     10,
+     4
+    ],
+    "score": -256
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     5
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     13,
+     0
+    ],
+    "score": -643
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     5
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     10,
+     3
+    ],
+    "score": -549
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     2
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -771
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     17,
+     2
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -508
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     17,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": -875
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -646
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 117,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays City of Glass at (3,4).",
+     "Computer casts Kettletop Leprechaun.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays The Manor at Daperyll Hill at (3,2).",
+     "You casts Palliburrie Bats."
+    ]
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "change": 173,
+    "log": [
+     "— Turn 5: You —",
+     "You draws a card from their spellbook.",
+     "You plays Perilous Bridge at (2,2).",
+     "— Turn 6: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Kingdom of Agartha at (4,4).",
+     "Computer casts Autumn Unicorn.",
+     "Order of the Sacred Oak moves to c2.",
+     "Order of the Sacred Oak attacks The Manor at Daperyll Hill!",
+     "You loses 3 life (now 17).",
+     "The Manor at Daperyll Hill is struck for 3."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": -157,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays Old Mortimer's Den at (4,2).",
+     "You casts Bane of Aventis.",
+     "You gains control of Order of the Sacred Oak!",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Wuthering Heights at (2,4).",
+     "Computer casts Fey Changeling."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": -383,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Innsmouth Dock at (1,4).",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "Computer casts Ring of Morrigan.",
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You plays Mirror Realm at (1,2).",
+     "The Mirror Realm becomes a perfect image of Perilous Bridge.",
+     "You casts Torshammar Trinket.",
+     "Skirmishers of Mu moves to c3.",
+     "Skirmishers of Mu shoots Autumn Unicorn.",
+     "Autumn Unicorn takes 4 damage.",
+     "Autumn Unicorn dies. (killed by Skirmishers of Mu)",
+     "Skirmishers of Mu attacks Mismanaged Mortuary!",
+     "Computer loses 4 life (now 12).",
+     "Mismanaged Mortuary is struck for 4.",
+     "Order of the Sacred Oak moves to c4.",
+     "Order of the Sacred Oak attacks Elementalist!",
+     "Elementalist takes 3 damage (life 9).",
+     "Order of the Sacred Oak's ward breaks.",
+     "You draws a card from their spellbook.",
+     "Bane of Aventis moves to c3."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -128,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Order of the Sacred Oak.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Grapple Shot.",
+     "Order of the Sacred Oak takes 3 damage.",
+     "Order of the Sacred Oak dies. (killed by Order of the Sacred Oak)",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Skirmishers of Mu shoots Elementalist.",
+     "Elementalist takes 3 damage (life 2).",
+     "You draws a card from their spellbook.",
+     "You casts Sissi Marksmen.",
+     "Bane of Aventis moves to c4.",
+     "Bane of Aventis attacks Order of the Sacred Oak!",
+     "Order of the Sacred Oak's ward breaks.",
+     "Bane of Aventis takes 3 damage.",
+     "You draws a card from their atlas.",
+     "Avenging Angel moves to c3.",
+     "Avenging Angel attacks Mismanaged Mortuary!",
+     "Order of the Sacred Oak defends!",
+     "Order of the Sacred Oak takes 3 damage."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "change": -625,
+    "log": [
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Quarrelsome Kobolds.",
+     "Stygian Archers takes 1 damage.",
+     "Computer casts Grapple Shot.",
+     "Interrogator takes 1 damage (life 16).",
+     "Interrogator takes 2 damage (life 14).",
+     "Computer draws a card from their atlas.",
+     "Stygian Archers takes 2 damage.",
+     "Stygian Archers dies. (killed by Quarrelsome Kobolds)",
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Elementalist.",
+     "Death blow! Elementalist is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 6,
+    "played": [
+     "Avatar: tap to PLAY Kingdom of Agartha at b1",
+     "CAST Autumn Unicorn at c1",
+     "Order of the Sacred Oak at c2 moves to c3 and ATTACKS THE SITE there {may be defended by: Palliburrie Bats (2)}",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Kingdom of Agartha at d2",
+    "same": false
+   },
+   {
+    "turn": 10,
+    "played": [
+     "Avatar: tap to PLAY Innsmouth Dock at e1",
+     "ABILITY \"lure\" of Innsmouth Dock at e1 targeting Order of the Sacred Oak (enemy) at c2",
+     "CAST Ring of Morrigan at c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Innsmouth Dock at e1",
+    "same": true
+   },
+   {
+    "turn": 16,
+    "played": [
+     "CAST Quarrelsome Kobolds at c2",
+     "CAST Grapple Shot targeting Quarrelsome Kobolds at c2",
+     "Avatar: tap to DRAW a site from the atlas",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Quarrelsome Kobolds at c2",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796583612329,
