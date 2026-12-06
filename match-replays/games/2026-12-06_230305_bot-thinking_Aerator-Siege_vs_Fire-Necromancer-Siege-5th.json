@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-06T23:13:02.570Z",
+ "savedAt": "2026-12-06T23:13:22.982Z",
  "codeCommit": "b0efbb5",
  "finished": true,
  "winner": "Computer",
@@ -733,6 +733,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by life total: you took repeated hits on your sites (6 on T8, 4 on T12, 4 on T18) while your minions kept trading down, and you ended at death's door while the Computer still had 6 life.\n\nKey moments:\n- Turn 6 (your side suffered): Red Desert pinged your Highland Falconer and Palliburrie Bats for 1 each, killed the Falconer, and Clamor of Harpies then finished the Bats. Your 3-minion board became 1. The log is too thin to say what the better line was. It does show your small minions had no protection from site damage.\n- Turns 7-8 (your error): The Black Plague killed only a Skeleton token. On turn 8 Clamor of Harpies and Redcap Powries hit your sites for 6 total (20 to 14). A creature or defenders would have been worth more than that spell.\n- Turns 11-12 (your error, and a bot misstep): Sturmgeist and Tooth Faeries each dealt 1 to Siege Giant, but River of Blood's healing reduction didn't help you there. The Giant hit your Perilous Bridge for 4, and Blaze of Glory then killed both of your new minions. The Giant died and the bot lost 3 life, but you were left with an empty board.\n- Turns 17-18 (your error): Phase Assassin hit the Necromancer, which took it to 6, but you then spent mana on Amethyst Core and a site and left nothing back to block. Saracen Raiders hit River Rapids for 4, which put you at 2. Wild Fanatic then took your avatar to 0.\n\nFor you: when your life is at or below 10, keep a blocker back for the site the bot is about to attack. Also stop casting small minions that Red Desert or Blaze of Glory kill for free.\n\nFor the bot: it spends its own life (Blaze of Glory cost it 3) and its biggest minion (Siege Giant) to take out two small minions. On turn 14 the engine would have put Wuthering Heights at d1, but the bot chose a different square, so it is not following the search's preference. I see no rules mistakes by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796598185166,
