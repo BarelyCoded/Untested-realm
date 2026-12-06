@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-06T16:23:03.109Z",
+ "savedAt": "2026-12-06T16:23:24.013Z",
  "codeCommit": "af696e7",
  "finished": true,
  "winner": "Computer",
@@ -739,6 +739,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by a death's-door race: both avatars hit 0 life by T16, and the Computer landed the first point of damage on yours at T22.\n\nKey moments:\n- T11 (you, good): Skeleton Mage with a Lightning Bolt, the Nightgaunts and the Bats took Pathfinder to 4, then 2 by T12. This was your best turn, and the log shows the Computer's score at -602.\n- T13 (you, missed): Pathfinder was at death's door, so one more point of damage would have won. Arcane Barrage went on Siege Giant and Vile Imp, and your other attackers hit minions or sites. The log doesn't show whether any of it could have reached Pathfinder at e4. It does show the lethal point never got through.\n- T14 and T16 (Computer, good): Infernal Legion's area damage wiped your Archers, Bats and Nightgaunts. On T16 it hit Mountain Peaks for 6 and took you to 2, putting Interrogator at 0 as well. The Computer's score swung by +672 over T15-16. On T15 you committed Nightgaunts into a Legion you had no answer to yet, with Interrogator on c2.\n- T22 (you, lost): The Flayer's pings were enough to kill Interrogator at death's door. You moved to b2 but left it within reach of an effect that needed only 1 damage.\n\nFor you: once Pathfinder reached 0 life on T13, spend every effect on getting one point of damage to it, and keep a ranged or burn card for that. From T16 on, also keep your own avatar away from any area or ping effects.\n\nFor the bot: it let Pathfinder sit at 2, then 0, life for many turns while stepping it to e3 and e4 within your reach. The T7 Lightning Bolt \"Interrogator takes 3 damage (life 15)\" looks like it hit your own avatar. If you didn't intend that, check the targeting prompt. I see no clear rules mistakes by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796573395704,
