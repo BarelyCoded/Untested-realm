@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-06T03:47:51.730Z",
+ "savedAt": "2026-12-06T03:48:10.947Z",
  "codeCommit": "2521fe4",
  "finished": true,
  "winner": "You",
@@ -601,6 +601,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won because the Computer's life total fell away from turn 7 on, through lifelink Bats hits, stealth Assassin hits and its own Mobbed Court drain, and you finished with a Magic Missiles death blow on turn 17.\n\nKey moments:\n- Turn 7 (you, good): Grapple Shot killed Redmane Hyena. Bats then hit Pathfinder for a lifelink swing, and the stealthy Phase Assassin hit Forge. That took the Computer from 20 to 12 and set the pace for the game.\n- Turn 10 (Computer erred): It attacked Dark Tower with Saracen Raiders, then cast Sinterfee and War Horse. The engine would have cast Siege Giant at a2 instead. The cheap plays left it with no real blockers or pressure, and turn 11 cost it Raiders, Sinterfee and 3 life on Pathfinder.\n- Turn 12 (Computer, questionable): Infiltrate stole your Phase Assassin, but paying for it through Mobbed Court's drain brought it to 5 life. That gave you the openings on turn 13, where Bats and Falconer attacked Remote Desert and dropped it to 2.\n- Turn 15 (you, good): Archers plus Falconer killed Siege Giant. Bats then hit Forge and took the Computer to 0 life. The log does not show whether you could have gone for Pathfinder directly instead; it needed a death blow, which is why it survived until turn 17.\n\nFor you: You let Saracen Raiders hit Dark Tower on turns 8 and 10 for 6 life, and Mobbed Court also drained you each time you cast a spell. Either kill or block Raiders sooner, or guard your sites. On turn 11 your Phase Assassin was stolen after it lost stealth and stayed in reach, so keep a stealth unit out of Infiltrate range once its stealth is spent.\n\nFor the bot: It builds a board of cheap bodies instead of its strongest play (Siege Giant on turns 10 and 14). It also keeps paying life costs and sending Pathfinder forward while already low. I see no rules mistakes in the log. Pathfinder surviving at 0 life, and Phase Assassin being unable to attack an Airborne unit, are both consistent with the rules.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796528403966,
