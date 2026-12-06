@@ -71,4 +71,20 @@ describe('legal-move generator', () => {
       expect(applyAction(probe, pr.player, a).ok, `illegal prompt answer: ${JSON.stringify(a).slice(0, 80)}`).toBe(true)
     }
   })
+
+  it("never plans an attack the engine would refuse: a flier from the ground, a Stealth minion", () => {
+    // Siege at the Core game (6 Dec 2026): a stolen Phase Assassin was sent at Vampire Bats; the engine tapped it
+    // and refused the attack ("only Airborne units can attack an Airborne unit"), so the unit's turn was wasted.
+    const { g } = midgame()
+    const archers = Object.values(g.units).find((u) => u.name === 'Stygian Archers')!
+    const bats = summonCard(g, 1, 'Vampire Bats', 2, 1)
+    const attacksOn = (id: string) => expandActions(g, 0, {}).filter((c) => c.action.t === 'moveAttack' && (c.action as any).attack?.unit === id && (c.action as any).unitId === archers.id)
+    expect(attacksOn(bats.id)).toHaveLength(0)
+    const sneak = summonCard(g, 1, 'Bone Jumble', 2, 1); sneak.stealth = true
+    expect(attacksOn(sneak.id)).toHaveLength(0)
+    const jumble = summonCard(g, 1, 'Bone Jumble', 2, 1)
+    expect(attacksOn(jumble.id).length).toBeGreaterThan(0)
+    const flier = summonCard(g, 0, 'Gyre Hippogriffs', 2, 1); flier.enteredTurn = -1
+    expect(expandActions(g, 0, {}).some((c) => c.action.t === 'moveAttack' && (c.action as any).unitId === flier.id && (c.action as any).attack?.unit === bats.id)).toBe(true)
+  })
 })

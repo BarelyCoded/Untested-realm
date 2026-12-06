@@ -154,21 +154,23 @@ function attackTargetPresent(state: GameState, unit: UnitState, attack: AttackTa
   return !!site && !site.isRubble && occupies(unit, site.x, site.y, 'surface')
 }
 
+/** May `attacker` declare an attack on `target`, both standing where they are? Stealth, Airborne, "can't be
+ *  attacked by" and protected locations — the checks the attack itself makes (beginAttack), short of sharing
+ *  a location. The bot's move list asks this too, so it never plans an attack the engine would refuse. */
+export function canAttackUnit(state: GameState, attacker: UnitState, target: UnitState): boolean {
+  if (target.id === attacker.id || target.controller === attacker.controller || target.carriedBy) return false
+  const truesight = attacker.carrying.some((id) => { const a = state.artifacts[id]; return !!a && !!artScript(state, a)?.bearerTruesight })
+  if (target.stealth && !truesight) return false
+  if (attackForbidden(state, attacker, target)) return false
+  if (effKeywords(state, target).airborne && !effKeywords(state, attacker).airborne && target.region === 'surface') return false
+  if (target.region === 'surface' && attackBlockedAt(state, target.x, target.y, target)) return false
+  return true
+}
+
 /** enemy units the mover could legally attack from where it now stands — the retarget menu when its
  *  originally declared target has been moved away. */
 function coLocatedAttackTargets(state: GameState, unit: UnitState): string[] {
-  const kw = effKeywords(state, unit)
-  const truesight = unit.carrying.some((id) => { const a = state.artifacts[id]; return !!a && !!artScript(state, a)?.bearerTruesight })
-  return unitsAt(state, unit.x, unit.y, unit.region)
-    .filter((t) => {
-      if (t.id === unit.id || t.controller === unit.controller || t.carriedBy) return false
-      if (t.stealth && !truesight) return false
-      if (attackForbidden(state, unit, t)) return false
-      if (effKeywords(state, t).airborne && !kw.airborne && t.region === 'surface') return false
-      if (t.region === 'surface' && attackBlockedAt(state, t.x, t.y, t)) return false
-      return true
-    })
-    .map((t) => t.id)
+  return unitsAt(state, unit.x, unit.y, unit.region).filter((t) => canAttackUnit(state, unit, t)).map((t) => t.id)
 }
 
 /** Resolve the attack step of a Move & Attack now that all movement (and its triggers) have settled:

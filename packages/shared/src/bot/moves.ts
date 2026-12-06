@@ -15,6 +15,7 @@
 import type { Action, GameState, PlayerId, Region, UnitState } from '../engine/types'
 import { applyAction, canActivate, actingSeatFor } from '../engine/game'
 import { reachableWithPaths } from '../engine/movement'
+import { canAttackUnit } from '../engine/combat'
 import { canCast, canHandArtifactTo, legalSiteSquares, validateSummonAt, legalTargetsFor, targetRefId, type TargetPick } from '../engine/casting'
 import { grantedAbilities, effAttack, effDefence, effKeywords, isCarriableArtifact, artifactController } from '../engine/statics'
 import { GRID_H, GRID_W, orthAdjacentWrapped, siteAt, abilityAnchor } from '../engine/grid'
@@ -296,7 +297,8 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
       // attacks: any enemy unit at this square, or the site here
       for (const e of Object.values(state.units)) {
         if (e.controller === me || e.carriedBy) continue
-        if (e.x === dest.x && e.y === dest.y && e.region === dest.region) push({ t: 'moveAttack', unitId: u.id, path, attack: { unit: e.id } })
+        // only targets the attack can legally be declared on (not a flier from the ground, not a Stealth minion…)
+        if (e.x === dest.x && e.y === dest.y && e.region === dest.region && canAttackUnit(state, u, e)) push({ t: 'moveAttack', unitId: u.id, path, attack: { unit: e.id } })
       }
       const site = siteAt(state, dest.x, dest.y)
       if (site && site.controller !== null && site.controller !== me && !site.isRubble && dest.region === 'surface') {
