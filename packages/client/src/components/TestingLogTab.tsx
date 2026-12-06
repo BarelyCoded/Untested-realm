@@ -21,8 +21,8 @@ const ROLE: Record<FocusRole, { label: string; blurb: string; opponents: number;
 /** The plan suggested for an Interrogator/Necromancer player (see the Meta Lab notes): the best deck in
  *  the field on your comfort avatar, the other Necromancer build, and one Interrogator build on probation. */
 const SUGGESTED: FocusDeck[] = [
-  { deck: 'Fire Necromancer', archetype: 'Fire Necromancer', role: 'primary' },
-  { deck: 'Bone Tide', archetype: 'Air/Water Necromancer', role: 'secondary' },
+  { deck: 'Fire Necromancer (Siege 5th)', archetype: 'Fire Necromancer', role: 'primary' },
+  { deck: 'Air/Water Necromancer (Siege 14th)', archetype: 'Air/Water Necromancer', role: 'secondary' },
   { deck: 'Interrogator Reacharound', archetype: 'Air/Water Interrogator', role: 'experiment' },
 ]
 
@@ -112,7 +112,7 @@ function FocusPicker({ options, initial, onDone, canCancel }: { options: DeckOpt
   return (
     <section className="ml-panel">
       <h3>Choose your focus decks</h3>
-      <p className="ml-muted">The plan, game targets and progress are built around these. Suggested for an Interrogator/Necromancer player: Fire Necromancer (the strongest deck in the field), Bone Tide (Air/Water Necromancer) as the backup, and Interrogator Reacharound as a bounded experiment.</p>
+      <p className="ml-muted">The plan, game targets and progress are built around these. Suggested for an Interrogator/Necromancer player: Fire Necromancer (the Siege at the Core list that went 7-0 in the Swiss), the Air/Water Necromancer list as the backup, and Interrogator Reacharound as a bounded experiment.</p>
       {(Object.keys(ROLE) as FocusRole[]).map((role) => (
         <div key={role} className="ml-row">
           <label htmlFor={`focus-${role}`} style={{ minWidth: 90 }}><b>{ROLE[role].label}</b></label>

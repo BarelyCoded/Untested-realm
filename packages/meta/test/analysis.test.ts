@@ -17,7 +17,7 @@ const deck = (name: string): DeckList => {
   if (!d) throw new Error(`no featured deck ${name}: ${featuredDecks.map((x) => x.name).join(', ')}`)
   return structuredClone(d)
 }
-const NECRO = deck('Fire Necromancer'), ARCHI = deck('Earth Archimago')
+const NECRO = deck('Fire Necromancer (Siege 5th)'), ARCHI = deck('Earth/Fire Archimago (Siege 47th)')
 const cfg = { ...DEFAULT_CONFIG, candidates: [] }
 
 function fixtureStore() {

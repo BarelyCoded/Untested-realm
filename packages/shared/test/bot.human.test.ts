@@ -5,8 +5,8 @@ import { isBasicSite, humanFirstSite, humanDrawPile, curveMulligan } from '../sr
 import { hostileSiteWeight } from '../src/bot/eval'
 import { placeSite } from './helpers'
 
-const deck = featuredDecks.find((d) => d.name === 'Fire Necromancer')!
-const foe = featuredDecks.find((d) => d.name === 'Fire Pathfinder')!
+const deck = featuredDecks.find((d) => d.name === 'Fire Necromancer (Siege 5th)')!
+const foe = featuredDecks.find((d) => d.name === 'Fire Pathfinder (Siege 1st)')!
 
 function withHand(names: string[]): GameState {
   const g = createGame([deck, foe], ['You', 'Bot'], 7, 0)

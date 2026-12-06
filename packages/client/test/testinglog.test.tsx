@@ -73,7 +73,7 @@ describe('Testing tab', () => {
     stubClassify()
     render(<TestingLogTab r={REPORT} options={options} />)
     expect(screen.getByText('Choose your focus decks')).toBeTruthy()
-    expect((screen.getByLabelText('Primary') as HTMLSelectElement).value).toBe('Fire Necromancer')
+    expect((screen.getByLabelText('Primary') as HTMLSelectElement).value).toBe('Fire Necromancer (Siege 5th)')
     fireEvent.click(screen.getByRole('button', { name: 'Save focus decks' }))
     expect(await screen.findByText('Your preparation plan')).toBeTruthy()
     expect(loadLog().focus!.map((f) => f.role)).toEqual(['primary', 'secondary', 'experiment'])
@@ -83,7 +83,7 @@ describe('Testing tab', () => {
   it('logs a game by hand, and shows it in records and history; delete removes it', async () => {
     stubClassify()
     render(<TestingLogTab r={REPORT} options={options} />)
-    fireEvent.change(screen.getByLabelText('My deck'), { target: { value: 'Fire Necromancer' } })
+    fireEvent.change(screen.getByLabelText('My deck'), { target: { value: 'Fire Necromancer (Siege 5th)' } })
     fireEvent.change(screen.getByLabelText('Against'), { target: { value: 'Earth/Fire Archimago' } })
     fireEvent.click(screen.getByRole('button', { name: 'Loss' }))
     fireEvent.click(screen.getByRole('button', { name: 'Log game' }))

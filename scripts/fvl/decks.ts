@@ -1,5 +1,9 @@
 // Candidate Frost Mage and Lavamancer builds for the post-release meta. See gauntlet.ts.
 import type { DeckList } from '../../packages/shared/src'
+import { featuredDecks } from '../../packages/shared/src'
+import { retiredDecks } from './retired_decks'
+/** a built-in deck by name: today's picker first, then the decks retired on 6 Dec 2026 */
+const deckNamed = (n: string): DeckList | undefined => [...(featuredDecks as DeckList[]), ...retiredDecks].find((d) => d.name === n)
 
 const FROST_COLLECTION = { 'Arc Lightning': 1, Blizzard: 1, Disenchant: 1, Displace: 1, Drown: 1, 'Highland Clansmen': 1, 'Ice Shards': 1, 'Lightning Bolt': 1, 'Plumed Pegasus': 1, 'Tufted Turtles': 1 }
 const LAVA_COLLECTION = { 'Amazon Warriors': 1, Boil: 1, Bury: 1, Dispel: 1, 'Gift of the Serpent': 1, "Hamlet's Ablaze!": 1, 'Heat Ray': 1, Hellhounds: 2, 'Rolling Boulder': 1 }
@@ -275,10 +279,10 @@ DECKS['Cold Snap V3'] = {
 }
 // 'Cold Snap' now names the picker deck (the paper list, = V3); the F12-based original stays as 'Cold Snap F12'.
 DECKS['Cold Snap F12'] = { ...DECKS['Cold Snap'], name: 'Cold Snap F12' }
-DECKS['Cold Snap'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Cold Snap')!
+DECKS['Cold Snap'] = deckNamed('Cold Snap')!
 
 // ── Meta lists updated with Frost Mage vs Lavamancer cards (24 Nov, theorycraft — untested) ──
-const meta = (n: string) => (featuredDecks as DeckList[]).find((d) => d.name === n)!
+const meta = (n: string) => deckNamed(n)!
 const swap = (base: Record<string, number>, changes: Record<string, number>) => {
   const out: Record<string, number> = { ...base }
   for (const [k, v] of Object.entries(changes)) { out[k] = (out[k] ?? 0) + v; if (out[k] <= 0) delete out[k] }
@@ -322,25 +326,25 @@ DECKS['Frost Pathfinder'] = {
 
 // Ashen Ossuary (25 Nov): Earth/Fire Necromancer (66.8% in real play, 0.8% of games) built from the user's
 // collection with the Lavamancer half of FvL. Theorycraft, untested.
-DECKS['Ashen Ossuary'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Ashen Ossuary')!
-DECKS['Lava Boy'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Lava Boy')!
+DECKS['Ashen Ossuary'] = deckNamed('Ashen Ossuary')!
+DECKS['Lava Boy'] = deckNamed('Lava Boy')!
 // Bone Tide (26 Nov): Air/Water Necromancer (54.9% over 1,638 games in real play) as a tempo-control deck,
 // from cards not in Lava Boy (paper) or Cold Snap V3. The Skeletons are Undead, so they cast Kiss of Death
 // and feed Bone Spear and Gnarled Wendigo. Theorycraft, untested.
-DECKS['Bone Tide'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Bone Tide')!
+DECKS['Bone Tide'] = deckNamed('Bone Tide')!
 // Bone Tide (paper): the user's sleeved copy. The Realmforge version (above) tests 3 Bone Jumble and 1 Symmetric
 // Suffering in place of 3 Winter Nymph and the Diluvian Kraken (26 Nov).
-DECKS['Bone Tide (paper)'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Bone Tide (paper)')!
+DECKS['Bone Tide (paper)'] = deckNamed('Bone Tide (paper)')!
 // Back Line: Interrogator Air/Water, mostly Cold Snap's cards (29 Nov 2026, theorycraft)
-DECKS['Back Line'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Back Line')!
+DECKS['Back Line'] = deckNamed('Back Line')!
 // Ryan K's Interrogator Air/Water, as published (29 Nov 2026, for testing)
-DECKS['Interrogator Reacharound'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Interrogator Reacharound')!
+DECKS['Interrogator Reacharound'] = deckNamed('Interrogator Reacharound')!
 // Ragnorak's Interrogator Air/Fire, 4-1 at the Hex USQ Cornerstone (21 Nov 2026), as played (29 Nov 2026, for testing)
-DECKS['Interrogator Air/Fire (Hex USQ)'] = (featuredDecks as DeckList[]).find((d) => d.name === 'Interrogator Air/Fire (Hex USQ)')!
+DECKS['Interrogator Air/Fire (Hex USQ)'] = deckNamed('Interrogator Air/Fire (Hex USQ)')!
 // Heretic's Brand (25 Nov): Persecutor mono Fire (54.9% over 514 games in real play) from cards not already in
 // Lava Boy (paper) or Cold Snap V3. The Persecutor brands an enemy as Evil each turn; Begone!, Holy Water and
 // Accusation then treat it as Evil. Theorycraft, untested.
-DECKS["Heretic's Brand"] = (featuredDecks as DeckList[]).find((d) => d.name === "Heretic's Brand")!
+DECKS["Heretic's Brand"] = deckNamed("Heretic's Brand")!
 // Lava Boy (paper): within the user's collection. Two of the three swaps come from the author's own maybeboard.
 {
   const lb = DECKS['Lava Boy']
@@ -352,8 +356,7 @@ DECKS["Heretic's Brand"] = (featuredDecks as DeckList[]).find((d) => d.name === 
 }
 
 // L6 (control): the Fire Necromancer list with the Avatar swapped, to see what the Lavamancer costs a proven shell.
-import { featuredDecks } from '../../packages/shared/src'
-const necro = (featuredDecks as DeckList[]).find((d) => d.name === 'Fire Necromancer')
+const necro = deckNamed('Fire Necromancer')
 if (necro) DECKS['L6 Necro shell, Lavamancer'] = { ...necro, name: 'L6 Necro shell, Lavamancer', avatar: 'Lavamancer' }
-const air = (featuredDecks as DeckList[]).find((d) => d.name === 'Avatar of Air')
+const air = deckNamed('Avatar of Air')
 if (air) DECKS['F7 Air shell, Frost Mage'] = { ...air, name: 'F7 Air shell, Frost Mage', avatar: 'Frost Mage' }

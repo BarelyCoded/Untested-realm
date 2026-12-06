@@ -9,9 +9,9 @@ import { placeSite } from './helpers'
 import { explainEval } from '../src/bot/eval'
 
 const aerator = featuredDecks.find((d) => d.name === 'Aerator Sissi')!
-const other = featuredDecks.find((d) => d.name === 'Fire Necromancer')!
+const other = featuredDecks.find((d) => d.name === 'Fire Necromancer (Siege 5th)')!
 
-const pathfinder = featuredDecks.find((d) => d.name === 'Fire Pathfinder')!
+const pathfinder = featuredDecks.find((d) => d.name === 'Fire Pathfinder (Siege 1st)')!
 
 function withHand(names: string[], foe = other): GameState {
   const g = createGame([aerator, foe], ['You', 'Bot'], 7, 0)
