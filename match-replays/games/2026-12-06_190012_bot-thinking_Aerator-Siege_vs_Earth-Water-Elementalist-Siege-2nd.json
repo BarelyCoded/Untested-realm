@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-06T19:08:25.461Z",
+ "savedAt": "2026-12-06T19:08:40.599Z",
  "codeCommit": "af696e7",
  "finished": true,
  "winner": "You",
@@ -610,6 +610,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by stealing the Computer's Order of the Sacred Oak on turn 7 and then pushing damage at its avatar until the ranged minions finished it.\n\nKey moments:\n- Turn 6, Computer: the Oak hit your Manor for 3, and the score swung +173 for the Computer. The engine would have played Kingdom of Agartha at d2 instead of b1, though the log doesn't show why that matters. Leaving the Oak exposed let you take it next turn.\n- Turn 7, You: Bane of Aventis took control of the Oak, a -157 swing back. This was your best play of the early game.\n- Turns 10-11: the Computer played a Dock whose lure had no adjacent target, then cast Ring of Morrigan. The engine agreed with the Dock play but not the follow-up. On turn 11 you killed the Unicorn, hit the Mortuary twice for 4 and had the Oak hit the Elementalist. The Computer dropped to 5 life and the score hit -643.\n- Turn 13, You: Avenging Angel attacked the Mortuary into a defending Oak and both died. The Elementalist was at 2 life. The log is too thin to say what the Angel could have done instead.\n\nFor you: once the Elementalist is low, hold your attackers for lethal rather than trading into defended sites. Sissi Marksmen was summoning-sick on turn 13, and you needed until turn 17 to finish a nearly dead avatar.\n\nFor the bot: on turn 12 it cast the Oak and then a Grapple Shot that damaged and killed that Oak, which looks like self-inflicted waste. On turns 10 and 12 it tried Innsmouth Dock's lure with \"Not adjacent\" both times. That is either an illegal-move attempt or just log noise. The turn 16 Grapple Shot on its own Kobolds did damage Interrogator and Stygian Archers, so that one may have been intentional.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796583612329,
