@@ -667,6 +667,87 @@ export const featuredDecks: DeckList[] = [
       "Arc Lightning": 1,
       "Highland Clansmen": 1
     }
+  },  // Aerator Siege (6 Dec 2026): Aerator Sissi reshaped on the Air lists that did well at Siege at the Core 2026 (Avatar of
+  // Air 3rd and 26th, Sparkmage 10th, Avatar of Air 39th). All four run Stygian Archers, Ring of Morrigan, Highland
+  // Princess, Magic Missiles and Skeleton Mage, and most Grapple Shot and Tooth Faeries; Aerator ran none of them. In:
+  // 3 Stygian Archers (Ranged, strike from range like Sissi), Ring of Morrigan, Highland Princess (fetches Ring, Torshammar
+  // or Amethyst Core), 2 Grapple Shot, 2 Magic Missiles, 2 Tooth Faeries, 2 Skeleton Mage, a third Toolbox. Out: the
+  // one-ofs and pairs no Siege deck played or that lost there (Forsaken, Gossamer Ghost, Bitter Departed, Blightstone,
+  // Fine Courser, Screamer, The Faerie Queene, Black Cat, Maddening Bells, Grandmaster Wizard, 2 Thundering Giant).
+  // Atlas and collection unchanged, so the defensive-site plan still applies.
+  {
+    "name": "Aerator Siege",
+    "avatar": "Interrogator",
+    "spellbook": {
+      "Amethyst Core": 1,
+      "Torshammar Trinket": 1,
+      "Ring of Morrigan": 1,
+      "Highland Princess": 1,
+      "Blink": 1,
+      "Highland Falconer": 2,
+      "Lightning Bolt": 2,
+      "Magic Missiles": 2,
+      "Palliburrie Bats": 1,
+      "Skeleton Mage": 2,
+      "Toolbox": 3,
+      "Tooth Faeries": 2,
+      "Vampire Bats": 2,
+      "Sissi Marksmen": 3,
+      "The White Death": 1,
+      "Gibbous Nightgaunts": 3,
+      "Grapple Shot": 2,
+      "Phase Assassin": 3,
+      "Sphere of Animosity": 1,
+      "Stygian Archers": 3,
+      "Sturmgeist": 2,
+      "The Hexham Haunts": 1,
+      "Avenging Angel": 1,
+      "Bane of Aventis": 1,
+      "Chaos Twister": 2,
+      "Char Omphalos": 1,
+      "Gyre Hippogriffs": 3,
+      "Rolling Boulder": 2,
+      "Skirmishers of Mu": 1,
+      "The Black Plague": 1,
+      "Witherwing Hero": 1,
+      "Daperyll Vampire": 2,
+      "Hounds of Ondaros": 1,
+      "Legion of Gall": 1,
+      "Whirling Blades": 2,
+      "Arcane Barrage": 1
+    },
+    "atlas": {
+      "Bottomless Pit": 2,
+      "Cloud City": 1,
+      "Darkest Dungeon": 1,
+      "Dark Tower": 2,
+      "Free City": 1,
+      "Gothic Tower": 2,
+      "Lone Tower": 2,
+      "Mirror Realm": 1,
+      "Mountain Peaks": 3,
+      "Old Mortimer's Den": 1,
+      "Open Mausoleum": 2,
+      "Perilous Bridge": 2,
+      "River Rapids": 2,
+      "The Manor at Daperyll Hill": 1,
+      "The Void": 1,
+      "Updraft Ridge": 3,
+      "Watchtower": 1,
+      "Wuthering Heights": 2
+    },
+    "collection": {
+      "Zap!": 1,
+      "Blink": 1,
+      "Disenchant": 1,
+      "Displace": 1,
+      "Lightning Bolt": 1,
+      "Grapple Shot": 1,
+      "Murder of Crows": 1,
+      "Raise Militia": 1,
+      "Arc Lightning": 1,
+      "Highland Clansmen": 1
+    }
   },
   // ── Siege at the Core 2026: the top 8, then the best-finishing list of every other variant ──
   // 1st of 120, 9-1 — "Mono Fire Pathfinder - Siege at the Core 2026" by Moritz B, Siege at the Core 2026 Grand Contest (Zaventem, 5 Dec 2026)
@@ -4397,7 +4478,7 @@ export const featuredDecks: DeckList[] = [
 ]
 
 /** Your builds: shown in the picker but kept out of the meta field that bot tests and self-play use. */
-export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi'])
+export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi', 'Aerator Siege'])
 
 /** The meta field that bot tests, deck gauntlets and self-play play against: the Siege at the Core lists. */
 export const metaDecks: DeckList[] = featuredDecks.filter((d) => !OWN_BUILDS.has(d.name))
