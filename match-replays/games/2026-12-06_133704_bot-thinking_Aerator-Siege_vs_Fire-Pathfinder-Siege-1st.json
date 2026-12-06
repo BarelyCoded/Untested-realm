@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-06T13:43:19.870Z",
+ "savedAt": "2026-12-06T13:43:37.165Z",
  "codeCommit": "2aeda73",
  "finished": true,
  "winner": "Computer",
@@ -496,6 +496,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turns 9-11, when the Computer's minions kept hitting your sites and avatar and took you from 20 life to 7, while you added little to the board.\n\nKey moments:\n- Turn 8 (you): You killed the Snapjaw Raptor and Redmane Hyena, which was good, then spent your remaining mana on Toolbox. The Computer answered on turn 9 with Siege Giant and a Dragonettes hit on Open Mausoleum for 3. The log doesn't show whether holding mana or a blocker back was possible, so I can't say what was better.\n- Turn 10 (you): You played Sturmgeist and sent Gibbous Nightgaunts out to the void at e3. That left your own sites open. The engine report shows this as the biggest swing (+275 for the Computer). Keeping the Nightgaunts home as a blocker, or using it against the Dragonettes, looks better.\n- Turn 11 (Computer): Dragonettes and then Rebecks attacked your avatar and your Mausoleum, costing you 4 life for one hit. You went from 15 to 7 and could not recover.\n- Turn 12 (you): Grapple Shot killed the Dragonettes and Sturmgeist hit Mobbed Court. But Darkest Dungeon dragged away your own Nightgaunts, and Rebecks hit your avatar for 4 on turn 13. At 3 life your concession was reasonable.\n\nFor you: Before you attack or move a defender away, count the damage your sites and avatar will take next turn. Sites are life totals here, and Rebecks and the Dragonettes were allowed free hits. Plan removal or blockers for them first.\n\nFor the bot: The engine re-check shows nothing wrong in its early turns, and it matched the engine's first move on turn 5. It looks careless about life, though. Mobbed Court and Rebecks cost it about 6 life while it was racing, so a better-timed burst from you could have punished that. One thing to check is the simulator: on turn 13, Pathfinder played a site and Vesuvius even though it had just been dragged into the Darkest Dungeon. That may be legal, but the log doesn't confirm it.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796564224682,
