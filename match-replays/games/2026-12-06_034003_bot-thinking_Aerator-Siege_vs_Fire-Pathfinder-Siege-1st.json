@@ -1,11 +1,606 @@
 {
- "savedAt": "2026-12-06T03:47:50.033Z",
+ "savedAt": "2026-12-06T03:47:51.730Z",
  "codeCommit": "2521fe4",
  "finished": true,
  "winner": "You",
  "turns": 17,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 17,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -202
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     1,
+     0
+    ],
+    "score": -202
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -287
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -137
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     2
+    ],
+    "score": -312
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -215
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     2
+    ],
+    "score": -383
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     12
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -199
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     9
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     3
+    ],
+    "score": -368
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     16,
+     9
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": -163
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     6
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     6,
+     2
+    ],
+    "score": -391
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     5
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -370
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     2
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -482
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     17,
+     2
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": -522
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": -730
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     5,
+     9
+    ],
+    "score": -516
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     6,
+     9
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": -85,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Shifting Sands at (3,4).",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays The Manor at Daperyll Hill at (3,2).",
+     "You casts Vampire Bats."
+    ]
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "change": -78,
+    "log": [
+     "— Turn 5: You —",
+     "You draws a card from their atlas.",
+     "You plays Bottomless Pit at (3,3).",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void.",
+     "Vampire Bats moves to c3.",
+     "Skeleton moves to c2.",
+     "— Turn 6: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Mobbed Court.",
+     "Computer plays Mobbed Court at (4,3).",
+     "Computer casts Redmane Hyena.",
+     "Vile Imp moves to c4."
+    ]
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "change": -207,
+    "log": [
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator moves to c2.",
+     "You casts Magic Missiles.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders takes 1 damage.",
+     "Saracen Raiders dies. (killed by Interrogator)",
+     "You casts Highland Falconer.",
+     "You loses 1 life (now 15).",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "Vampire Bats moves to e4.",
+     "Vampire Bats attacks Pathfinder!",
+     "Sinterfee defends!",
+     "You gains 2 life (now 17).",
+     "Sinterfee takes 2 damage.",
+     "Vampire Bats takes 2 damage.",
+     "Sinterfee dies. (killed by Vampire Bats)",
+     "Vampire Bats dies. (killed by Sinterfee)",
+     "Phase Assassin attacks Pathfinder!",
+     "Phase Assassin has Stealth: this attack can't be defended.",
+     "Phase Assassin loses Stealth.",
+     "Pathfinder takes 3 damage (life 6).",
+     "Phase Assassin takes 1 damage."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": -248,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Siege Giant.",
+     "Phase Assassin moves to d4.",
+     "War Horse moves to e4.",
+     "Pathfinder moves to c4.",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "Stygian Archers shoots Siege Giant.",
+     "Siege Giant takes 3 damage.",
+     "Highland Falconer moves to d3.",
+     "Highland Falconer attacks Siege Giant!",
+     "Siege Giant takes 1 damage.",
+     "Highland Falconer takes 4 damage.",
+     "Siege Giant dies. (killed by Highland Falconer)",
+     "Highland Falconer dies. (killed by Siege Giant)",
+     "You casts Sphere of Animosity.",
+     "You loses 1 life (now 16).",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "You draws a card from their atlas.",
+     "Vampire Bats moves to d4.",
+     "Vampire Bats attacks Forge!",
+     "Computer loses 2 life (now 0).",
+     "Pathfinder is at death's door!"
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "change": -770,
+    "log": [
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Màzuj Ifrit.",
+     "The Mobbed Court bays for blood — 1 life lost.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Hellmouth.",
+     "Computer plays Hellmouth at (2,4).",
+     "Pathfinder can't move onto it.",
+     "War Horse moves to e3.",
+     "Phase Assassin cannot attack: only Airborne units can attack an Airborne unit",
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "You casts Skeleton Mage.",
+     "Magic Missiles is cast from the grave, then crumbles to dust.",
+     "You casts Magic Missiles with Skeleton Mage.",
+     "Death blow! Pathfinder is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 10,
+    "played": [
+     "Saracen Raiders at b3 stays and ATTACKS THE SITE there {no defender in reach}",
+     "CAST Sinterfee at a2",
+     "ABILITY \"blaze\" of Pathfinder at a2",
+     "CAST War Horse at a1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Siege Giant at a2",
+    "same": false
+   },
+   {
+    "turn": 14,
+    "played": [
+     "CAST Siege Giant at b2",
+     "Phase Assassin at a1 moves to b1",
+     "War Horse at b1 moves to a1",
+     "Pathfinder at b1 moves to c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Siege Giant at a2",
+    "same": false
+   },
+   {
+    "turn": 16,
+    "played": [
+     "CAST Màzuj Ifrit at c1",
+     "ABILITY \"blaze\" of Pathfinder at c1",
+     "War Horse at a1 moves to a2",
+     "Phase Assassin at b1 stays and ATTACKS Vampire Bats (enemy) at b1 {cannot be defended: Stealth}",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Màzuj Ifrit at c1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796528403966,
