@@ -1,12 +1,16 @@
-// Two bot habits from games with Aerator Siege vs Fire Necromancer (Siege 5th), 6–7 Dec 2026:
+// Bot habits from games with Aerator Siege vs Fire Necromancer (Siege 5th) and Air/Earth Archimago (Siege 6th),
+// 6–7 Dec 2026:
 //  · Gift of the Serpent was cast on minions that then didn't attack, just to cycle it for its card draw.
 //    It is a combat trick: the bot now casts it only on a minion that can attack an enemy unit this turn.
 //  · a Skeleton pushed a Rolling Boulder down a column for 4 damage to the Interrogator; it came to a stop on
 //    the Interrogator's square, and the Interrogator later pushed it back up the column to finish the
 //    Necromancer. The bot now sees a Boulder lying where an enemy unit stands as a threat to it.
+//  · that threat counted as the game lost whenever its own Avatar was at death's door, so the Archimago
+//    rolled its Boulder over empty squares, away from every unit that could later walk up to it, rather than
+//    kill one. A push still pending is the game only when the Avatar has no step out of the Boulder's path.
 import { describe, it, expect } from 'vitest'
 import { newGame, keepBoth, fillSites, waiveThreshold, summonCard, injectToHand, giveMana } from './helpers'
-import { avatarOf, expandActions, evaluate, explainEval, boulderThreat, DEFAULT_WEIGHTS, unusedLethalGrants, type ArtifactState, type GameState } from '../src'
+import { avatarOf, expandActions, evaluate, explainEval, boulderThreat, bestBoulderPush, DEFAULT_WEIGHTS, unusedLethalGrants, type ArtifactState, type GameState } from '../src'
 import '../src/cards/scripts/index'
 
 function board(): GameState {
@@ -98,5 +102,29 @@ describe('a Rolling Boulder belongs to whoever stands on it', () => {
     groundArtifact(g, 'Rolling Boulder', 0, 2)
     expect(boulderThreat(g, 1, DEFAULT_WEIGHTS)).toBeGreaterThan(0)
     expect(explainEval(g, 1).terms.boulder).toBeGreaterThan(0)
+  })
+
+  it('the best push names the direction that hits the enemy, and a ready push needs an untapped unit there', () => {
+    const g = column()
+    const pusher = summonCard(g, 1, 'Bone Jumble', 1, 2); pusher.enteredTurn = -1
+    summonCard(g, 0, 'Bone Jumble', 3, 2) // east of it, in the same row
+    groundArtifact(g, 'Rolling Boulder', 1, 2)
+    const push = bestBoulderPush(g, 1, DEFAULT_WEIGHTS, { ready: true })
+    expect(push).toMatchObject({ pusherId: pusher.id, dir: 'e' })
+    pusher.tapped = true
+    expect(bestBoulderPush(g, 1, DEFAULT_WEIGHTS, { ready: true }), 'tapped: it can’t push now').toBeNull()
+    expect(bestBoulderPush(g, 1, DEFAULT_WEIGHTS)?.dir, 'but the push is still there for its next turn').toBe('e')
+  })
+
+  it('aimed at my Avatar at death’s door: a threat to answer when it can step out of the line, the game when it can’t', () => {
+    const g = column()
+    const mine = avatarOf(g, 1); mine.life = 0; mine.deathsDoor = true
+    groundArtifact(g, 'Rolling Boulder', 2, 0) // under the enemy Avatar, my Avatar up the column at 2,3
+    const free = explainEval(g, 1).terms.boulder
+    expect(free, 'a threat').toBeLessThan(0)
+    expect(free, 'but nowhere near the game').toBeGreaterThan(-1000)
+    // hem my Avatar in: no site to either side, so its only step is down the Boulder's own path
+    for (const s of Object.values(g.sites)) if (s.y === 3 && (s.x === 1 || s.x === 3)) delete g.sites[s.id]
+    expect(explainEval(g, 1).terms.boulder, 'no step out').toBeLessThan(-DEFAULT_WEIGHTS.win / 4)
   })
 })

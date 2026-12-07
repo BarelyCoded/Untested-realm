@@ -181,6 +181,12 @@ export interface EvalWeights {
   boulderFoe: number
   /** the same for a Boulder lying where I have a unit (bonus, smaller: the foe moves first) */
   boulderMine: number
+  /** what the foe's push counts (before `boulderFoe`) when it would hit MY Avatar at death's door and the
+   *  Avatar has a step out of the Boulder's path. Not the game: the search plays out the turn they could
+   *  push at once, so a push still pending is one I have a turn to answer. Counted as the game, the
+   *  Archimago at death's door rolled its Boulder into empty squares, away from every unit of the user's,
+   *  rather than kill one and leave it where another could walk up to it. With no step out, it is the game. */
+  boulderDeathsDoor: number
 
   // ── Economy / cards ────────────────────────────────────────────────────────
   /** per SPELL in my hand — kept tiny on purpose. A card's value is realised by PLAYING it; a large hand
@@ -270,6 +276,7 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   trapUnsprung: 6, // small: about one mana's worth of board — keeps a trap for a spring that really pays
   boulderFoe: 0.6, // a Boulder the foe can push next turn: most of that push's damage, as good as done
   boulderMine: 0.3, // one I can push: worth less, the foe moves first
+  boulderDeathsDoor: 250, // a threat to answer next turn: more than one minion, less than the game
 
   drawValue: 35, // ≈ 3.5 HP flat per card drawn this turn (search-applied; drawn card stays unknown)
   myHand: 5, // deliberately tiny — a card's real value is realised by PLAYING it, not holding it. A big

@@ -32,6 +32,7 @@ import {
   avatarConduct,
   lastOwnTurn,
   unusedLethalGrants,
+  bestBoulderPush,
   opponent,
   avatarOf,
   actingSeatFor,
@@ -136,6 +137,9 @@ export interface SearchConfig {
   /** Don't plan through a position this turn's plan has already been in (an ability opened and cancelled,
    *  an artifact picked up and dropped). Off only for A/B. */
   loopPrune?: boolean
+  /** In the opponent's modelled turn, a unit of theirs standing on a Rolling Boulder pushes it when the
+   *  push gains (kills a minion of mine, hits my Avatar). Off only for A/B. */
+  foeBoulderPush?: boolean
 }
 
 export interface RolloutConfig {
@@ -615,11 +619,37 @@ function resolvedEval(state: GameState, me: PlayerId, cfg: SearchConfig, deadlin
  *  maximise my eval, the opponent's minimise it. The opponent DEVELOPS (plays sites) but casts no spells
  *  — their hand is unknown, and "everyone plays a site each turn" is the one safe prior. Returns on the
  *  active player's endTurn. Mutates `state`. */
-function greedyTurn(state: GameState, me: PlayerId, cfg: SearchConfig, deadline: number): void {
+/** the position after `seat` makes its best Rolling Boulder push available right now; null when it has none */
+function boulderPushed(state: GameState, seat: PlayerId, cfg: SearchConfig): GameState | null {
+  const push = bestBoulderPush(state, seat, cfg.weights, { ready: true })
+  if (!push) return null
+  const s = clone(state)
+  if (!applyAction(s, seat, { t: 'activate', sourceId: push.pusherId, ability: 'boulder:push' }).ok) return null
+  const p = s.prompts[0]
+  if (!p || !applyAction(s, actingSeatFor(s, p.player), { t: 'prompt', promptId: p.id, choice: push.dir }).ok) return null
+  return s
+}
+
+function greedyTurn(state: GameState, me: PlayerId, cfg: SearchConfig, deadline: number, noPush = false): void {
   for (let step = 0; step < 30; step++) {
     if (state.winner !== null || Date.now() > deadline || NODES > cfg.nodeBudget) return
     const p = state.prompts[0]
     const decider = p ? actingSeatFor(state, p.player) : actingSeatFor(state, state.activePlayer)
+    // the opponent standing on a Rolling Boulder may push it where it does most (the user does). Step by
+    // step the push looks like nothing until its direction is chosen, so the greedy pick never took it:
+    // play the turn out both ways, with the push first and without it, and keep the one that is worse for me
+    // (holding the Boulder for a later kill can be the stronger turn)
+    if (!p && !noPush && decider === opponent(me) && cfg.foeBoulderPush !== false) {
+      const pushed = boulderPushed(state, decider, cfg)
+      if (pushed) {
+        const turn = state.turn
+        if (pushed.turn === turn && pushed.winner === null) greedyTurn(pushed, me, cfg, deadline)
+        const held = clone(state)
+        greedyTurn(held, me, cfg, deadline, true)
+        Object.assign(state, evaluate(pushed, me, cfg.weights) <= evaluate(held, me, cfg.weights) ? pushed : held)
+        return
+      }
+    }
     const kids = preferPlaySite(expandActions(state, decider, decider === opponent(me) ? { deadline, noSpellCasts: true } : { deadline, minionCasters: cfg.minionCasters }))
     NODES += kids.length
     if (!kids.length) return
@@ -1341,6 +1371,13 @@ export function lastSearchStats(): { nodes: number; ttHits: number; ttSize: numb
 /** the first moves the last planning search weighed at its root, with the value it found under each
  *  (empty when the last decision came from a fixed rule, not a search) — for analysis tools */
 export function lastRootAlts(): { action: Action; val: number; line?: Action[] }[] { return ROOT_ALTS.map(({ action, val, plan }) => { const line: Action[] = []; let p: any = plan; while (p && p.kind === 'act' && line.length < 12) { line.push(p.action); p = p.next } return { action, val, line } }) }
+
+/** the position after the opponent's modelled reply to `state` (my turn just ended), as the search's leaves
+ *  see it — for analysis tools and tests */
+export function modelledReply(state: GameState, me: PlayerId, cfg: SearchConfig = DEFAULT_SEARCH): GameState {
+  NODES = 0
+  return rollForward(state, me, cfg, Date.now() + 60_000)
+}
 
 /** forget every cached plan / tree / continuation, so the next call plans from scratch (tests / A-B checks). */
 export function resetSearchState(): void {

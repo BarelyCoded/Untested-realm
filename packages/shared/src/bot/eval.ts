@@ -16,7 +16,7 @@ import { avatarOf, siteAt, orthAdjacentWrapped, GRID_H } from '../engine/grid'
 import { opponent } from '../engine/effects'
 import { effAttack, effDefence, effKeywords, siteSilenced, siteDisabledByArtifact, cemeteryActivations, isBlanked, isDisabled, withFrozenState } from '../engine/statics'
 import { affinity, baseSiteSquares } from '../engine/casting'
-import { stepDistance } from '../engine/movement'
+import { stepDistance, legalStepsFrom } from '../engine/movement'
 import { getCard } from '../cards/db'
 import { cardImpact } from '../cards/pso'
 import { getScript } from '../cards/scripts/registry'
@@ -250,35 +250,47 @@ function lifeUtility(hp: number, w: EvalWeights): number {
 
 /** The best Rolling Boulder push `by` has: for each Boulder lying where one of `by`'s units stands (or carried
  *  by one), the push direction worth most (4 damage to each other unit along its path). An enemy minion it
- *  kills counts its value, the enemy Avatar the life it loses (and the game, at death's door); `by`'s own
- *  units in the path count against it. "Units here" may push, so the Boulder belongs to whoever stands on it. */
-export function boulderThreat(state: GameState, by: PlayerId, w: EvalWeights): number {
-  let best = 0
+ *  kills counts its value, the enemy Avatar the life it loses (`finisher` when it is at death's door); `by`'s
+ *  own units in the path count against it. "Units here" may push, so the Boulder belongs to whoever stands
+ *  on it. `ready`: only a push `by` can make right now (an untapped unit there). `dodged`: what an Avatar at
+ *  death's door counts when it has a step out of the Boulder's path (default: the same). Null when no push gains. */
+export function bestBoulderPush(
+  state: GameState, by: PlayerId, w: EvalWeights, opts: { ready?: boolean; finisher?: number; dodged?: number } = {},
+): { value: number; pusherId: string; dir: string } | null {
+  const finisher = opts.finisher ?? w.win / 2
+  const doomed = (u: UnitState, path: { x: number; y: number }[]): number =>
+    opts.dodged !== undefined && legalStepsFrom(state, u, { x: u.x, y: u.y, region: u.region }).some((t) => !path.some((sq) => sq.x === t.x && sq.y === t.y)) ? opts.dodged : finisher
+  let best: { value: number; pusherId: string; dir: string } | null = null
   for (const a of Object.values(state.artifacts)) {
     if (a.name !== 'Rolling Boulder') continue
     const carrier = a.carriedBy ? state.units[a.carriedBy] : undefined
     const at = carrier ?? a
     const here = Object.values(state.units).filter((u) => u.x === at.x && u.y === at.y && u.region === at.region && !u.carriedBy)
-    const pusher = here.find((u) => u.controller === by && !isDisabled(state, u))
+    const pusher = here.find((u) => u.controller === by && !isDisabled(state, u) && (!opts.ready || !u.tapped))
     if (!pusher) continue
     for (const dir of ['n', 's', 'e', 'w']) {
       let v = 0
       const hit = new Set<string>([pusher.id])
-      for (const sq of boulderPath(state, at, at.region, dir)) {
+      const path = boulderPath(state, at, at.region, dir)
+      for (const sq of path) {
         for (const u of Object.values(state.units)) {
           if (u.x !== sq.x || u.y !== sq.y || u.region !== at.region || u.carriedBy || hit.has(u.id)) continue
           hit.add(u.id)
           const sign = u.controller === by ? -1 : 1
           if (u.isAvatar) {
             const life = u.life ?? 0
-            v += sign * (u.deathsDoor ? w.win / 2 : lifeUtility(life, w) - lifeUtility(Math.max(0, life - 4), w) + (life <= 4 ? w.foeDeathsDoor : 0))
+            v += sign * (u.deathsDoor ? (sign > 0 ? doomed(u, path) : finisher) : lifeUtility(life, w) - lifeUtility(Math.max(0, life - 4), w) + (life <= 4 ? w.foeDeathsDoor : 0))
           } else if (effDefence(state, u) - (u.damage ?? 0) <= 4) v += sign * unitValue(state, u, w)
         }
       }
-      if (v > best) best = v
+      if (v > (best?.value ?? 0)) best = { value: v, pusherId: pusher.id, dir }
     }
   }
   return best
+}
+/** what the best push `by` has is worth (0 when it has none): see bestBoulderPush */
+export function boulderThreat(state: GameState, by: PlayerId, w: EvalWeights, dodged?: number): number {
+  return bestBoulderPush(state, by, w, { dodged })?.value ?? 0
 }
 
 /** true if a friendly non-avatar unit shares the avatar's square (can defend a strike on it). */
@@ -593,7 +605,11 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
 
   // ── a Rolling Boulder is a loaded gun for whoever stands on it ──
   if (w.boulderFoe || w.boulderMine) {
-    const v = w.boulderMine * boulderThreat(state, me, w) - w.boulderFoe * boulderThreat(state, foe, w)
+    // mine: it is my move, so a push that finishes an Avatar at death's door is as good as the game. The
+    // foe's: the turn they could push at once is played out by the search (which has them push when that
+    // is their best turn), so what is left is a push I have a turn to answer: the game only when my
+    // Avatar has no step out of its path
+    const v = w.boulderMine * boulderThreat(state, me, w) - w.boulderFoe * boulderThreat(state, foe, w, w.boulderDeathsDoor)
     if (v) terms.boulder = v
   }
 
