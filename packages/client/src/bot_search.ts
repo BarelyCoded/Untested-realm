@@ -31,6 +31,7 @@ import {
   evaluate,
   avatarConduct,
   lastOwnTurn,
+  unusedLethalGrants,
   opponent,
   avatarOf,
   actingSeatFor,
@@ -709,7 +710,8 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
       settleMyEndOfTurn(ended, me) // its effects land before the score, even when time is up
       const replied = opponentBoardReply(clone(ended), me, cfg, deadline)
       const conduct = lastOwnTurn(replied, me) === lastOwnTurn(ended, me) ? 0 : avatarConduct(ended, me, w)
-      return { val: evaluate(replied, me, w) + conduct + drawBonus, plan: { kind: 'act', action: { t: 'endTurn' }, next: { kind: 'end' } } }
+      const wasted = w.drawValue * unusedLethalGrants(state, me) // a combat trick cast and never used in a fight
+      return { val: evaluate(replied, me, w) + conduct + drawBonus - wasted, plan: { kind: 'act', action: { t: 'endTurn' }, next: { kind: 'end' } } }
     }
     // can't end (an open prompt of mine) → fall back to the single shallow-best child, no recursion
     let kids = expandActions(state, me, { deadline, minionCasters: cfg.minionCasters })
@@ -792,8 +794,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
     }
     const childPath = `${path}|${JSON.stringify(r.c.action)}`
     const sub = search(next, me, cfg, deadline, depth + 1, childBonus, childPath)
-    if (depth === ROOT_DEPTH) { if (r === chosen[0]) ROOT_ALTS = []; ROOT_ALTS.push({ action: r.c.action, val: sub.val, plan: sub.plan }) }
-    if (sub.val > bestVal) { bestVal = sub.val; bestAction = r.c.action; bestNext = sub.plan; bestPick = { path: childPath, state: next, bonus: childBonus } }
+    // ending the turn with a Lethal trick unused (Gift of the Serpent cast, no fight): its card draw doesn't count
+    const val = sub.val - (r.c.action.t === 'endTurn' ? w.drawValue * unusedLethalGrants(state, me) : 0)
+    if (depth === ROOT_DEPTH) { if (r === chosen[0]) ROOT_ALTS = []; ROOT_ALTS.push({ action: r.c.action, val, plan: sub.plan }) }
+    if (val > bestVal) { bestVal = val; bestAction = r.c.action; bestNext = sub.plan; bestPick = { path: childPath, state: next, bonus: childBonus } }
   }
   if (depth === ROOT_DEPTH) ROOT_PICK = bestPick
   return { val: bestVal, plan: { kind: 'act', action: bestAction, next: bestNext } }

@@ -175,6 +175,12 @@ export interface EvalWeights {
   harbingerOwnSlot: number
   /** small bonus per face-down trap of mine still unsprung: springing must gain more than keeping it. */
   trapUnsprung: number
+  /** a Rolling Boulder lying where the FOE has a unit: the best push they have next turn, in eval points
+   *  (4 damage to each unit in a line), counted at this fraction (penalty). Without it the bot rolled a
+   *  Boulder to a stop on the enemy Avatar's square, and the Avatar pushed it straight back for the win. */
+  boulderFoe: number
+  /** the same for a Boulder lying where I have a unit (bonus, smaller: the foe moves first) */
+  boulderMine: number
 
   // ── Economy / cards ────────────────────────────────────────────────────────
   /** per SPELL in my hand — kept tiny on purpose. A card's value is realised by PLAYING it; a large hand
@@ -262,6 +268,8 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   harbingerEnemySlot: 35, // HEAVY — a site wasted on the enemy's Harbinger portent
   harbingerOwnSlot: 20, // prized — developing onto your own Harbinger portents
   trapUnsprung: 6, // small: about one mana's worth of board — keeps a trap for a spring that really pays
+  boulderFoe: 0.6, // a Boulder the foe can push next turn: most of that push's damage, as good as done
+  boulderMine: 0.3, // one I can push: worth less, the foe moves first
 
   drawValue: 35, // ≈ 3.5 HP flat per card drawn this turn (search-applied; drawn card stays unknown)
   myHand: 5, // deliberately tiny — a card's real value is realised by PLAYING it, not holding it. A big

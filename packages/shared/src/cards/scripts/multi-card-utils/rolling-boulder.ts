@@ -1,22 +1,19 @@
 import type { EffectAPI } from '../registry'
-import type { ArtifactState } from '../../../engine/types'
+import type { ArtifactState, GameState, Region } from '../../../engine/types'
 import { GRID_H, GRID_W, edgesConnected, inBounds, unitsAt } from '../../../engine/grid'
 import { pushLog, dealDamageToUnit } from '../../../engine/effects'
 import { regionPresentAt } from '../../../engine/statics'
 
-/** A Rolling Boulder rolls from where it lies in direction `dir` "as far as possible and deals 4 damage
- *  to each other unit along its path" (pushed by a unit there; rolled from Bouldermaw). `spareId` is the
- *  unit that pushed it. Returns false for a bad direction. */
-export function rollBoulder(ctx: EffectAPI, art: ArtifactState, dir: string, spareId?: string): boolean {
+/** The squares a Rolling Boulder lying at `start` (in `region`) rolls over when pushed `dir`, its own square
+ *  first: "as far as possible", staying in its region (FAQ: "It travels in a chosen cardinal direction, staying
+ *  within the same region"). Under Magellan Globe it "continues until it would repeat a step (i.e. back to
+ *  where it started), and then stops". Pure: the bot reads it to see where a push would land. */
+export function boulderPath(state: GameState, start: { x: number; y: number }, region: Region, dir: string): { x: number; y: number }[] {
   const dx = dir === 'e' ? 1 : dir === 'w' ? -1 : 0
   const dy = dir === 'n' ? 1 : dir === 's' ? -1 : 0
-  if (!dx && !dy) return false
-  const start = { x: art.x, y: art.y }
-  // its path: its own location, then each next location in that direction in its own region (FAQ: "It
-  // travels in a chosen cardinal direction, staying within the same region"). Under Magellan Globe it
-  // "continues until it would repeat a step (i.e. back to where it started), and then stops".
-  const wrap = edgesConnected(ctx.state)
-  const path = [start]
+  if (!dx && !dy) return []
+  const wrap = edgesConnected(state)
+  const path = [{ x: start.x, y: start.y }]
   for (;;) {
     const last = path[path.length - 1]
     let nx = last.x + dx
@@ -26,9 +23,18 @@ export function rollBoulder(ctx: EffectAPI, art: ArtifactState, dir: string, spa
       nx = (nx + GRID_W) % GRID_W
       ny = (ny + GRID_H) % GRID_H
     }
-    if ((nx === start.x && ny === start.y) || !regionPresentAt(ctx.state, art.region, nx, ny)) break
+    if ((nx === start.x && ny === start.y) || !regionPresentAt(state, region, nx, ny)) break
     path.push({ x: nx, y: ny })
   }
+  return path
+}
+
+/** A Rolling Boulder rolls from where it lies in direction `dir` "as far as possible and deals 4 damage
+ *  to each other unit along its path" (pushed by a unit there; rolled from Bouldermaw). `spareId` is the
+ *  unit that pushed it. Returns false for a bad direction. */
+export function rollBoulder(ctx: EffectAPI, art: ArtifactState, dir: string, spareId?: string): boolean {
+  const path = boulderPath(ctx.state, art, art.region, dir)
+  if (!path.length) return false
   // 4 damage to EACH other unit along its path — once, even an oversized one spanning several squares;
   // units sharing the site it rested on are crushed too (only the pusher, if any, is spared)
   const hit = new Set<string>(spareId ? [spareId] : [])

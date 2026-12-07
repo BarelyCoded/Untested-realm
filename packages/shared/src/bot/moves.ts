@@ -17,7 +17,7 @@ import { applyAction, canActivate, actingSeatFor } from '../engine/game'
 import { reachableWithPaths } from '../engine/movement'
 import { canAttackUnit } from '../engine/combat'
 import { canCast, canHandArtifactTo, legalSiteSquares, validateSummonAt, legalTargetsFor, targetRefId, type TargetPick } from '../engine/casting'
-import { grantedAbilities, effAttack, effDefence, effKeywords, isCarriableArtifact, artifactController } from '../engine/statics'
+import { grantedAbilities, effAttack, effDefence, effKeywords, isCarriableArtifact, artifactController, isSummoningSick } from '../engine/statics'
 import { GRID_H, GRID_W, orthAdjacentWrapped, siteAt, abilityAnchor } from '../engine/grid'
 import { getCard } from '../cards/db'
 import { getScript, type CardScript, type TargetRef } from '../cards/scripts/registry'
@@ -161,6 +161,19 @@ function placementSquares(state: GameState): { x: number; y: number }[] {
     for (const n of orthAdjacentWrapped(state, s.x, s.y)) add(n.x, n.y)
   }
   return out
+}
+
+/** Spells whose only effect on the board is a this-turn boon for one allied minion's fight (plus a card draw):
+ *  the bot casts them only on a minion that can attack an enemy unit this turn. Cast with no fight, Gift of the
+ *  Serpent is a 2-mana cycle that throws away a removal trick. */
+const COMBAT_TRICKS = new Set(['Gift of the Serpent'])
+
+/** can `u` attack some enemy unit this turn (ready, and one is in its reach)? */
+function canStrikeThisTurn(state: GameState, u: UnitState): boolean {
+  if (u.tapped || u.isAvatar || isSummoningSick(state, u)) return false
+  const squares = [{ x: u.x, y: u.y, region: u.region }, ...reachableWithPaths(state, u).map((o) => o.dest)]
+  return Object.values(state.units).some((e) => e.controller !== u.controller && !e.carriedBy &&
+    squares.some((q) => q.x === e.x && q.y === e.y && q.region === e.region) && canAttackUnit(state, u, e))
 }
 
 /** Every valid target-id COMBINATION for a spell's target specs. A targeted spell (Grapple Shot, Bolt…)
@@ -333,7 +346,9 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
       const dirs: (string | undefined)[] = script?.shootsProjectile ? ['n', 's', 'e', 'w'] : [undefined]
       const casters = minionCasters.length ? [...(canCast(state, me, cardId, avatarId).ok ? [avatarId] : []), ...minionCasters] : [avatarId]
       for (const casterId of casters) {
-        const combos = script?.targets?.length ? castTargetCombos(state, me, script, state.units[casterId], def.name) : [[]]
+        let combos = script?.targets?.length ? castTargetCombos(state, me, script, state.units[casterId], def.name) : [[]]
+        // a combat trick is cast on a minion about to fight, never just for its card draw
+        if (COMBAT_TRICKS.has(def.name)) combos = combos.filter((c) => c.length === 1 && !!state.units[c[0]] && canStrikeThisTurn(state, state.units[c[0]]))
         for (const targets of combos) for (const dir of dirs) {
           push(dir ? { t: 'castSpell', cardId, casterId, targets, extra: { direction: dir } } : { t: 'castSpell', cardId, casterId, targets })
         }

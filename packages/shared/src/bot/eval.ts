@@ -23,6 +23,7 @@ import { getScript } from '../cards/scripts/registry'
 import { DEFAULT_WEIGHTS, type EvalWeights } from './eval.weights'
 import { imposterMaskOf, maskWorth } from './imposter'
 import { deckPlanFor, planWallScore, planMatchup, type PlanMatchup } from './plans'
+import { boulderPath } from '../cards/scripts/multi-card-utils/rolling-boulder'
 
 const ELEMENTS = ['air', 'earth', 'fire', 'water'] as const
 
@@ -198,6 +199,20 @@ function thresholdVec(name: string): number[] {
 }
 
 /** the worth of a single non-avatar unit (from the controller's perspective, always positive). */
+/** true if `u` has keyword `k` only through a grant that ends this turn */
+function onlyThisTurn(state: GameState, u: UnitState, k: 'lethal'): boolean {
+  if (!u.modifiers.some((m) => m.kind === 'keyword' && m.keyword === k && m.duration === 'endOfTurn')) return false
+  return !effKeywords(state, { ...u, modifiers: u.modifiers.filter((m) => !(m.kind === 'keyword' && m.duration === 'endOfTurn')) })[k]
+}
+
+/** My minions given Lethal this turn by a spell of mine (Gift of the Serpent) that are still untapped: a combat
+ *  trick that was never used. The search charges it at end of turn, so the spell is cast to win a fight, not to
+ *  cycle for its card draw. */
+export function unusedLethalGrants(state: GameState, me: PlayerId): number {
+  return Object.values(state.units).filter((u) => u.controller === me && !u.tapped && u.modifiers.some((m) =>
+    m.kind === 'keyword' && m.keyword === 'lethal' && m.duration === 'endOfTurn' && m.turn === state.turn && m.sourcePlayer === me)).length
+}
+
 export function unitValue(state: GameState, u: UnitState, w: EvalWeights): number {
   if (isBlanked(u)) return w.unitCost // a blanked body is just a spent card
   const kw = effKeywords(state, u)
@@ -208,7 +223,8 @@ export function unitValue(state: GameState, u: UnitState, w: EvalWeights): numbe
   if (hasSupportAbility(u.name)) v += w.supportAbility
   if (kw.airborne) v += w.kwAirborne
   if (kw.ranged) v += w.kwRanged
-  if (kw.lethal) v += w.kwLethal
+  // Lethal granted only until end of turn (Gift of the Serpent) is gone by the next turn: not part of the minion's worth
+  if (kw.lethal && !onlyThisTurn(state, u, 'lethal')) v += w.kwLethal
   if (kw.stealth) v += w.kwStealth
   if (kw.ward || u.ward) v += w.kwWard
   if (kw.spellcaster) v += w.kwSpellcaster
@@ -230,6 +246,39 @@ export function unitValue(state: GameState, u: UnitState, w: EvalWeights): numbe
 function lifeUtility(hp: number, w: EvalWeights): number {
   const below = Math.max(0, w.lowLifeThreshold - hp)
   return w.avatarLifePerHp * hp - w.lowLifeQuadratic * below * below
+}
+
+/** The best Rolling Boulder push `by` has: for each Boulder lying where one of `by`'s units stands (or carried
+ *  by one), the push direction worth most (4 damage to each other unit along its path). An enemy minion it
+ *  kills counts its value, the enemy Avatar the life it loses (and the game, at death's door); `by`'s own
+ *  units in the path count against it. "Units here" may push, so the Boulder belongs to whoever stands on it. */
+export function boulderThreat(state: GameState, by: PlayerId, w: EvalWeights): number {
+  let best = 0
+  for (const a of Object.values(state.artifacts)) {
+    if (a.name !== 'Rolling Boulder') continue
+    const carrier = a.carriedBy ? state.units[a.carriedBy] : undefined
+    const at = carrier ?? a
+    const here = Object.values(state.units).filter((u) => u.x === at.x && u.y === at.y && u.region === at.region && !u.carriedBy)
+    const pusher = here.find((u) => u.controller === by && !isDisabled(state, u))
+    if (!pusher) continue
+    for (const dir of ['n', 's', 'e', 'w']) {
+      let v = 0
+      const hit = new Set<string>([pusher.id])
+      for (const sq of boulderPath(state, at, at.region, dir)) {
+        for (const u of Object.values(state.units)) {
+          if (u.x !== sq.x || u.y !== sq.y || u.region !== at.region || u.carriedBy || hit.has(u.id)) continue
+          hit.add(u.id)
+          const sign = u.controller === by ? -1 : 1
+          if (u.isAvatar) {
+            const life = u.life ?? 0
+            v += sign * (u.deathsDoor ? w.win / 2 : lifeUtility(life, w) - lifeUtility(Math.max(0, life - 4), w) + (life <= 4 ? w.foeDeathsDoor : 0))
+          } else if (effDefence(state, u) - (u.damage ?? 0) <= 4) v += sign * unitValue(state, u, w)
+        }
+      }
+      if (v > best) best = v
+    }
+  }
+  return best
 }
 
 /** true if a friendly non-avatar unit shares the avatar's square (can defend a strike on it). */
@@ -541,6 +590,12 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
     }
   }
   terms.artifactValue = art
+
+  // ── a Rolling Boulder is a loaded gun for whoever stands on it ──
+  if (w.boulderFoe || w.boulderMine) {
+    const v = w.boulderMine * boulderThreat(state, me, w) - w.boulderFoe * boulderThreat(state, foe, w)
+    if (v) terms.boulder = v
+  }
 
   // ── sites / board ── diminishing returns + soft cap: playing a 7th site is not prized, the 5th–6th
   //    are worth half. Keeps the bot from over-extending on sites instead of dealing damage.
