@@ -129,6 +129,13 @@ export interface SearchConfig {
    *  turn. They're excluded from the ROOT of the search + the plan replay, so the bot can't re-pick a
    *  score-neutral action in a loop (esp. after a timeout re-plan). */
   banned?: Set<string>
+  /** A turn plan cut off at `maxPlanDepth` is scored like a turn that ended on its own (the same roll
+   *  forward). Before, a cut-off plan got a milder opponent reply (six board actions), so a plan padded with
+   *  do-nothing actions up to the cap looked better than the same turn ended properly. Off only for A/B. */
+  consistentCutoff?: boolean
+  /** Don't plan through a position this turn's plan has already been in (an ability opened and cancelled,
+   *  an artifact picked up and dropped). Off only for A/B. */
+  loopPrune?: boolean
 }
 
 export interface RolloutConfig {
@@ -324,7 +331,7 @@ function fairView(state: GameState, me: PlayerId): GameState {
 // the turn's root (exact: same world + same path = same position), and cached only when EXACT — the
 // node budget and deadline never fired while computing them (both only grow, so "still under at the end"
 // means no check inside bailed).
-type SubResult = { val: number; plan: PlanNode }
+type SubResult = { val: number; plan: PlanNode; loop?: true }
 type Continuation = { seat: PlayerId; turn: number; path: string; state: GameState; depth: number; bonus: number; answered?: boolean }
 /** per seat, so one bot seat's search never wipes the other's tree (bot-vs-bot in one worker). */
 const TREES: Map<string, SubResult>[] = [new Map(), new Map()]
@@ -377,6 +384,19 @@ function ttKey(state: GameState, depth: number): string {
   if (!Object.values(state.sites).some((s) => !s.isRubble && getScript(s.name)?.siteMakesAttackUndefended)) delete flow.lastStepFrom
   const json = JSON.stringify({ ...state, log: undefined, version: 0, flow })
   return `${depth}:${hash53(json)}:${json.length}`
+}
+/** The positions (main phase, mine to act) on the line the search is walking right now, root first. */
+const PATH_KEYS: string[] = []
+/** A position's identity for spotting a plan that has come back to where it was: everything but the log,
+ *  the id counter (a cancelled prompt uses up an id) and display-only flow. */
+function loopKey(state: GameState): string {
+  const flow: Record<string, unknown> = { ...(state.flow ?? {}) }
+  for (const k of COSMETIC_FLOW) delete flow[k]
+  delete flow.disablerIndex
+  delete flow.staticGrantIndex
+  delete flow.lastStepFrom
+  const json = JSON.stringify({ ...state, log: undefined, version: 0, nextId: 0, flow })
+  return `${hash53(json)}:${json.length}`
 }
 /** where each seat's next decision continues after a cut-off: the chosen root child, as the search saw it. */
 const CONTS: (Continuation | null)[] = [null, null]
@@ -662,7 +682,7 @@ function search(state: GameState, me: PlayerId, cfg: SearchConfig, deadline: num
   const r = searchNode(state, me, cfg, deadline, depth, drawBonus, path)
   if (NODES < cfg.nodeBudget && Date.now() <= deadline) {
     TREE.set(path, r)
-    if (key) TT.set(key, { v: r.val - drawBonus, plan: r.plan })
+    if (key && !r.loop) TT.set(key, { v: r.val - drawBonus, plan: r.plan })
   }
   return r
 }
@@ -708,7 +728,8 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
     const ended = clone(state)
     if (applyAction(ended, me, { t: 'endTurn' }).ok) {
       settleMyEndOfTurn(ended, me) // its effects land before the score, even when time is up
-      const replied = opponentBoardReply(clone(ended), me, cfg, deadline)
+      // scored like a turn that ended on its own: the same roll forward as the leaf above
+      const replied = cfg.consistentCutoff === false ? opponentBoardReply(clone(ended), me, cfg, deadline) : rollForward(ended, me, cfg, deadline)
       const conduct = lastOwnTurn(replied, me) === lastOwnTurn(ended, me) ? 0 : avatarConduct(ended, me, w)
       const wasted = w.drawValue * unusedLethalGrants(state, me) // a combat trick cast and never used in a fight
       return { val: evaluate(replied, me, w) + conduct + drawBonus - wasted, plan: { kind: 'act', action: { t: 'endTurn' }, next: { kind: 'end' } } }
@@ -723,6 +744,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
   }
 
   // ── MAX node: beam over my actions (top-K by static eval, always keep the end-turn option) ──
+  // a position this plan has already been in (an ability opened and cancelled, an artifact picked up and
+  // dropped): going round again gains nothing, so the line stops here and is never the one chosen
+  const loopK = cfg.loopPrune !== false && !state.prompts[0] ? loopKey(state) : null
+  if (loopK && PATH_KEYS.includes(loopK)) return { val: -Infinity, plan: { kind: 'end' }, loop: true }
   let kids = preferPlaySite(expandActions(state, me, { deadline, minionCasters: cfg.minionCasters })) // draw a site only if none is playable
   // anti-loop ward: at the ROOT, drop actions already known score-neutral this turn (the first move is
   // what actually gets applied and could otherwise loop). Deeper plies are unaffected.
@@ -781,6 +806,8 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
   let bestAction: Action = chosen[0].c.action
   let bestNext: PlanNode = { kind: 'end' }
   let bestPick: { path: string; state: GameState; bonus: number } | null = null
+  if (loopK) PATH_KEYS.push(loopK)
+  try {
   for (const r of chosen) {
     if (Date.now() > deadline) { TIMED_OUT = true; break }
     const childBonus = drawBonus + r.own
@@ -797,8 +824,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
     // ending the turn with a Lethal trick unused (Gift of the Serpent cast, no fight): its card draw doesn't count
     const val = sub.val - (r.c.action.t === 'endTurn' ? w.drawValue * unusedLethalGrants(state, me) : 0)
     if (depth === ROOT_DEPTH) { if (r === chosen[0]) ROOT_ALTS = []; ROOT_ALTS.push({ action: r.c.action, val, plan: sub.plan }) }
-    if (val > bestVal) { bestVal = val; bestAction = r.c.action; bestNext = sub.plan; bestPick = { path: childPath, state: next, bonus: childBonus } }
+    // a tie goes to ending the turn: nothing is gained by fiddling (an artifact dropped and picked up again)
+    if (val > bestVal || (val === bestVal && r.c.action.t === 'endTurn')) { bestVal = val; bestAction = r.c.action; bestNext = sub.plan; bestPick = { path: childPath, state: next, bonus: childBonus } }
   }
+  } finally { if (loopK) PATH_KEYS.pop() }
   if (depth === ROOT_DEPTH) ROOT_PICK = bestPick
   return { val: bestVal, plan: { kind: 'act', action: bestAction, next: bestNext } }
 }
@@ -1311,7 +1340,7 @@ export function lastSearchStats(): { nodes: number; ttHits: number; ttSize: numb
 
 /** the first moves the last planning search weighed at its root, with the value it found under each
  *  (empty when the last decision came from a fixed rule, not a search) — for analysis tools */
-export function lastRootAlts(): { action: Action; val: number }[] { return ROOT_ALTS.map(({ action, val }) => ({ action, val })) }
+export function lastRootAlts(): { action: Action; val: number; line?: Action[] }[] { return ROOT_ALTS.map(({ action, val, plan }) => { const line: Action[] = []; let p: any = plan; while (p && p.kind === 'act' && line.length < 12) { line.push(p.action); p = p.next } return { action, val, line } }) }
 
 /** forget every cached plan / tree / continuation, so the next call plans from scratch (tests / A-B checks). */
 export function resetSearchState(): void {
@@ -1319,6 +1348,7 @@ export function resetSearchState(): void {
   ROOT_ALTS = []
   for (const w of WARDS) { w.turn = -1; w.banned = new Set(); w.last = null }
   CONTS[0] = CONTS[1] = null
+  PATH_KEYS.length = 0
   TREES[0] = new Map(); TREES[1] = new Map()
   TTS[0] = new Map(); TTS[1] = new Map()
 }
