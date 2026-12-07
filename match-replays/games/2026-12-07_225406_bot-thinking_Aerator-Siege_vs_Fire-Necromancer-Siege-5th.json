@@ -1,11 +1,711 @@
 {
- "savedAt": "2026-12-07T23:40:03.372Z",
+ "savedAt": "2026-12-07T23:40:05.071Z",
  "codeCommit": "04cebfb",
  "finished": true,
  "winner": "You",
  "turns": 19,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 19,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -133
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -189
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -114
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -224
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -105
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     18,
+     14
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     3
+    ],
+    "score": -246
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     16,
+     14
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -169
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     16,
+     11
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     2
+    ],
+    "score": -271
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     11
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": -103
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     11
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     9,
+     3
+    ],
+    "score": -261
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     10,
+     11
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     6
+    ],
+    "power": [
+     9,
+     8
+    ],
+    "score": -11
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     10,
+     5
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -381
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     7,
+     5
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     9,
+     6
+    ],
+    "score": -150
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     7,
+     2
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     13,
+     2
+    ],
+    "score": -504
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     1,
+     2
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     12,
+     7
+    ],
+    "score": -79
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     1,
+     0
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     16,
+     5
+    ],
+    "score": -1500
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     16,
+     9
+    ],
+    "score": -205
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     0,
+     0
+    ],
+    "hand": [
+     6,
+     2
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     16,
+     9
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 122,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Wuthering Heights at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their atlas.",
+     "You plays Wuthering Heights at (4,1)."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": -64,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their spellbook.",
+     "You plays Perilous Bridge at (2,2).",
+     "Gibbous Nightgaunts moves to c4.",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Necromancer takes 3 damage (life 17).",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Computer loses 3 life (now 14).",
+     "You casts Gibbous Nightgaunts.",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Boulevard of Bones at (1,3).",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton attacks Interrogator!",
+     "Interrogator takes 2 damage (life 16).",
+     "Skeleton takes 1 damage.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to b3.",
+     "The Torshammar Trinket flies back to its owner."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "change": 66,
+    "log": [
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Dark Tower at (2,1).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Research.",
+     "You draws 2 cards from their spellbook.",
+     "You casts Grapple Shot.",
+     "Necromancer takes 3 damage (life 11).",
+     "You draws a card from their spellbook.",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Skeleton dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts moves to c4.",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Skeleton dies. (killed by Gibbous Nightgaunts)",
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Red Desert at (1,4).",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "change": 92,
+    "log": [
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You plays River Rapids at (4,2).",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 3 damage.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Skeleton dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Clamor of Harpies defends!",
+     "Clamor of Harpies takes 3 damage.",
+     "Gibbous Nightgaunts takes 3 damage.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Clamor of Harpies dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts dies. (killed by Clamor of Harpies and Necromancer)",
+     "You casts Stygian Archers.",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void.",
+     "— Turn 12: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Court of Equity at (1,2).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "Computer casts Quarrelsome Kobolds."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": -139,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Necromancer takes 3 damage (life 8).",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "Phase Assassin moves to c4.",
+     "Phase Assassin attacks Necromancer!",
+     "Phase Assassin has Stealth: this attack can't be defended.",
+     "Phase Assassin loses Stealth.",
+     "Necromancer takes 3 damage (life 5).",
+     "Phase Assassin takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "Stygian Archers attacks Skeleton!",
+     "Skeleton takes 3 damage.",
+     "Stygian Archers takes 1 damage.",
+     "Skeleton dies. (killed by Stygian Archers)",
+     "A Skeleton token appears.",
+     "The fallen rises again, fletched with stygian arrows.",
+     "You casts Arcane Barrage.",
+     "Quarrelsome Kobolds takes 1 damage.",
+     "Quarrelsome Kobolds takes 1 damage.",
+     "Quarrelsome Kobolds dies.",
+     "Wild Fanatic takes 1 damage."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "change": -996,
+    "log": [
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton attacks Perilous Bridge!",
+     "You loses 2 life (now 5).",
+     "Perilous Bridge is struck for 2.",
+     "Computer casts Sinterfee.",
+     "Skeleton attacks Perilous Bridge!",
+     "You loses 1 life (now 4).",
+     "Perilous Bridge is struck for 1.",
+     "Computer plays Red Desert at (4,3).",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Computer casts Saracen Raiders.",
+     "Saracen Raiders moves to d2.",
+     "Saracen Raiders attacks River Rapids!",
+     "You loses 3 life (now 1).",
+     "River Rapids is struck for 3.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "Phase Assassin attacks Sinterfee!",
+     "Sinterfee takes 3 damage.",
+     "Phase Assassin takes 2 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 6,
+    "played": [
+     "Avatar: tap to PLAY Mirror Realm at d2",
+     "ABILITY \"gust\" of Wuthering Heights at c1",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "CAST Torshammar Trinket handed to Skeleton at c3",
+     "Skeleton at c3 moves to c4 and ATTACKS Interrogator (enemy) at c4 {no defender in reach}",
+     "Skeleton at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Mirror Realm at b2",
+    "same": false
+   },
+   {
+    "turn": 12,
+    "played": [
+     "Avatar: tap to PLAY Court of Equity at e3",
+     "CAST Quarrelsome Kobolds at d2",
+     "Skeleton at c2 moves to c1",
+     "CAST Torshammar Trinket handed to Skeleton at d3",
+     "Skeleton at d3 stays and ATTACKS THE SITE there {no defender in reach}",
+     "CAST Wild Fanatic at c2",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Court of Equity at e3",
+    "same": true
+   },
+   {
+    "turn": 16,
+    "played": [
+     "CAST Torshammar Trinket handed to Skeleton at d3",
+     "Skeleton at d3 stays and ATTACKS THE SITE there {may be defended by: Skeleton (1)}",
+     "CAST Sinterfee at c1",
+     "Skeleton at d3 stays and ATTACKS THE SITE there {may be defended by: Skeleton (1)}",
+     "Avatar: tap to PLAY Red Desert at b2",
+     "CAST Saracen Raiders at b4",
+     "Saracen Raiders at b4 moves to b3 and ATTACKS THE SITE there {no defender in reach}",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Torshammar Trinket handed to Skeleton at d3",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796684046385,
