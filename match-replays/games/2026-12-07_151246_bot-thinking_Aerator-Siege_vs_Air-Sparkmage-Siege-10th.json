@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T15:23:42.206Z",
+ "savedAt": "2026-12-07T15:24:04.868Z",
  "codeCommit": "b7f9f38",
  "finished": true,
  "winner": "Computer",
@@ -759,6 +759,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won by grinding your avatar down with repeated hits you never answered (Cloud City, then Dark Tower), and finished you off with a Rolling Boulder you had cast yourself.\n\nKey moments\nTurn 11: Legion of Gall hit Cloud City for 5 and took you to 12. Your Gyre Hippogriffs had gone to d1, away from the fight, and nothing stood in the way. You then spent two units on turn 12 to kill that one Legion: Hippogriffs dealt 4 and died, then Tooth Faeries finished it and also died. That was a poor exchange, and the earlier lack of defence was the root problem (your error).\n\nTurn 13: Phase Assassin's stealth attack killed Nightgaunts. Skeleton Mage then cast Lightning Bolt from the graveyard to kill your Sturmgeist, and Arcane Barrage dealt 3 to your avatar. Moving Sturmgeist into Skeleton Mage's range cost you a unit. The score swung to 266 in the Computer's favour.\n\nTurns 18-19: Witherwing Hero died to a Skirmishers of Mu shot, and the Skirmishers then hit Dark Tower for 3, leaving you at 3. Turn 21 repeated the hit and put you at 0. The Hero bought you nothing, and nothing stopped the Skirmishers.\n\nTurn 23: At 0 life, your avatar died to the Rolling Boulder, which Skirmishers pushed using Tactical Move. The boulder you cast on turn 16 stayed on the board as a weapon for the Computer.\n\nFor you\nOnce you drop low, keep a defender next to the avatar's site and don't leave it exposed. From turn 19 you needed to kill or block the Skirmishers of Mu rather than add new units. Also check what is left on the board after your own spells, such as the boulder.\n\nFor the bot\nIt kept sending lone Skeleton Mages into trades and into Free City, losing them cheaply. On turn 21 it walked Archangel Gabriel into River Rapids, where Legion of Gall defended and broke its ward. It has no fear of defenders, but it punishes undefended avatars very well.\n\nOne oddity: on turn 16, Open Mausoleum produced the line \"Can't pay the Court — the summoned minions never arrive.\" The log is too thin to say whether this is a simulator bug.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796656366275,
