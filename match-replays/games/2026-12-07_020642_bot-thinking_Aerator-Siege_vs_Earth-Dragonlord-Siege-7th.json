@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T02:12:50.511Z",
+ "savedAt": "2026-12-07T02:13:06.748Z",
  "codeCommit": "2f58647",
  "finished": true,
  "winner": "You",
@@ -528,6 +528,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by your two Sissi Marksmen and Stygian Archers shooting the Dragonlord down, while the Computer built Skeletons and never pressured your avatar.\n\nKey moments:\n- Turn 5: Sissi Marksmen's first shot on the Dragonlord, plus a second Marksmen, set up the plan. The Computer fell to 15 while you lost nothing. Good play by you.\n- Turn 6 (your error): Arid Desert hit Highland Falconer and Palliburrie Bats, and the Falconer died. You had just cast it, and it did nothing. Check what a new site does to your units before leaving them exposed.\n- Turns 9-11: Two Marksmen shots took the Dragonlord to 7. On turn 11 you killed Paladins of Bazia with Grapple Shot plus a shot, then Archers and a stealthy Phase Assassin took the Dragonlord to 0, \"death's door\". This was the decisive turn, and the biggest swing (-373).\n- Turn 12 (Computer's error): At 0 life, the Dragonlord needed protection and the Computer sent Paladins to hit Lone Tower for 4. Bury killed one Marksmen, but the other finished the Dragonlord on turn 13. The engine agrees with the Paladins attack as a first move, so the engine report doesn't show a clear alternative.\n\nFor you: On turn 11 you left the Dragonlord on 0 life and ended the turn instead of finishing it. The log doesn't show whether you had a spare attacker or damage. Next time, check for lethal before spending Bats on a Skeleton. Also keep your shooters safe from removal like Bury.\n\nFor the bot: It kept its avatar exposed at low life and used Bury on only one of your shooters. It also spent turns 8 and 10 making Skeletons and Paladins that your ranged units picked off. The engine re-check shows its turn 8, 10 and 12 first moves matched the engine's, apart from site placement on turn 10. I see no simulator rules mistake. The turn 11 \"took back\" of Grapple Shot is just an undo.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796609202306,
