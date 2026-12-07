@@ -1,11 +1,442 @@
 {
- "savedAt": "2026-12-07T16:35:49.461Z",
+ "savedAt": "2026-12-07T16:35:49.883Z",
  "codeCommit": "b7f9f38",
  "finished": true,
  "winner": "Computer",
  "turns": 13,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 13,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -279
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -142
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -202
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -94
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -192
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     6
+    ],
+    "score": 3
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     8,
+     6
+    ],
+    "score": -59
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     8,
+     8
+    ],
+    "score": 37
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     0,
+     3
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     13,
+     8
+    ],
+    "score": -37
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     13,
+     20
+    ],
+    "hand": [
+     0,
+     2
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     13,
+     16
+    ],
+    "score": 249
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     15,
+     14
+    ],
+    "hand": [
+     0,
+     2
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     11,
+     14
+    ],
+    "score": 86
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     3,
+     10
+    ],
+    "hand": [
+     0,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     16
+    ],
+    "score": 762
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     3,
+     10
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     16
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 77,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Aqueduct at (3,4).",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Updraft Ridge at (3,2).",
+     "You casts Vampire Bats."
+    ]
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "change": 133,
+    "log": [
+     "— Turn 6: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mismanaged Mortuary at (4,4).",
+     "⚰️ The Mismanaged Mortuary files everyone in the wrong drawer — cemeteries are swapped!",
+     "Computer casts Lugbog Cat.",
+     "Sister Stefánia moves to c2.",
+     "Sister Stefánia attacks Updraft Ridge!",
+     "You loses 2 life (now 18).",
+     "Updraft Ridge is struck for 2.",
+     "Sinkhole: Sacrifice → Destroy a nearby site.",
+     "Cloud City is destroyed and reduced to rubble.",
+     "Sinkhole is destroyed and reduced to rubble.",
+     "The ground gives way with a roar.",
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays Dark Tower at (2,1).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Gyre Hippogriffs."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "change": 212,
+    "log": [
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Gothic Tower at (4,2).",
+     "Gothic Tower hums with power: +① this turn.",
+     "You casts Palliburrie Bats.",
+     "You casts Stygian Archers.",
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Wuthering Heights at (2,4).",
+     "Computer casts Ruler of Thul.",
+     "Adept Illusionist: Tap → Summon another Adept Illusionist nearby.",
+     "Another Adept Illusionist shimmers into being.",
+     "Lugbog Cat moves to c1.",
+     "Lugbog Cat attacks Interrogator!",
+     "Interrogator takes 5 damage (life 13).",
+     "Lugbog Cat takes 1 damage."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": 1414,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Ruler of Thul: Push the Rolling Boulder.",
+     "Interrogator takes 4 damage (life 11).",
+     "Lugbog Cat takes 4 damage.",
+     "Gyre Hippogriffs takes 4 damage.",
+     "Stygian Archers takes 4 damage.",
+     "Elementalist takes 4 damage (life 10).",
+     "Phase Assassin takes 4 damage.",
+     "The Boulder thunders to a stop at (3,4).",
+     "Phase Assassin dies.",
+     "Gyre Hippogriffs dies.",
+     "Stygian Archers dies.",
+     "Computer casts Torshammar Trinket.",
+     "Lugbog Cat attacks Interrogator!",
+     "Interrogator takes 6 damage (life 5).",
+     "Lugbog Cat takes 1 damage.",
+     "Elementalist moves to c1.",
+     "Elementalist attacks Mountain Peaks!",
+     "You loses 2 life (now 3).",
+     "Mountain Peaks is struck for 2.",
+     "Computer casts Kettletop Leprechaun.",
+     "Adept Illusionist moves to c4.",
+     "Adept Illusionist picks up Rolling Boulder."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796661006202,
