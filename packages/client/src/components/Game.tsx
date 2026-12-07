@@ -15,6 +15,9 @@ import {
   effDefence,
   effKeywords,
   isSummoningSick,
+  chargeDeniedBy,
+  staticSilencerOf,
+  getKeywords,
   unitsAt,
   findCard,
   findPath,
@@ -1313,6 +1316,13 @@ function GameInner({
 
   // clear any pending toast timers on unmount
   useEffect(() => () => { for (const t of toastTimers.current) clearTimeout(t) }, [])
+  /** Flash one line over the board (the same toasts the big log moments use); a repeat of a line
+   *  already showing is dropped. */
+  function flashToast(msg: string, ms = 3000) {
+    const t = { id: toastSeq.current++, msg }
+    setToasts((prev) => (prev.some((x) => x.msg === msg) ? prev : [...prev, t].slice(-3)))
+    toastTimers.current.push(setTimeout(() => setToasts((prev) => prev.filter((x) => x.id !== t.id)), ms))
+  }
 
   // The seat whose BOARD this client shows (the seat it is currently piloting). Under
   // Courtesan Thaïs this flips to the controlled seat so you see the hand you must play:
@@ -2886,7 +2896,12 @@ function GameInner({
       }
     }
     if (u.controller === me && myTurn) {
-      setMode(mode.m === 'unit' && mode.unitId === u.id ? { m: 'idle' } : { m: 'unit', unitId: u.id })
+      const selecting = !(mode.m === 'unit' && mode.unitId === u.id)
+      setMode(selecting ? { m: 'unit', unitId: u.id } : { m: 'idle' })
+      // a minion that can't act, or is silenced, says why when you pick it (a Gyre Hippogriffs cast next
+      // to a Sister Stefánia looked like the game had forgotten its Charge)
+      const note = !selecting ? null : isSummoningSick(st, u) ? sickReason(st, u) : silenceNote(st, u)
+      if (note) flashToast(note, 5000)
     }
   }
 
@@ -6545,6 +6560,40 @@ function AnimGhost({ u }: { u: AnimUnit }) {
   )
 }
 
+/** Why a minion can't move or attack the turn it entered, in one plain sentence. A minion printed with
+ *  Charge that is still held back names what takes the Charge away (a Sister Stefánia silencing it, a
+ *  Pebbled Paths nearby), so the player doesn't read it as the game forgetting the keyword. */
+function sickReason(st: any, u: UnitState): string {
+  const held = `so ${u.name} can't move or attack this turn`
+  try {
+    if (getKeywords(u.name).charge) {
+      if (u.silenced) {
+        const by = staticSilencerOf(st, u)
+        return by ? `${by.name} silences ${u.name}: it has no Charge while silenced, ${held}.` : `${u.name} is silenced: it has no Charge, ${held}.`
+      }
+      if (isDisabled(st, u)) return `${u.name} is disabled: it has no Charge, ${held}.`
+      const site = chargeDeniedBy(st, u)
+      if (site) return `${site.name} at ${squareLabel(site.x, site.y)} takes Charge away from minions on nearby sites, ${held}.`
+      if (!effKeywords(st, u).charge) return `${u.name} has lost Charge, ${held}.`
+    }
+  } catch { /* token defs */ }
+  return `${u.name} entered this turn, so it can't move or attack yet.`
+}
+
+/** One plain sentence for a silenced minion: who silences it and which printed abilities it is without
+ *  (Stygian Archers next to a Sister Stefánia can't shoot). Null when it isn't silenced. */
+function silenceNote(st: any, u: UnitState): string | null {
+  if (!u.silenced) return null
+  let by: { name: string } | null = null
+  let lost: string[] = []
+  try {
+    by = staticSilencerOf(st, u)
+    lost = Object.keys(getKeywords(u.name)).map((k) => k === 'strikeFirst' ? 'Strike first' : k[0].toUpperCase() + k.slice(1))
+  } catch { /* token defs */ }
+  const what = lost.length ? `it is without ${lost.join(', ')}` : 'its abilities are removed'
+  return by ? `${by.name} silences ${u.name}: ${what} while silenced.` : `${u.name} is silenced: ${what}.`
+}
+
 function UnitChip({ u, st, me, small, big, ghost, bodyActive, selected, picked, target, glow, anim, matchKey, casterGlow, onClick, onHover, onArtClick, artTargets }: {
   u: UnitState; st: any; me: PlayerId; small?: boolean; big?: boolean; ghost?: boolean; bodyActive?: boolean; selected?: boolean; picked?: boolean; target?: boolean
   glow?: 'target' | 'defender' | 'defender-hot' | 'attacker' | 'atk' // combat prompt: attack target (gold, big) / defenders (gold, small; -hot on hover) / attacker (red) / 'atk' = a same-square strike target while I have a unit selected (gold + "⚔ Attack" tooltip)
@@ -6605,9 +6654,9 @@ function UnitChip({ u, st, me, small, big, ghost, bodyActive, selected, picked, 
       <span className="kwbar">
         {maskName && <span className="kw" title={`Masked as ${maskName}`}>🎭</span>}
         {kw.airborne && !maskName && <span className="kw" title="Airborne">🪽</span>}
-        {isSummoningSick(st as any, u) && <span className="kw" title="Summoning sickness">🌀</span>}
+        {isSummoningSick(st as any, u) && <span className="kw" title={`Summoning sickness: ${sickReason(st, u)}`}>🌀</span>}
         {u.stealth && <span className="kw" title="Stealth">👁</span>}
-        {u.silenced && <span className="kw" title="Silenced — its abilities are removed">🤐</span>}
+        {u.silenced && <span className="kw" title={silenceNote(st, u) ?? 'Silenced — its abilities are removed'}>🤐</span>}
         {disabled && <span className="kw" title="Disabled — abilities removed and can't act">🚫</span>}
         {u.ward && <span className="kw" title="Ward">🛡</span>}
         {branded && <span className="kw kw-evil" title="Branded Evil"><EvilIcon /></span>}

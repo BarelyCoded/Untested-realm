@@ -1442,27 +1442,26 @@ export function takeFromCollection(state: GameState, player: PlayerId, name: str
   if (col && col[name] > 0) col[name] -= 1
 }
 
-/** summoning sickness: minions can't tap / be tapped the turn they entered (Charge exempts) */
+/** The site that takes Charge away from `unit`, or null (Pebbled Paths: "Minions atop nearby sites lose
+ *  Charge"). "Nearby" is the site's OWN square PLUS the surrounding ones (rulebook), and Magellan-aware,
+ *  so a minion summoned directly ATOP the Pebbled Paths is affected too, not just its neighbours.
+ *  Exported so the client can say WHY a Charge minion is summoning-sick. */
+export function chargeDeniedBy(state: GameState, unit: UnitState): SiteState | null {
+  if (unit.isAvatar || unit.region !== 'surface') return null
+  for (const site of Object.values(state.sites)) {
+    if (site.isRubble || siteSilenced(state, site) || !getScript(site.name)?.denyChargeNearby) continue
+    if (nearbySquaresW(state, site.x, site.y).some((s) => s.x === unit.x && s.y === unit.y)) return site
+  }
+  return null
+}
+
 /** A minion has summoning sickness the turn it enters, unless it has (effective)
  *  Charge. Avatars never do. This is the sole arbiter — the UI spiral marker and
  *  canTap both read it. */
 export function isSummoningSick(state: GameState, unit: UnitState): boolean {
   if (unit.isAvatar) return false
   if (unit.enteredTurn !== state.turn) return false
-  let charge = !!effKeywords(state, unit).charge
-  // sites can deny Charge nearby (Pebbled Paths: "Minions atop nearby sites lose Charge"). "Nearby" is
-  // the site's OWN square PLUS the surrounding ones (rulebook), and Magellan-aware — so a minion summoned
-  // directly ATOP the Pebbled Paths is affected too, not just its neighbours.
-  if (charge && unit.region === 'surface') {
-    for (const site of Object.values(state.sites)) {
-      if (site.isRubble || siteSilenced(state, site) || !getScript(site.name)?.denyChargeNearby) continue
-      if (nearbySquaresW(state, site.x, site.y).some((s) => s.x === unit.x && s.y === unit.y)) {
-        charge = false
-        break
-      }
-    }
-  }
-  return !charge
+  return !effKeywords(state, unit).charge || !!chargeDeniedBy(state, unit)
 }
 
 export function canTap(state: GameState, unit: UnitState): boolean {

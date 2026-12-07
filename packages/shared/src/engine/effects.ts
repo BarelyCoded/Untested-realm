@@ -2712,27 +2712,34 @@ export function silencerSources(state: GameState): { sites: SiteState[]; units: 
 }
 
 export function hushedByStatic(state: GameState, u: UnitState, src = silencerSources(state), unitSources = true): boolean {
-  if (u.isAvatar) return false
+  return !!staticSilencerOf(state, u, src, unitSources)
+}
+
+/** The card whose continuous static silences this unit right now (the first one found, in the same order
+ *  hushedByStatic always checked), or null. Exported so the client can NAME it: a Charge minion that
+ *  enters next to a Sister Stefánia is silenced, so it has no Charge, and the player should be told why. */
+export function staticSilencerOf(state: GameState, u: UnitState, src = silencerSources(state), unitSources = true): { name: string } | null {
+  if (u.isAvatar) return null
   for (const s of src.sites) {
     const f = getScript(s.name)!.silencesUnit!
-    if (s.controller !== null && !s.isRubble && !siteSilenced(state, s) && f(state, s.id, u)) return true
+    if (s.controller !== null && !s.isRubble && !siteSilenced(state, s) && f(state, s.id, u)) return s
   }
   if (unitSources) for (const o of src.units) {
     if (o.id === u.id || abilitiesOff(state, o)) continue
     // a silencer hushed by a site / aura / artifact (Stefánia on a Bower of Bliss) silences no one, whatever
     // order the sweep reaches the two in (codex Layer System: the removal applies before her ability)
     if (!silenceImmune(state, o) && hushedByStatic(state, o, src, false)) continue
-    if (getScript(o.name)!.silencesUnit!(state, o.id, u)) return true
+    if (getScript(o.name)!.silencesUnit!(state, o.id, u)) return o
   }
   for (const r of src.auras) {
-    if (getScript(r.name)!.silencesUnit!(state, r.id, u)) return true
+    if (getScript(r.name)!.silencesUnit!(state, r.id, u)) return r
   }
   for (const artId of u.carrying) {
     const art = state.artifacts[artId]
     const f = art ? artScript(state, art)?.silencesUnit : undefined // a silenced Muzzle (Acid Rain) hushes no one
-    if (f && f(state, art!.id, u)) return true
+    if (f && f(state, art!.id, u)) return art!
   }
-  return false
+  return null
 }
 
 /** Silencing UNITS that would silence each other (two Sister Stefánias): Codex, Ordering Ongoing Effects —
