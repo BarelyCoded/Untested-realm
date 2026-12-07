@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T23:40:05.071Z",
+ "savedAt": "2026-12-07T23:40:13.561Z",
  "codeCommit": "04cebfb",
  "finished": true,
  "winner": "You",
@@ -706,6 +706,7 @@
   ],
   "rejected": 0
  },
+ "review": "Your Gibbous Nightgaunts and Phase Assassin kept chipping at the Necromancer until it hit death's door, and you landed the death blow on turn 19 while you were also at 0 life. The Computer's skeleton raids on your sites left that race far closer than it needed to be.\n\nKey moments:\nTurn 12 (Computer): It spent its mana on Quarrelsome Kobolds and Wild Fanatic, and both died to your Arcane Barrage next turn. It also sent a Skeleton to hit Perilous Bridge instead of building a defence around its Necromancer, which went from 11 to 5 life over turns 13 to 15. The engine agrees with the first move but I can't say more than that from the report.\n\nTurn 15 (You): You attacked with the Nightgaunts and Phase Assassin, taking the Necromancer to 2 life, then spent your mana on a second Phase Assassin, Gothic Tower and Rolling Boulder. You were at 7 life with no blockers near your sites, so the Computer's turn 16 hits on Perilous Bridge and River Rapids dropped you to 1. Keeping a defender back, or a cheaper play, looks safer. The log doesn't show your hand, so I can't say what else was available.\n\nTurn 17 (You): Hitting the Necromancer put it at 0 life and you at 1. Neither player was dead yet, and the race was close enough that one slip would have lost it.\n\nTurn 19 (You): You hit the Necromancer for the kill. The Computer's Skeleton defended, but the log still shows \"Death blow!\" The log doesn't explain why the defender didn't stop it.\n\nFor you: you used several takebacks and often left your life total low. Keep life above what the opponent's visible attackers can deal, and don't let the game come down to a single point of life.\n\nFor the bot: it attacks sites with Skeletons instead of defending its own Necromancer, which let you reach it repeatedly. It also let the Necromancer stay in reach of your Nightgaunts and Assassin at low life. I see nothing clearly wrong in the simulator, though the \"Hounds of Ondaros defends\" takeback on turn 18 is unclear from the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796684046385,
