@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T00:28:14.434Z",
+ "savedAt": "2026-12-07T00:28:22.773Z",
  "codeCommit": "b0efbb5",
  "finished": true,
  "winner": "You",
@@ -705,6 +705,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on turn 14, when you traded Witherwing Hero for Siege Giant and then pushed through to the Necromancer. After that the Computer never stabilised and you finished it on turn 20.\n\nKey moments:\n- Turn 14 (you): You killed Siege Giant with Witherwing Hero (both died) and shot Sinterfee with Stygian Archers. Phase Assassin then used Stealth to hit the Necromancer for 3, and Gyre Hippogriffs hit Red Desert. The Computer fell from 18 life to 9, and the score moved about 224 points in your favour. This was the decisive turn.\n- Turn 13 (Computer): It had four minions and a Siege Giant. The engine would have started by drawing a site with the Avatar. The bot instead spent its turn on a Torshammar Trinket and a Skeleton, and left Siege Giant and Sinterfee exposed. This is the Computer's main error, though the log doesn't show exactly which line was best.\n- Turn 15 (Computer): Firebolts killed Phase Assassin, but the bot then spent its mana on Toolbox and Pit Vipers. It did not rebuild a defence. By turn 16 you were attacking its avatar directly.\n- Turn 18 (you): Gyre Hippogriffs hit the Necromancer, taking the Computer to 0 life. That is the \"death's door\" state, where the next point of damage is lethal. You then finished it on turn 20 with the Rolling Boulder.\n\nFor you: On turn 12 you cast Stygian Archers and Phase Assassin, but Phase Assassin was not used until turn 14. Around turns 7–11 you were also behind on board while holding cards. Developing your minions earlier would have made those mid-game turns easier.\n\nFor the bot: It is passive with its avatar, and it kept casting Torshammar Trinket for no clear gain. Its Necromancer ended up at 0 life with few defenders nearby, and it did not hold back blockers or use Skeletons to protect it. Turn 19 shows the same pattern. It cast Vile Imp, then juggled the Trinket and River of Blood, instead of the engine's opening of Vile Imp at e3. I saw no clear simulator rules error in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796602680587,
