@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T14:20:42.136Z",
+ "savedAt": "2026-12-07T14:21:00.597Z",
  "codeCommit": "2f58647",
  "finished": true,
  "winner": "You",
@@ -796,6 +796,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned when you stole Archangel Michael on turn 10; after that the Computer was always behind and finally fell to Lightning Bolt at death's door on turn 24.\n\nKey moments:\n- Turn 8-9 (you): Stygian Archers hit Pebbled Paths for 4, then stayed in reach of the Computer's Archangel Michael, which killed it on turn 9. The report shows a +190 swing for the Computer. Holding the Archers back or making the Computer spend its turn elsewhere was better.\n- Turn 10 (you, good): Bane of Aventis took Michael and hit Archimago for 4. This was your biggest swing at -380.\n- Turn 14 (you, good): Murder of Crows plus the Boulder push killed Paladins and Carrion Beetles. It cost you your own Michael and put Archimago at 8. Bane then finished the Paladins.\n- Turn 21 (Computer erred): It cast Bury on Skeleton Mage. The engine preferred Stygian Archers, and on turn 22 those Archers shot Archimago down to 1 life. That set up the Windmill hit that took the Computer to 0 life.\n\nFor you: you were at 7 life from turn 17 on, mostly because the Interrogator was left in range of Lightning Bolt and Magic Missiles. You also took back several moves (Whirling Blades, Palliburrie Bats, Vampire Bats), so you were playing without a settled plan. Next time, count the Computer's burn before leaving a key minion exposed, and keep your lethal reach (Bolt, Archers) ready once the Computer is low. I can't tell from the log whether you could have finished it before turn 24.\n\nFor the bot:\n- It picks removal targets poorly. Bury went on Skeleton Mage instead of the Archers that were threatening its avatar.\n- It let its life slide to 4 and then 0 by ignoring your Bane of Aventis attacks on its Windmill, instead of defending its sites.\n- It also attacked Michael with Archimago for 1 damage twice (turns 11 and 13), which gained nothing.\n- I saw no clear rules mistakes in the log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796652544386,
