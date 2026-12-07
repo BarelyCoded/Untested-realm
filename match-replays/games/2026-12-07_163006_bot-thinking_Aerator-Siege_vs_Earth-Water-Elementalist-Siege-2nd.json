@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T16:35:49.883Z",
+ "savedAt": "2026-12-07T16:36:08.215Z",
  "codeCommit": "b7f9f38",
  "finished": true,
  "winner": "Computer",
@@ -437,6 +437,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game turned on turn 12, when the opponent used the Rolling Boulder you left on the board to wipe out most of your army.\n\nKey moments:\n- Turn 6 (Computer): Sister Stefánia hit Updraft Ridge, then the Sinkhole sacrifice destroyed your Cloud City. You lost a site and some tempo. The engine's score jumped from -192 to +3.\n- Turn 11 (You): You killed Sister Stefánia, which was good. But you cast Rolling Boulder and pushed it to (3,1), leaving it in play. The log doesn't show what else you could have done with your mana. I'd call this the decisive error, because you gave the opponent a tool that could hit your whole board. Vampire Bats attacking into Lugbog Cat, with Ruler of Thul defending, also just lost the Bats for 2 life.\n- Turn 12 (Computer): Ruler of Thul pushed your Boulder. It hit Interrogator, Phase Assassin, Gyre Hippogriffs and Stygian Archers, and the last three died. Lugbog Cat then hit Interrogator for 6, and the Elementalist hit Mountain Peaks for 2, leaving you at 3 life. The score went from +86 to +762.\n- Turn 10 (Computer): Ruler of Thul arrived, and Lugbog Cat hit Interrogator for 5. You had emptied your hand by turn 9 and had no answer.\n\nFor you: before playing a Boulder or a similar shared effect, check who can push it next turn and what is in its path. Either keep it off your own lines or keep it in hand until it wins you the game. Also keep your avatar away from Lugbog Cat. It was hit three times and fell from 20 to 5.\n\nFor the bot: it spent mana on Torshammar Trinket twice, and the Trinket flew back to its owner both times. From the log that looks like wasted mana, though I can't tell whether the Trinket does something useful first. It also pushed the Boulder through its own Elementalist and Lugbog Cat, which cost it 4 life. That trade worked out for it here, but it was careless with its avatar. I see no clear rules errors by the simulator. The cemetery swap and the Sinkhole sacrifice both look like card text.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796661006202,
