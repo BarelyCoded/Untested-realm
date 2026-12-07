@@ -1,11 +1,532 @@
 {
- "savedAt": "2026-12-07T02:56:56.921Z",
+ "savedAt": "2026-12-07T02:56:58.165Z",
  "codeCommit": "2f58647",
  "finished": true,
  "winner": "You",
  "turns": 15,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 15,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -352
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     3,
+     0
+    ],
+    "score": -215
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     6,
+     0
+    ],
+    "score": -280
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     6,
+     0
+    ],
+    "score": -219
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     2,
+     6
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     9,
+     0
+    ],
+    "score": -376
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     15
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     9,
+     2
+    ],
+    "score": -236
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -355
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -269
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     9
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -402
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     20,
+     9
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -442
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     5
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     10,
+     2
+    ],
+    "score": -609
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     5
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     10,
+     3
+    ],
+    "score": -617
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     9,
+     2
+    ],
+    "score": -1500
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     9,
+     4
+    ],
+    "score": -871
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     7,
+     5
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     9,
+     4
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 72,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Windmill at (3,4).",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Lone Tower at (3,2).",
+     "Lone Tower hums with power: +① this turn.",
+     "You casts Sturmgeist.",
+     "Vampire Bats moves to c2.",
+     "Highland Falconer moves to c2."
+    ]
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "change": -96,
+    "log": [
+     "— Turn 4: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Perilous Bridge at (3,3).",
+     "— Turn 5: You —",
+     "You draws a card from their spellbook.",
+     "You plays Open Mausoleum at (4,2).",
+     "You casts Phase Assassin.",
+     "Phase Assassin melts into the void.",
+     "Sturmgeist moves to c3.",
+     "Sturmgeist attacks Perilous Bridge!",
+     "Computer loses 3 life (now 17).",
+     "Perilous Bridge is struck for 3.",
+     "Vampire Bats moves to c3.",
+     "Vampire Bats attacks Perilous Bridge!",
+     "Computer loses 2 life (now 15).",
+     "Perilous Bridge is struck for 2."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": -207,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Pebbled Paths at (4,3).",
+     "Computer casts Dispel.",
+     "Root Spider moves to c4 underground.",
+     "Computer casts Chart.",
+     "Computer draws 2 cards from their atlas.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "Highland Falconer attacks Pebbled Paths!",
+     "Computer loses 1 life (now 8).",
+     "Pebbled Paths is struck for 1.",
+     "Vampire Bats attacks Perilous Bridge!",
+     "Computer loses 2 life (now 6).",
+     "Perilous Bridge is struck for 2.",
+     "You plays Perilous Bridge at (2,2).",
+     "You casts Rolling Boulder.",
+     "Interrogator picks up Rolling Boulder.",
+     "Skeleton moves to d3.",
+     "Skeleton attacks Pebbled Paths!",
+     "Computer loses 1 life (now 5).",
+     "Pebbled Paths is struck for 1."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -891,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Heirloom Lost at (2,4).",
+     "Computer casts Cemetery Rats.",
+     "Computer mills 2 from their spellbook.",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Computer casts Chart.",
+     "Computer draws 2 cards from their atlas.",
+     "Root Spider moves to c3 underground.",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Sturmgeist attacks Archimago!",
+     "Archimago takes 3 damage (life 2).",
+     "Sturmgeist takes 1 damage.",
+     "Computer loses 3 life (now 0).",
+     "Archimago is at death's door!",
+     "Skeleton attacks Cemetery Rats!",
+     "Cemetery Rats takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Cemetery Rats dies. (killed by Skeleton)",
+     "Skeleton dies. (killed by Cemetery Rats)",
+     "You draws a card from their atlas."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 4,
+    "played": [
+     "Avatar: tap to PLAY Perilous Bridge at c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Perilous Bridge at c2",
+    "same": true
+   },
+   {
+    "turn": 10,
+    "played": [
+     "Avatar: tap to PLAY Pebbled Paths at b2",
+     "CAST Dispel targeting d2",
+     "Root Spider at c2 moves to c1 (underground)",
+     "CAST Chart",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Pebbled Paths at b2",
+    "same": true
+   },
+   {
+    "turn": 12,
+    "played": [
+     "Avatar: tap to PLAY Heirloom Lost at d1",
+     "CAST Cemetery Rats at b2",
+     "ABILITY \"echo\" of Archimago at c1",
+     "CAST Chart",
+     "Root Spider at c1 moves to c2 (underground)",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Shallow Grave at d1",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796611831848,
