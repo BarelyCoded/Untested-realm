@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T22:49:01.149Z",
+ "savedAt": "2026-12-07T22:49:21.043Z",
  "codeCommit": "04cebfb",
  "finished": true,
  "winner": "You",
@@ -822,6 +822,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was a mutual race to zero life, and you won by getting Stygian Archers onto the Necromancer first on turn 24. The Computer never punished your avatar sitting at 0 life.\n\nKey moments:\n- Turn 18 (you): Highland Princess pushed your Rolling Boulder through your own Interrogator (9 to 5) and also hit the Necromancer (5 to 3). The Computer's score jumped +231 over turns 18-19. The Boulder then stayed on the board. On turn 21 the Computer pushed it back, taking your Interrogator to 0 and killing Highland Princess. A line that kept the Boulder away from your avatar, or put it out of the Computer's reach, was clearly better.\n- Turn 12 (you): Free City attacked War Horse, and the damage it took cost you 5 life (and 2 more on turn 18). In a race that ended with you at 0 life, that was expensive.\n- Turn 15 (Computer): Redmane Kobolds and Torshammar Trinket killed your Daperyll Vampire, a good play. Redcap Powries then died to its own effect, which was a wasted card.\n- Turns 21 and 23 (Computer): your avatar was at 0 life both times, and the Computer didn't finish it. I can't tell from the log whether lethal was in reach. The engine re-check agrees with its first move on turn 23, so I wouldn't call that turn an error.\n\nFor you: before pushing the Rolling Boulder, check where it will land and who it can hit, your own avatar included. Also count how much life you spend on Free City attacks when you are racing.\n\nFor the bot: it kept casting Torshammar Trinket and developing its board while its own Necromancer sat at 1-3 life under River of Blood, which stops its healing. It let you take that avatar down with Archers. It also seems to leave your 0-life avatar alone, but the log is too thin to prove that.\n\nPossible simulator oddity: on turn 20 \"Firebolts can't be cast right now — it fizzles\" followed by \"cast from the grave\". The log doesn't say what triggered it. The Necromancer's 1-damage hits on casting are also unexplained.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796682951023,
