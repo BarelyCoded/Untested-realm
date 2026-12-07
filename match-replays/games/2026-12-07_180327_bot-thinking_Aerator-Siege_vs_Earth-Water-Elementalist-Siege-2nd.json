@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-07T18:14:42.612Z",
+ "savedAt": "2026-12-07T18:14:52.309Z",
  "codeCommit": "8c71a79",
  "finished": true,
  "winner": "You",
@@ -735,6 +735,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game turned on Sissi Marksmen, which you cast on turn 10. It shot the Computer's avatar down from 13 life to death's door while you gained life from your other spells, and the Computer never answered it.\n\nKey moments:\n- Turn 7: The Computer's Autumn Unicorn hit Dark Tower for 5, and its Ruler of Thul hit your Interrogator for 3. Your life fell from 18 to 10 and the Computer's score jumped. The log doesn't show enough to say whether a better block or placement was available on your turn 6.\n- Turns 8-10: You answered well. The Nightgaunts hit the Elementalist, Lightning Bolt killed Ruler of Thul, and on turn 10 the Nightgaunts traded with the Unicorn, which had hit you down to 6. The Computer erred on turn 9 by attacking Dark Tower again without dealing with your Nightgaunts.\n- Turn 13: The Computer used Sinkhole to destroy your Bottomless Pit, and Lacuna Entity then killed your Nightgaunts. This was its best turn, and it never pressured the Marksmen afterward.\n- Turns 14-18: The Marksmen shot every turn (two shots a turn from turn 14 on) and took the Computer from 11 to 0. The Computer erred here by building a board (power 21) while ignoring the lethal clock. The turn 20 shot finished it.\n\nFor you: you were at 6 to 7 life around turns 9-10 and left Dark Tower exposed to the Unicorn for two turns. Protect your life total earlier, and cast the Marksmen sooner, since it won the game on its own.\n\nFor the bot: it never targeted the Marksmen, a minion that shot twice a turn. It also wasted every turn from 11 on on the Torshammar Trinket and Innsmouth Dock lure, which fizzled with \"Not adjacent\" again and again, so those activations achieved nothing. I see no clear rules mistakes by the simulator. The engine re-check agreed with the Computer's opening move on turns 15, 17 and 19, so its choices were not obviously off.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796666607622,
