@@ -1,11 +1,740 @@
 {
- "savedAt": "2026-12-07T18:14:41.474Z",
+ "savedAt": "2026-12-07T18:14:42.612Z",
  "codeCommit": "8c71a79",
  "finished": true,
  "winner": "You",
  "turns": 20,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 20,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -108
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -164
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -52
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -146
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     7
+    ],
+    "score": 16
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     19
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": -75
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     10,
+     19
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     8
+    ],
+    "score": 151
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     10,
+     13
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     4
+    ],
+    "score": -12
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     6,
+     13
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     8
+    ],
+    "score": 306
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     7,
+     13
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": 208
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     7,
+     13
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": 284
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     8,
+     11
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     7,
+     6
+    ],
+    "score": 106
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     8,
+     11
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 333
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     11,
+     7
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 65
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     11,
+     7
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     4,
+     14
+    ],
+    "score": 107
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     13,
+     3
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     4,
+     5
+    ],
+    "power": [
+     10,
+     14
+    ],
+    "score": -230
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     13,
+     3
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     4,
+     6
+    ],
+    "power": [
+     10,
+     18
+    ],
+    "score": -150
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     5,
+     6
+    ],
+    "power": [
+     14,
+     18
+    ],
+    "score": -509
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     5,
+     7
+    ],
+    "power": [
+     14,
+     21
+    ],
+    "score": -436
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     5,
+     7
+    ],
+    "power": [
+     14,
+     21
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 135,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their atlas.",
+     "You plays Perilous Bridge at (3,2).",
+     "You casts Arcane Barrage.",
+     "Fey Changeling takes 1 damage.",
+     "Fey Changeling dies.",
+     "Sister Stefánia's ward breaks.",
+     "Elementalist takes 1 damage (life 19).",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Ruler of Thul.",
+     "Sister Stefánia moves to b4.",
+     "Sister Stefánia attacks Gibbous Nightgaunts!",
+     "Gibbous Nightgaunts takes 2 damage.",
+     "Sister Stefánia takes 3 damage.",
+     "Sister Stefánia dies. (killed by Gibbous Nightgaunts)",
+     "Autumn Unicorn moves to b1.",
+     "Autumn Unicorn attacks Dark Tower!",
+     "You loses 5 life (now 13).",
+     "Dark Tower is struck for 5.",
+     "Ruler of Thul moves to c1."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "change": 220,
+    "log": [
+     "— Turn 9: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Autumn Unicorn attacks Dark Tower!",
+     "You loses 4 life (now 6).",
+     "Dark Tower is struck for 4.",
+     "Computer plays Pond at (4,4).",
+     "Computer casts Lacuna Entity.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "Cloud City: Fly to a nearby void.",
+     "Cloud City drifts to c1.",
+     "You casts Blink.",
+     "Autumn Unicorn takes 1 damage.",
+     "You gains 1 life (now 7).",
+     "You draws a card from their spellbook.",
+     "Gibbous Nightgaunts moves to b1.",
+     "Gibbous Nightgaunts attacks Autumn Unicorn!",
+     "Autumn Unicorn takes 3 damage.",
+     "Gibbous Nightgaunts takes 4 damage.",
+     "Autumn Unicorn dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts dies. (killed by Autumn Unicorn)",
+     "You casts Sissi Marksmen.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "change": -102,
+    "log": [
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Adept Illusionist.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Computer casts Torshammar Trinket.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 12: You —",
+     "You draws a card from their spellbook.",
+     "You casts Gibbous Nightgaunts.",
+     "Sissi Marksmen takes 1 damage.",
+     "You gains 1 life (now 8).",
+     "Sissi Marksmen shoots Elementalist.",
+     "Elementalist takes 2 damage (life 11).",
+     "You draws a card from their spellbook.",
+     "You plays Mountain Peaks at (1,1).",
+     "You casts Sissi Marksmen."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "change": -295,
+    "log": [
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Kettletop Leprechaun.",
+     "Computer casts Torshammar Trinket.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "Lacuna Entity moves to c3 underwater.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You plays Wuthering Heights at (4,1).",
+     "You casts Phase Assassin.",
+     "Sissi Marksmen takes 1 damage.",
+     "You gains 1 life (now 12).",
+     "Phase Assassin melts into the void.",
+     "Sissi Marksmen shoots Elementalist.",
+     "Elementalist takes 2 damage (life 5).",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Elementalist.",
+     "Elementalist takes 2 damage (life 3).",
+     "You draws a card from their spellbook.",
+     "You casts Phase Assassin.",
+     "Sissi Marksmen takes 1 damage."
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "change": -279,
+    "log": [
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays City of Souls at (4,3).",
+     "Computer casts Lugbog Cat.",
+     "Computer casts Torshammar Trinket.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "Lacuna Entity moves to c3.",
+     "Adept Illusionist moves to b4.",
+     "Adept Illusionist moves to d3.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 18: You —",
+     "You draws a card from their atlas.",
+     "You plays Perilous Bridge at (2,2).",
+     "Sissi Marksmen shoots Elementalist.",
+     "Elementalist takes 2 damage (life 1).",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Elementalist.",
+     "Elementalist takes 2 damage (life 0).",
+     "Elementalist is at death's door!",
+     "You casts Daperyll Vampire.",
+     "Sissi Marksmen takes 1 damage.",
+     "You gains 1 life (now 14)."
+    ]
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "change": -991,
+    "log": [
+     "— Turn 19: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Abaddon Succubus.",
+     "Lugbog Cat moves to b3.",
+     "Computer casts Torshammar Trinket.",
+     "Innsmouth Dock: Lure an adjacent minion here.",
+     "Not adjacent.",
+     "Lacuna Entity moves to c3 underwater.",
+     "Adept Illusionist moves to d4.",
+     "Stiff-pitch Witch moves to b4.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 20: You —",
+     "You draws a card from their atlas.",
+     "You plays The Manor at Daperyll Hill at (4,2).",
+     "Sissi Marksmen shoots Elementalist.",
+     "Death blow! Elementalist is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 15,
+    "played": [
+     "Avatar: tap to DRAW a site from the atlas",
+     "CAST Kettletop Leprechaun at c1",
+     "CAST Torshammar Trinket handed to Lacuna Entity at c2",
+     "ABILITY \"lure\" of Innsmouth Dock at c2 targeting Lacuna Entity at c2",
+     "Lacuna Entity at c2 changes layer to underwater",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "same": true
+   },
+   {
+    "turn": 17,
+    "played": [
+     "Avatar: tap to PLAY City of Souls at b2",
+     "CAST Lugbog Cat at d1",
+     "CAST Torshammar Trinket handed to Lacuna Entity at c2",
+     "ABILITY \"lure\" of Innsmouth Dock at c2 targeting Lacuna Entity at c2",
+     "Lacuna Entity at c2 changes layer to surface",
+     "Adept Illusionist at c1 moves to d1",
+     "Adept Illusionist at b1 moves to b2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY City of Souls at b2",
+    "same": true
+   },
+   {
+    "turn": 19,
+    "played": [
+     "Avatar: tap to DRAW a site from the atlas",
+     "CAST Abaddon Succubus at c1",
+     "Lugbog Cat at d1 moves to d2",
+     "CAST Torshammar Trinket handed to Lugbog Cat at d2",
+     "ABILITY \"lure\" of Innsmouth Dock at c2 targeting Lacuna Entity at c2",
+     "Lacuna Entity at c2 changes layer to underwater",
+     "Adept Illusionist at b2 moves to b1",
+     "Stiff-pitch Witch at c1 moves to d1",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796666607622,
