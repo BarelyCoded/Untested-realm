@@ -171,8 +171,24 @@ function ensureDeckId(d: DeckList): DeckList {
   if (d.id) return d
   return { ...d, id: featuredDecks.some((s) => s.name === d.name) ? `starter:${d.name}` : newDeckId() }
 }
+/** A built-in deck as shipped: a featured deck's name under its `starter:` id (or no id yet). A deck
+ *  you saved under a built-in's name has an id of its own and is YOURS, so it is not one of these.
+ *  (This used to go by name alone, so an edit to a built-in list was never saved.) */
 function isStarter(d: DeckList): boolean {
-  return featuredDecks.some((s) => s.name === d.name)
+  return (!d.id || d.id.startsWith('starter:')) && featuredDecks.some((s) => s.name === d.name)
+}
+/** the deck's content without its id, keys sorted, so two decks compare by what is in them */
+function deckContent(d: DeckList): string {
+  const sorted = (v: unknown): unknown => v && typeof v === 'object' && !Array.isArray(v)
+    ? Object.fromEntries(Object.entries(v as Record<string, unknown>).filter(([k, x]) => k !== 'id' && x !== undefined).sort(([a], [b]) => a.localeCompare(b)).map(([k, x]) => [k, sorted(x)]))
+    : v
+  return JSON.stringify(sorted(d))
+}
+/** Is this deck a built-in list with nothing changed? (Nothing to save then.) */
+export function isUnchangedStarter(d: DeckList): boolean {
+  if (!isStarter(d)) return false
+  const builtIn = featuredDecks.find((s) => s.name === d.name)
+  return !!builtIn && deckContent(builtIn) === deckContent(d)
 }
 function localCustomDecks(): DeckList[] {
   try { return (JSON.parse(localStorage.getItem('sorcery-decks') ?? '[]') as DeckList[]) } catch { return [] }
@@ -206,11 +222,12 @@ export function loadDecks(): DeckList[] {
  *  in — to the account via PUT /api/decks/<id>. Returns the deck with its id. */
 export function saveDeck(deck: DeckList): DeckList {
   let d = ensureDeckId(deck)
-  if (isStarter(d)) return d // built-in starter — nothing to persist
+  if (isUnchangedStarter(d)) return d // a built-in list as shipped: nothing to persist
   // A deck derived from a starter still carries that starter's `starter:<name>`
   // id. Persisting under it makes the saved deck collide with the built-in
-  // starter in the picker. Mint a fresh id so an edited/renamed starter becomes
-  // its own distinct custom deck instead of shadowing the original.
+  // starter in the picker. Mint a fresh id so an edited starter becomes your own
+  // deck. Renamed, it sits beside the built-in; under the same name it takes the
+  // built-in's place in the pickers (loadDecks) until you delete it.
   if (d.id?.startsWith('starter:')) d = { ...d, id: newDeckId() }
   writeCustom([...localCustomDecks().filter((x) => x.id !== d.id), d])
   if (auth.isSignedIn()) void auth.pushDeck(d).catch(() => { /* offline / stale */ })

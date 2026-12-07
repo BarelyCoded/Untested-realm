@@ -209,9 +209,18 @@ export default function DeckBuilder({ onBack }: { onBack: () => void }) {
   }
 
   function persist() {
+    // editing a built-in list and keeping its name: the saved deck takes the built-in's place
+    const builtIn = decks.some((d) => d.id?.startsWith('starter:') && d.id === current.id && d.name === current.name)
     const saved = saveDeck(current) // one deck, by id (local + account)
     setCurrent(saved)
     setDecks(loadDecks())
+    // say what happened: Save used to do nothing, silently, for a deck named like a built-in list
+    setShowLink(false)
+    setImportMsg(saved.id?.startsWith('starter:')
+      ? `"${saved.name}" is the built-in list with nothing changed, so there is nothing to save.`
+      : builtIn
+        ? `Saved "${saved.name}" as your own deck. It takes the built-in list's place in your deck pickers; delete it to get the built-in list back.`
+        : `Saved "${saved.name}".`)
   }
   function removeCurrent() {
     if (current.id) deleteDeckById(current.id)
