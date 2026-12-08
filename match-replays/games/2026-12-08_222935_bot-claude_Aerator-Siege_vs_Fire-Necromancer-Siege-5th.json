@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T22:41:57.271Z",
+ "savedAt": "2026-12-08T22:42:17.628Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
@@ -671,6 +671,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by keeping steady pressure on the Computer's Avatar, which it never defended well. Its life fell from 17 to 2 by turn 15 and it died to an undefendable Phase Assassin on turn 19.\n\nKey moments:\n- Turn 9 (swing -219): Your turn was strong. The Manor, Stygian Archers and the Skeleton token cleared the Computer's Skeleton and Colicky Dragonettes. The Computer erred on turn 8 by putting the Dragonettes in your Archers' range. The engine would have started with Mirror Realm at b1 instead of d2, but the log doesn't show why.\n- Turns 11-13: Your attacks, with Hippogriffs and a stealthy Phase Assassin, took the Avatar from 17 to 7. The cost was Mobbed Court draining you each time you cast a spell. You lost 2+2 on turn 11 and 1 on turn 13.\n- Turn 14: The Computer erred by using Sinkhole to destroy its own Red Desert while playing Remote Desert. It lost a site just when it needed mana and defenders.\n- Turns 15-17 (swing -260): Archers and Bats hit the Computer's sites to take it to 2 life, then to 0.\n- Turn 18: The Computer spent its turn killing your Phase Assassin and casting Vile Imp. The engine would simply have drawn a site. It left the Avatar at 0 life with only one or two weak guards.\n\nFor you: On turn 15 your Phase Assassin attacked the Avatar without stealth, and a Skeleton defended. Hold stealth attackers until the stealth is back, or send several attackers at once so one defender can't absorb the hit. Also count the life Mobbed Court costs you before chaining spells.\n\nFor the bot: It leaves its Avatar exposed even at 0 life, and it makes self-damaging site plays such as the turn 14 Sinkhole. It also treats Stealth too lightly, since a single Vile Imp guard can't stop an undefendable attacker. I see no clear rules mistakes by the simulator in the log.",
  "claude": {
   "usage": {
    "calls": 12,
