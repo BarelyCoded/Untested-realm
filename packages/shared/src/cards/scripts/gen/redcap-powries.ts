@@ -3,6 +3,7 @@ import { pushLog } from '../../../engine/effects'
 
 // 'Charge / If Redcap Powries haven't attacked by the end of your turn, they die.'
 registerScript('Redcap Powries', {
+  diesUnlessItAttacks: true,
   afterAttack: (ctx, attacker) => {
     attacker.counters = { ...attacker.counters, attackedTurn: ctx.state.turn }
   },

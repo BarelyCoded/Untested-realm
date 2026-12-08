@@ -168,12 +168,46 @@ function placementSquares(state: GameState): { x: number; y: number }[] {
  *  Serpent is a 2-mana cycle that throws away a removal trick. */
 const COMBAT_TRICKS = new Set(['Gift of the Serpent'])
 
-/** can `u` attack some enemy unit this turn (ready, and one is in its reach)? */
-function canStrikeThisTurn(state: GameState, u: UnitState): boolean {
+/** can `u` attack some enemy unit this turn (ready, and one is in its reach)? With `orSite`, an enemy site counts. */
+function canStrikeThisTurn(state: GameState, u: UnitState, orSite = false): boolean {
   if (u.tapped || u.isAvatar || isSummoningSick(state, u)) return false
   const squares = [{ x: u.x, y: u.y, region: u.region }, ...reachableWithPaths(state, u).map((o) => o.dest)]
+  if (orSite && squares.some((q) => { const s = q.region === 'surface' ? siteAt(state, q.x, q.y) : undefined; return !!s && !s.isRubble && s.controller !== null && s.controller !== u.controller })) return true
   return Object.values(state.units).some((e) => e.controller !== u.controller && !e.carriedBy &&
     squares.some((q) => q.x === e.x && q.y === e.y && q.region === e.region) && canAttackUnit(state, u, e))
+}
+
+/** A minion that dies at the end of the turn unless it attacked (Redcap Powries) is cast only where it has
+ *  something to attack this turn: an enemy unit or site in its reach, with its Charge working. Cast with
+ *  nothing in reach it is a card and its mana thrown away. (Silenced as it lands, the clause is off too.) */
+function wastedOnArrival(before: GameState, after: GameState, cardId: string): boolean {
+  const u = Object.values(after.units).find((x) => x.cardId === cardId && !before.units[x.id])
+  if (!u || !getScript(u.name)?.diesUnlessItAttacks || u.silenced) return false
+  return !canStrikeThisTurn(after, u, true)
+}
+
+/** Would this cast put an attack-or-die minion (Redcap Powries) where it has nothing to attack this turn?
+ *  For the Fast computer, which picks its summon square its own way. */
+export function castWastesMinion(state: GameState, player: PlayerId, action: Action): boolean {
+  if (action.t !== 'castSpell') return false
+  const name = state.cards[action.cardId]?.name
+  if (!name || !getScript(name)?.diesUnlessItAttacks) return false
+  const next = tryAction(state, player, action)
+  return !!next && wastedOnArrival(state, next, action.cardId)
+}
+
+/** The casts of an attack-or-die minion that leave it something to attack this turn (surface squares). */
+export function castsThatCanAttack(state: GameState, player: PlayerId, cardId: string, casterId: string): Action[] {
+  const out: Action[] = []
+  const name = state.cards[cardId]?.name
+  if (!name) return out
+  for (const sq of placementSquares(state)) {
+    if (validateSummonAt(state, player, name, { x: sq.x, y: sq.y, region: 'surface' }) !== null) continue
+    const a: Action = { t: 'castSpell', cardId, casterId, at: { x: sq.x, y: sq.y, region: 'surface' } }
+    const next = tryAction(state, player, a)
+    if (next && !wastedOnArrival(state, next, cardId)) out.push(a)
+  }
+  return out
 }
 
 /** Every valid target-id COMBINATION for a spell's target specs. A targeted spell (Grapple Shot, Bolt…)
@@ -359,12 +393,16 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
     } else if (!canCast(state, me, cardId, avatarId).ok) {
       continue // a non-magic (minion / artifact / aura) is cast by the avatar only
     } else if (def.type === 'Minion') {
+      const mustAttack = getScript(def.name)?.diesUnlessItAttacks === true
       // pre-filter with the SAME validator castSpell uses (pure, no clone) so we don't clone-and-fail
       // on the many illegal squares — the surviving set is byte-identical to trial-applying them all
       for (const sq of placementSquares(state)) {
         for (const region of REGIONS) {
           if (validateSummonAt(state, me, def.name, { x: sq.x, y: sq.y, region }) === null) {
-            push({ t: 'castSpell', cardId, casterId: avatarId, at: { x: sq.x, y: sq.y, region } })
+            const a: Action = { t: 'castSpell', cardId, casterId: avatarId, at: { x: sq.x, y: sq.y, region } }
+            if (!mustAttack) { push(a); continue }
+            const next = tryAction(state, player, a)
+            if (next && !wastedOnArrival(state, next, cardId)) out.push({ action: a, next })
           }
         }
       }

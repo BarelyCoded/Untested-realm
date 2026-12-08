@@ -22,6 +22,8 @@
 
 import {
   affinity,
+  castWastesMinion,
+  castsThatCanAttack,
   openingLift,
   applyAction,
   avatarOf,
@@ -991,7 +993,12 @@ function tryCastWith(state: GameState, me: PlayerId, cand: CastCand, casterId: s
 
   if (type === 'Minion') {
     if (script?.oversized) return null // skip 2x2 placement puzzles
-    return castMinion(state, me, cand, caster, avatar, enemyAvatar, casterId)
+    const cast = castMinion(state, me, cand, caster, avatar, enemyAvatar, casterId)
+    // Redcap Powries die at the end of the turn unless they attacked: cast only where something is in
+    // reach (the nearest such square to the enemy Avatar), and held otherwise
+    if (!cast || !castWastesMinion(state, me, cast)) return cast
+    const at = (a: Action) => (a as { at: { x: number; y: number } }).at
+    return castsThatCanAttack(state, me, cand.id, casterId).sort((a, b) => chebyshev(at(a), enemyAvatar) - chebyshev(at(b), enemyAvatar))[0] ?? null
   }
 
   if (type === 'Artifact') {

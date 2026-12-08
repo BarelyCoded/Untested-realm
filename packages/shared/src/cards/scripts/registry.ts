@@ -560,6 +560,9 @@ export interface CardScript {
   grantsProtection?: (state: GameState, selfId: string, unit: UnitState) => ProtectedFrom[]
   /** "While attacking, its excess damage is dealt to its site" (Stomping Mammoth) — see runFightPass */
   attackExcessToItsSite?: boolean
+  /** this minion dies at the end of its controller's turn unless it attacked that turn (Redcap Powries).
+   *  The rule itself is the script's endOfTurn; this flag tells the bot not to cast it with nothing to attack. */
+  diesUnlessItAttacks?: boolean
   /** this unit's Ranged shots cross the top and bottom edges of the realm (Sissi Marksmen) */
   rangedWrapsTopBottom?: boolean
   /** this unit silences a specific site while in the realm (Sinterfee) */
