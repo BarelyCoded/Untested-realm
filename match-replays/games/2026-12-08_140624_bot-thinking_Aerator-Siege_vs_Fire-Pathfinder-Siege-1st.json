@@ -1,11 +1,730 @@
 {
- "savedAt": "2026-12-08T14:16:02.464Z",
+ "savedAt": "2026-12-08T14:16:03.804Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
  "turns": 21,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 21,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -176
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -176
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -272
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -122
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -251
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": -127
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     18
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": -285
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     18
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     6
+    ],
+    "score": -28
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     17,
+     13
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": -249
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     14,
+     13
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": -54
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     10
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": -201
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     9,
+     10
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     8
+    ],
+    "score": -44
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     9,
+     10
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -154
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     7,
+     10
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     4,
+     8
+    ],
+    "score": 45
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     7,
+     10
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -105
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     4,
+     10
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     7
+    ],
+    "score": 121
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     4,
+     5
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     12,
+     4
+    ],
+    "score": -183
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     4,
+     5
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     12,
+     6
+    ],
+    "score": -212
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     15,
+     4
+    ],
+    "score": -542
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     15,
+     8
+    ],
+    "score": -543
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     4,
+     0
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     15,
+     8
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": -96,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Wasteland at (3,4).",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays The Manor at Daperyll Hill at (3,2).",
+     "You casts Tooth Faeries."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": 99,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays River Rapids at (4,3).",
+     "Tooth Faeries moves to c4.",
+     "Tooth Faeries attacks Vile Imp!",
+     "Vile Imp takes 2 damage.",
+     "Tooth Faeries takes 2 damage.",
+     "Vile Imp dies. (killed by Tooth Faeries)",
+     "Tooth Faeries dies. (killed by Vile Imp)",
+     "Palliburrie Bats moves to c4.",
+     "Palliburrie Bats attacks Wasteland!",
+     "Computer loses 2 life (now 18).",
+     "Wasteland is struck for 2.",
+     "You casts Gibbous Nightgaunts.",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Pathfinder: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays River of Blood.",
+     "Computer plays River of Blood at (5,3).",
+     "Computer casts Saracen Raiders.",
+     "Colicky Dragonettes moves to e3.",
+     "Saracen Raiders attacks The Manor at Daperyll Hill!",
+     "You loses 3 life (now 17).",
+     "The Manor at Daperyll Hill is struck for 3."
+    ]
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "change": 89,
+    "log": [
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays Open Mausoleum at (3,3).",
+     "You casts Hounds of Ondaros.",
+     "Phase Assassin moves to d4.",
+     "Phase Assassin attacks Boudicca!",
+     "Boudicca takes 3 damage.",
+     "Phase Assassin takes 3 damage.",
+     "Boudicca dies. (killed by Phase Assassin)",
+     "Phase Assassin dies. (killed by Boudicca)",
+     "Gibbous Nightgaunts attacks Pathfinder!",
+     "Colicky Dragonettes defends!",
+     "Colicky Dragonettes takes 3 damage.",
+     "Gibbous Nightgaunts takes 3 damage.",
+     "Colicky Dragonettes dies. (killed by Gibbous Nightgaunts)",
+     "Gibbous Nightgaunts dies. (killed by Colicky Dragonettes)",
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Snapjaw Raptor attacks Cloud City!",
+     "You loses 2 life (now 7).",
+     "Cloud City is struck for 2.",
+     "Computer casts Redmane Hyena.",
+     "The Hyena swells with demonic marrow!",
+     "Computer casts Sinterfee."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "change": -78,
+    "log": [
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to c3.",
+     "Redcap Powries attacks Open Mausoleum!",
+     "You loses 3 life (now 4).",
+     "Open Mausoleum is struck for 3.",
+     "— Turn 17: You —",
+     "You draws a card from their spellbook.",
+     "Hounds of Ondaros moves to c3.",
+     "Hounds of Ondaros attacks Redcap Powries!",
+     "Redcap Powries takes 4 damage.",
+     "Hounds of Ondaros takes 3 damage.",
+     "Redcap Powries dies. (killed by Hounds of Ondaros)",
+     "You casts Gyre Hippogriffs.",
+     "Gyre Hippogriffs moves to e4.",
+     "Gyre Hippogriffs attacks Pathfinder!",
+     "Pathfinder takes 3 damage (life 7).",
+     "Gyre Hippogriffs takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "You plays Lone Tower at (4,2).",
+     "Lone Tower hums with power: +① this turn.",
+     "You casts Sturmgeist.",
+     "Tooth Faeries moves to d4."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "change": -359,
+    "log": [
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts War Horse.",
+     "Computer casts Ring of Morrigan.",
+     "War Horse moves to d4.",
+     "— Turn 19: You —",
+     "You draws a card from their spellbook.",
+     "Gyre Hippogriffs moves to d4.",
+     "Gyre Hippogriffs attacks War Horse!",
+     "War Horse takes 3 damage.",
+     "Gyre Hippogriffs takes 2 damage.",
+     "War Horse dies. (killed by Gyre Hippogriffs)",
+     "Sturmgeist moves to e4.",
+     "Sturmgeist attacks Pathfinder!",
+     "Pathfinder takes 3 damage (life 2).",
+     "Sturmgeist takes 1 damage.",
+     "Computer loses 3 life (now 0).",
+     "Pathfinder is at death's door!",
+     "You casts Phase Assassin.",
+     "You casts Sphere of Animosity.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "change": -958,
+    "log": [
+     "— Turn 20: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redmane Hyena.",
+     "The Hyena swells with demonic marrow!",
+     "— Turn 21: You —",
+     "You draws a card from their spellbook.",
+     "Sturmgeist attacks Pathfinder!",
+     "This attack can't be defended.",
+     "Death blow! Pathfinder is defeated.",
+     "Sturmgeist takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 2,
+    "played": [
+     "END YOUR TURN"
+    ],
+    "engine": "END YOUR TURN",
+    "same": true
+   },
+   {
+    "turn": 18,
+    "played": [
+     "CAST War Horse at c1",
+     "CAST Ring of Morrigan handed to Pathfinder at a1",
+     "War Horse at c1 moves to b1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST War Horse at c1",
+    "same": true
+   },
+   {
+    "turn": 20,
+    "played": [
+     "CAST Redmane Hyena at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Redmane Hyena at c1",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796738784074,
