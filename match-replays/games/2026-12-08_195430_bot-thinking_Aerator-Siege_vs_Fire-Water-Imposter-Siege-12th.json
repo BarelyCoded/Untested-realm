@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T20:01:30.628Z",
+ "savedAt": "2026-12-08T20:01:45.128Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
@@ -566,6 +566,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by your ranged and melee pressure on the Computer's Imposter avatar, which was never protected and ran out of life by turn 13, while the bot also lost its own minions to Thin Ice.\n\nKey moments:\n- Turn 9 (you): Sturmgeist and Sissi Marksmen hit the Imposter directly, taking it from 17 to 11 and cracking the Ironclad mask. After that the bot was racing against its own avatar's life total, and the score swing grew from there.\n- Turn 11 (you): Another Sissi shot plus a Sturmgeist hit took the Imposter to 6, and Gibbous Nightgaunts and Phase Assassin cleared the Vile Imp. This was the decisive tempo turn, with the bot's score at -696.\n- Turn 12 (Computer erred): It put Thin Ice at (4,4) and cast Lugbog Cat. The ice cracked and drowned both Phase Assassin and its own Cat. The engine would instead have moved the Imposter from c1 to d1, so the bot spent its turn on a two-for-one that only half worked.\n- Turn 14 (Computer erred, you were exposed): The same ice drowned both your Sturmgeist and the bot's Redmane Hyena. You left Sturmgeist on a Thin Ice square next to the Imposter. That cost you a key attacker, though you still won next turn.\n\nFor you: Before ending a turn, check whether your units stand on or next to Thin Ice, because it cost you Phase Assassin and Sturmgeist. With the Imposter at death's door on turn 13, I can't tell from the log whether a safer finish existed. If it did, take it.\n\nFor the bot:\n- It keeps donning new masks (Ironclad, Sorcerer, Pathfinder) that crack on the first hit. This wastes actions and gives no protection.\n- It repeatedly sends the Vile Imp to hit a site, which the engine re-check flags as having \"no defender in reach\", while its avatar sits exposed.\n- It plays Thin Ice and drops its own minions onto it, losing Lugbog Cat on turn 12 and Redmane Hyena on turn 14.\n- I see no clear rules mistakes by the simulator in this log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796759670184,
