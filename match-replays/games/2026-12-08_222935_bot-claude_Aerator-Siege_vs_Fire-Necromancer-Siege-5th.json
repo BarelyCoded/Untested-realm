@@ -1,0 +1,2045 @@
+{
+ "savedAt": "2026-12-08T22:41:55.580Z",
+ "codeCommit": "6edd270",
+ "finished": true,
+ "winner": "You",
+ "turns": 19,
+ "botDifficulty": "claude",
+ "flags": [],
+ "claude": {
+  "usage": {
+   "calls": 12,
+   "input": 31318,
+   "output": 5401,
+   "cacheRead": 52074,
+   "cacheWrite": 17325
+  },
+  "decisions": [
+   {
+    "turn": 2,
+    "position": "Turn 2. It is YOUR turn (main phase).\nYou: 1 mana available; threshold 1 fire; 6 cards in hand; spellbook 57, atlas 27, cemetery 0.\nOpponent: threshold 2 air; 5 cards in hand (hidden); spellbook 57, atlas 27, cemetery 0.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 20; TAPPED; spellcaster\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 20; TAPPED; spellcaster\n\nNo enemy unit is within one step of your Avatar.\n\nYOUR HAND:\n  Red Desert (Site, cost 0)\n  Clamor of Harpies (Minion, cost 4)\n  Sinterfee (Minion, cost 2)\n  Hellmouth (Site, cost 0)\n  Gift of the Serpent (Magic, cost 2)\n  Colicky Dragonettes (Minion, cost 3)\n\nCARD TEXT of what is in play:\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n\nRECENT EVENTS:\n  Computer mulligans 2 card(s).\n  You draws 2 cards from their atlas.\n  You draws a card from their spellbook.\n  You mulligans 3 card(s).\n  — Turn 1: You —\n  You skips the first-turn draw.\n  You plays Mountain Peaks at (3,1).\n  — Turn 2: Computer —\n  Computer draws a card from their spellbook.\n  Computer plays Mobbed Court at (3,4).\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) ABILITY \"raise\" of Necromancer at c1\n  2) END YOUR TURN",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing]",
+     "2. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +49 vs passing]  <- the search engine's choice"
+    ],
+    "notes": "",
+    "result": "claude",
+    "ms": 1448,
+    "engine": "ABILITY \"raise\" of Necromancer at c1",
+    "picked": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "END YOUR TURN"
+    ],
+    "plan": "Summon a skeleton with the spare mana, then end turn."
+   },
+   {
+    "turn": 4,
+    "position": "Turn 4. It is YOUR turn (main phase).\nYou: 1 mana available; threshold 1 fire; 7 cards in hand; spellbook 56, atlas 27, cemetery 0.\nOpponent: threshold 3 air; 5 cards in hand (hidden); spellbook 56, atlas 27, cemetery 0.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 20; TAPPED; spellcaster\n  c3: The Manor at Daperyll Hill (opponent's)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 20; untapped; spellcaster\n      YOUR Skeleton at c1 — 1 power; untapped\n\nNo enemy unit is within one step of your Avatar.\n\nYOUR HAND:\n  Red Desert (Site, cost 0)\n  Clamor of Harpies (Minion, cost 4)\n  Sinterfee (Minion, cost 2)\n  Hellmouth (Site, cost 0)\n  Gift of the Serpent (Magic, cost 2)\n  Colicky Dragonettes (Minion, cost 3)\n  Firebolts (Magic, cost 2)\n\nCARD TEXT of what is in play:\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  — Turn 2: Computer —\n  Computer draws a card from their spellbook.\n  Computer plays Mobbed Court at (3,4).\n  Necromancer: ① → Summon a Skeleton here.\n  A Skeleton token appears.\n  — Turn 3: You —\n  You draws a card from their spellbook.\n  You plays The Manor at Daperyll Hill at (3,2).\n  — Turn 4: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to PLAY Red Desert at c2\n  2) END YOUR TURN",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing]",
+     "2. Avatar: tap to PLAY Red Desert at d1  [then their reply: eval +38 vs passing]",
+     "3. Avatar: tap to PLAY Red Desert at c2  [then their reply: eval +63 vs passing]  <- the search engine's choice",
+     "4. Avatar: tap to PLAY Red Desert at b1  [then their reply: eval +38 vs passing]",
+     "5. Avatar: tap to PLAY Hellmouth at d1  [then their reply: eval +38 vs passing]",
+     "6. Avatar: tap to PLAY Hellmouth at c2  [then their reply: eval +63 vs passing]",
+     "7. Avatar: tap to PLAY Hellmouth at b1  [then their reply: eval +38 vs passing]",
+     "8. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +0 vs passing]",
+     "9. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +14 vs passing]"
+    ],
+    "notes": "Your earlier turns — turn 2: Summon a skeleton with the spare mana, then end turn.",
+    "result": "claude",
+    "ms": 2252,
+    "engine": "Avatar: tap to PLAY Red Desert at c2",
+    "picked": [
+     "Avatar: tap to PLAY Red Desert at c2"
+    ],
+    "plan": "Play a site at c2 to build mana and keep developing."
+   },
+   {
+    "turn": 6,
+    "position": "Turn 6. It is YOUR turn (main phase).\nYou: 2 mana available; threshold 2 fire; 6 cards in hand; spellbook 55, atlas 27, cemetery 1.\nOpponent: threshold 4 air; 4 cards in hand (hidden); spellbook 55, atlas 27, cemetery 0.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 17; TAPPED; spellcaster\n  c3: The Manor at Daperyll Hill (opponent's)\n      ENEMY Stygian Archers at c3 — 3 power; untapped; ranged 1\n  b3: Wuthering Heights (opponent's)\n  c2: Red Desert (yours)\n      YOUR Skeleton at c2 — 1 power; untapped\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 20; untapped; spellcaster\n\nNo enemy unit is within one step of your Avatar.\n\nYOUR HAND:\n  Clamor of Harpies (Minion, cost 4)\n  Sinterfee (Minion, cost 2)\n  Hellmouth (Site, cost 0)\n  Gift of the Serpent (Magic, cost 2)\n  Colicky Dragonettes (Minion, cost 3)\n  Toolbox (Artifact, cost 2)\n\nCARD TEXT of what is in play:\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  Interrogator takes 1 damage (life 19).\n  Interrogator takes 1 damage (life 18).\n  Interrogator takes 1 damage (life 17).\n  Skeleton moves to c3.\n  — Turn 5: You —\n  You draws a card from their spellbook.\n  You plays Wuthering Heights at (4,2).\n  You casts Stygian Archers.\n  — Turn 6: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to PLAY Hellmouth at d1\n  2) ABILITY \"raise\" of Necromancer at c1\n  3) CAST Gift of the Serpent targeting Skeleton at c2\n  4) Skeleton at c2 moves to c3 and ATTACKS Stygian Archers (enemy) at c3 {no defender in reach}\n  5) END YOUR TURN",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you lose 5 life; you lose Skeleton]",
+     "2. Necromancer at c1 moves to c2  [then their reply: eval +0 vs passing; you lose 5 life; you lose Skeleton]",
+     "3. Skeleton at c2 moves to c3  [then their reply: eval -10 vs passing; you lose 6 life; you lose Skeleton]",
+     "4. Skeleton at c2 moves to c3 and ATTACKS Stygian Archers (enemy) at c3 {no defender in reach}  [then their reply: eval -10 vs passing; you lose 6 life; you lose Skeleton]",
+     "5. Skeleton at c2 moves to c3 and ATTACKS THE SITE there {may be defended by: Stygian Archers (3)}  [then their reply: eval -10 vs passing; you lose 6 life; you lose Skeleton]",
+     "6. Skeleton at c2 moves to c1  [then their reply: eval +124 vs passing; you lose 3 life]",
+     "7. CAST Sinterfee at c1  [then their reply: eval +47 vs passing; you lose 5 life; you lose Skeleton]",
+     "8. CAST Sinterfee at c2  [then their reply: eval +175 vs passing]",
+     "9. Avatar: tap to PLAY Hellmouth at d2  [then their reply: eval +74 vs passing; you lose Skeleton]",
+     "10. Avatar: tap to PLAY Hellmouth at d1  [then their reply: eval +74 vs passing; you lose Skeleton]  <- the search engine's choice",
+     "11. Avatar: tap to PLAY Hellmouth at b2  [then their reply: eval +74 vs passing; you lose Skeleton]",
+     "12. Avatar: tap to PLAY Hellmouth at b1  [then their reply: eval +74 vs passing; you lose Skeleton]",
+     "13. CAST Gift of the Serpent targeting Skeleton at c2  [then their reply: eval +0 vs passing; you lose 5 life; you lose Skeleton]",
+     "14. CAST Toolbox at c1  [then their reply: eval -5 vs passing; you lose 5 life; you lose Skeleton]",
+     "15. CAST Toolbox at c2  [then their reply: eval -5 vs passing; you lose 5 life; you lose Skeleton]",
+     "16. CAST Toolbox handed to Necromancer at c1  [then their reply: eval +1 vs passing; you lose 5 life; you lose Skeleton]",
+     "17. CAST Toolbox handed to Skeleton at c2  [then their reply: eval -5 vs passing; you lose 5 life; you lose Skeleton]",
+     "18. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +56 vs passing; you lose Skeleton]",
+     "19. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +34 vs passing; you lose 5 life; you lose Skeleton]"
+    ],
+    "notes": "Your earlier turns — turn 2: Summon a skeleton with the spare mana, then end turn. | turn 4: Play a site at c2 to build mana and keep developing.",
+    "result": "claude",
+    "ms": 4482,
+    "engine": "Avatar: tap to PLAY Hellmouth at d1",
+    "picked": [
+     "CAST Sinterfee at c2"
+    ],
+    "plan": "Cast Sinterfee at c2 to block the archers' approach, then play a site."
+   },
+   {
+    "turn": 8,
+    "position": "Turn 8. It is YOUR turn (main phase).\nYou: 3 mana available; threshold 3 fire; 5 cards in hand; spellbook 55, atlas 26, cemetery 2.\nOpponent: threshold 5 air; 3 cards in hand (hidden); spellbook 55, atlas 26, cemetery 0.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 17; TAPPED; spellcaster\n  d3: Cloud City (opponent's)\n  c3: The Manor at Daperyll Hill (opponent's)\n      ENEMY Stygian Archers at c3 — 3 power; TAPPED; ranged 1\n  b3: Wuthering Heights (opponent's)\n  c2: Red Desert (yours)\n      YOUR Skeleton at c2 — 1 power; untapped; burrowing\n      ENEMY Skeleton at c2 — 1 power; untapped; burrowing\n      ENEMY Gyre Hippogriffs at c2 — 3 power; TAPPED; airborne, charge\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 17; untapped; spellcaster\n      YOUR Skeleton at c1 — 1 power; untapped; burrowing\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Skeleton (1), Gyre Hippogriffs (3)\n\nYOUR HAND:\n  Clamor of Harpies (Minion, cost 4)\n  Gift of the Serpent (Magic, cost 2)\n  Colicky Dragonettes (Minion, cost 3)\n  Toolbox (Artifact, cost 2)\n  Mirror Realm (Site, cost 0)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gyre Hippogriffs — Minion (Beast), cost 4, needs 2 air. 3 power. Airborne, Charge\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  Sinterfee dies. (killed by Stygian Archers)\n  A Skeleton token appears.\n  The fallen rises again, fletched with stygian arrows.\n  You casts Gyre Hippogriffs.\n  Gyre Hippogriffs moves to c3.\n  Gyre Hippogriffs attacks Red Desert!\n  Computer loses 3 life (now 17).\n  Red Desert is struck for 3.\n  — Turn 8: Computer —\n  Computer draws a card from their atlas.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to PLAY Mirror Realm at b2",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "2. Necromancer at c1 moves to c2 and ATTACKS Skeleton (enemy) at c2 {no defender in reach}  [then their reply: eval +0 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "3. Skeleton at c2 stays and ATTACKS Skeleton (enemy) at c2 {no defender in reach}  [then their reply: eval +52 vs passing; you lose 8 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "4. Skeleton at c2 moves to c3  [then their reply: eval -77 vs passing; you lose 9 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "5. Skeleton at c2 moves to c3 and ATTACKS Stygian Archers (enemy) at c3 {may be defended by: Skeleton (1)}  [then their reply: eval -67 vs passing; you lose 10 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "6. Skeleton at c2 moves to c3 and ATTACKS THE SITE there {may be defended by: Skeleton (1)}  [then their reply: eval -53 vs passing; you lose 9 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "7. Skeleton at c2 changes layer to underground  [then their reply: eval +49 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "8. Skeleton at c2 moves to c1  [then their reply: eval +127 vs passing; you lose 6 life; you lose Skeleton; they lose Skeleton]",
+     "9. Skeleton at c1 moves to d1  [then their reply: eval +10 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "10. Skeleton at c1 moves to c2  [then their reply: eval +24 vs passing; you lose 8 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "11. Skeleton at c1 moves to c2 and ATTACKS Skeleton (enemy) at c2 {no defender in reach}  [then their reply: eval +24 vs passing; you lose 8 life; you lose Skeleton, Skeleton; they lose Skeleton]",
+     "12. Skeleton at c1 changes layer to underground  [then their reply: eval +0 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "13. CAST Gift of the Serpent targeting Skeleton at c2  [then their reply: eval +0 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "14. CAST Gift of the Serpent targeting Skeleton at c1  [then their reply: eval +0 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "15. CAST Colicky Dragonettes at c1  [then their reply: eval +460 vs passing]",
+     "16. CAST Colicky Dragonettes at d1  [then their reply: eval +460 vs passing]",
+     "17. CAST Colicky Dragonettes at c2  [then their reply: eval +460 vs passing]",
+     "18. CAST Toolbox at c1  [then their reply: eval -5 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "19. CAST Toolbox at d1  [then their reply: eval -5 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "20. CAST Toolbox at c2  [then their reply: eval -5 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "21. CAST Toolbox handed to Necromancer at c1  [then their reply: eval +1 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "22. CAST Toolbox handed to Skeleton at c2  [then their reply: eval -5 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "23. CAST Toolbox handed to Skeleton at c1  [then their reply: eval +1 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]",
+     "24. Avatar: tap to PLAY Mirror Realm at e1  [then their reply: eval +100 vs passing; you lose 5 life; you lose Skeleton, Skeleton]",
+     "25. Avatar: tap to PLAY Mirror Realm at d2  [then their reply: eval +152 vs passing; you lose 5 life; you lose Skeleton, Skeleton]",
+     "26. Avatar: tap to PLAY Mirror Realm at b2  [then their reply: eval +112 vs passing; you lose 5 life; you lose Skeleton, Skeleton]  <- the search engine's choice",
+     "27. Avatar: tap to PLAY Mirror Realm at b1  [then their reply: eval +92 vs passing; you lose 5 life; you lose Skeleton, Skeleton]",
+     "28. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +82 vs passing; you lose 5 life; you lose Skeleton, Skeleton]",
+     "29. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +14 vs passing; you lose 9 life; you lose Skeleton; they lose Skeleton]"
+    ],
+    "notes": "Your earlier turns — turn 4: Play a site at c2 to build mana and keep developing. | turn 6: Cast Sinterfee at c2 to block the archers' approach, then play a site.",
+    "result": "claude",
+    "ms": 1251,
+    "engine": "Avatar: tap to PLAY Mirror Realm at b2",
+    "picked": [
+     "Avatar: tap to PLAY Mirror Realm at d2",
+     "CAST Colicky Dragonettes at c2"
+    ],
+    "plan": "Play Mirror Realm at d2 for more mana, then cast Colicky Dragonettes at c2 as a defender and shooter."
+   },
+   {
+    "turn": 10,
+    "position": "Turn 10. It is YOUR turn (main phase).\nYou: 4 mana available; threshold 4 fire; 4 cards in hand; spellbook 55, atlas 25, cemetery 3.\nOpponent: threshold 6 air; 1 cards in hand (hidden); spellbook 55, atlas 25, cemetery 0.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 18; TAPPED; spellcaster\n  c3: The Manor at Daperyll Hill (opponent's)\n      ENEMY Stygian Archers at c3 — 3 power; TAPPED; ranged 1\n  b3: Wuthering Heights (opponent's)\n  e2: Cloud City (opponent's)\n      ENEMY Sturmgeist at e2 — 3 power; untapped; airborne\n  d2: Red Desert (yours)\n  c2: Red Desert (yours)\n      ENEMY Skeleton at c2 — 1 power; untapped; burrowing\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 17; untapped; spellcaster\n      ENEMY Gyre Hippogriffs at c1 — 3 power; TAPPED; airborne, charge\n      YOUR Skeleton at c1 — 1 power; untapped; burrowing\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Gyre Hippogriffs (3), Skeleton (1)\n\nYOUR HAND:\n  Clamor of Harpies (Minion, cost 4)\n  Gift of the Serpent (Magic, cost 2)\n  Toolbox (Artifact, cost 2)\n  Sinkhole (Site, cost 0)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gyre Hippogriffs — Minion (Beast), cost 4, needs 2 air. 3 power. Airborne, Charge\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Sturmgeist — Minion (Spirit), cost 3, needs 2 air. 3 power. Airborne / Whenever an enemy casts magic, Sturmgeist steps closer then strikes it if adjacent.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  Phase Assassin melts into the void.\n  You plays Lone Tower at (2,1).\n  Lone Tower hums with power: +① this turn.\n  You casts Sturmgeist.\n  You loses 1 life (now 18).\n  The Mobbed Court bays for blood — 1 life lost.\n  Cloud City: Fly to a nearby void.\n  Cloud City drifts to a3.\n  — Turn 10: Computer —\n  Computer draws a card from their atlas.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to PLAY Sinkhole at b2",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "2. Necromancer at c1 moves to d1  [then their reply: eval +71 vs passing; you lose 16 life]",
+     "3. Necromancer at c1 moves to c2  [then their reply: eval -14 vs passing; you lose 16 life; they lose Skeleton]",
+     "4. Necromancer at c1 moves to c2 and ATTACKS Skeleton (enemy) at c2 {no defender in reach}  [then their reply: eval -14 vs passing; you lose 16 life; they lose Skeleton]",
+     "5. Skeleton at c1 moves to d1  [then their reply: eval -14 vs passing; you lose 16 life; they lose Skeleton]",
+     "6. Skeleton at c1 moves to c2  [then their reply: eval +35 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "7. Skeleton at c1 moves to c2 and ATTACKS Skeleton (enemy) at c2 {no defender in reach}  [then their reply: eval +35 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "8. Skeleton at c1 changes layer to underground  [then their reply: eval -14 vs passing; you lose 16 life; they lose Skeleton]",
+     "9. CAST Clamor of Harpies at c1  [then their reply: eval +392 vs passing; you lose 4 life; you lose Skeleton; they lose Sturmgeist]",
+     "10. CAST Clamor of Harpies at c1 (underground)  [then their reply: eval +384 vs passing; you lose 7 life; you lose Skeleton]",
+     "11. CAST Clamor of Harpies at d1  [then their reply: eval +421 vs passing; you lose 3 life; you lose Skeleton; they lose Skeleton, Sturmgeist]",
+     "12. CAST Clamor of Harpies at d1 (underground)  [then their reply: eval +384 vs passing; you lose 7 life; you lose Skeleton]",
+     "13. CAST Clamor of Harpies at c2  [then their reply: eval +270 vs passing; you lose 6 life; you lose Skeleton; they lose Skeleton]",
+     "14. CAST Clamor of Harpies at c2 (underground)  [then their reply: eval +252 vs passing; you lose 9 life; you lose Skeleton]",
+     "15. CAST Clamor of Harpies at d2  [then their reply: eval +421 vs passing; you lose 3 life; you lose Skeleton; they lose Skeleton, Sturmgeist]",
+     "16. CAST Clamor of Harpies at d2 (underground)  [then their reply: eval +358 vs passing; you lose 6 life; you lose Skeleton]",
+     "17. CAST Gift of the Serpent targeting Skeleton at c1  [then their reply: eval -471 vs passing; you fall to Death's Door]",
+     "18. CAST Toolbox at c1  [then their reply: eval +304 vs passing; you lose 7 life; you lose Skeleton]",
+     "19. CAST Toolbox at d1  [then their reply: eval +310 vs passing; you lose 7 life; you lose Skeleton]",
+     "20. CAST Toolbox at c2  [then their reply: eval +310 vs passing; you lose 7 life; you lose Skeleton]",
+     "21. CAST Toolbox at d2  [then their reply: eval +304 vs passing; you lose 7 life; you lose Skeleton]",
+     "22. CAST Toolbox handed to Necromancer at c1  [then their reply: eval +316 vs passing; you lose 7 life; you lose Skeleton]",
+     "23. CAST Toolbox handed to Skeleton at c1  [then their reply: eval +304 vs passing; you lose 7 life; you lose Skeleton]",
+     "24. Avatar: tap to PLAY Sinkhole at e1  [then their reply: eval -11 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "25. Avatar: tap to PLAY Sinkhole at d3  [then their reply: eval -11 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "26. Avatar: tap to PLAY Sinkhole at b2  [then their reply: eval +1 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]  <- the search engine's choice",
+     "27. Avatar: tap to PLAY Sinkhole at b1  [then their reply: eval +1 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "28. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +6 vs passing; you lose 15 life; you lose Skeleton; they lose Skeleton]",
+     "29. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +325 vs passing; you lose 10 life]"
+    ],
+    "notes": "Your earlier turns — turn 6: Cast Sinterfee at c2 to block the archers' approach, then play a site. | turn 8: Play Mirror Realm at d2 for more mana, then cast Colicky Dragonettes at c2 as a defender and shooter.",
+    "result": "claude",
+    "ms": 5376,
+    "engine": "Avatar: tap to PLAY Sinkhole at b2",
+    "picked": [
+     "CAST Clamor of Harpies at d1"
+    ],
+    "plan": "Cast Clamor of Harpies at d1 to guard the Avatar and teleport/strike a weaker minion."
+   },
+   {
+    "turn": 12,
+    "position": "Turn 12. It is YOUR turn (main phase).\nYou: 5 mana available; threshold 4 fire; 3 cards in hand; spellbook 54, atlas 25, cemetery 4.\nOpponent: threshold 6 air; 3 cards in hand (hidden); spellbook 51, atlas 24, cemetery 2.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 14; TAPPED; spellcaster; carrying Ring of Morrigan\n      ENEMY Highland Princess at c4 — 1 power; untapped\n  c3: The Manor at Daperyll Hill (opponent's)\n  b3: Wuthering Heights (opponent's)\n      ENEMY Stygian Archers at b3 — 3 power; TAPPED; ranged 1\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n  c2: Red Desert (yours)\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 10; untapped; spellcaster\n      ENEMY Gyre Hippogriffs at c1 — 3 power; TAPPED; airborne, charge\n      ENEMY Phase Assassin at c1 — 3 power; TAPPED; voidwalk\n  b1: Sinkhole (yours)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Gyre Hippogriffs (3), Phase Assassin (3)\n\nYOUR HAND:\n  Gift of the Serpent (Magic, cost 2)\n  Toolbox (Artifact, cost 2)\n  Barging Barghest (Minion, cost 3)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gyre Hippogriffs — Minion (Beast), cost 4, needs 2 air. 3 power. Airborne, Charge\n  Highland Princess — Minion (Mortal), cost 2, needs 2 air. 1 power. Genesis → Search your spellbook for an artifact that costs ① or less, reveal it, and put it into your hand. Shuffle. [impact +1.7]\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  You casts Highland Princess.\n  You loses 2 life (now 16).\n  The Mobbed Court bays for blood — 2 life lost.\n  You reveals Ring of Morrigan and puts it into their hand.\n  You casts Ring of Morrigan.\n  You loses 2 life (now 14).\n  The Mobbed Court bays for blood — 2 life lost.\n  You draws a card from their atlas.\n  — Turn 12: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) CAST Barging Barghest at c1",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you lose 9 life]",
+     "2. Necromancer at c1 stays and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: eval -388 vs passing; you fall to Death's Door]",
+     "3. Necromancer at c1 moves to d1  [then their reply: eval +41 vs passing; you lose 9 life]",
+     "4. Necromancer at c1 moves to c2  [then their reply: eval -0 vs passing; you lose 9 life]",
+     "5. Necromancer at c1 moves to b1  [then their reply: eval +41 vs passing; you lose 9 life]",
+     "6. CAST Toolbox at c1  [then their reply: eval +24 vs passing; you lose 9 life]",
+     "7. CAST Toolbox at b1  [then their reply: eval +30 vs passing; you lose 9 life]",
+     "8. CAST Toolbox at d1  [then their reply: eval +30 vs passing; you lose 9 life]",
+     "9. CAST Toolbox at c2  [then their reply: eval +24 vs passing; you lose 9 life]",
+     "10. CAST Toolbox at d2  [then their reply: eval +24 vs passing; you lose 9 life]",
+     "11. CAST Toolbox handed to Necromancer at c1  [then their reply: eval +36 vs passing; you lose 9 life]",
+     "12. CAST Barging Barghest at c1  [then their reply: eval +169 vs passing; you lose 6 life]  <- the search engine's choice",
+     "13. CAST Barging Barghest at c1 (underground)  [then their reply: eval +191 vs passing; you lose 9 life; they lose Phase Assassin]",
+     "14. CAST Barging Barghest at b1  [then their reply: eval +191 vs passing; you lose 9 life; they lose Phase Assassin]",
+     "15. CAST Barging Barghest at d1  [then their reply: eval +220 vs passing; you lose 6 life]",
+     "16. CAST Barging Barghest at d1 (underground)  [then their reply: eval +85 vs passing; you lose 9 life]",
+     "17. CAST Barging Barghest at c2  [then their reply: eval +169 vs passing; you lose 6 life]",
+     "18. CAST Barging Barghest at c2 (underground)  [then their reply: eval +221 vs passing; you lose 6 life; they lose Gyre Hippogriffs]",
+     "19. CAST Barging Barghest at d2  [then their reply: eval +178 vs passing; you lose 6 life]",
+     "20. CAST Barging Barghest at d2 (underground)  [then their reply: eval +111 vs passing; you lose 9 life]",
+     "21. CAST Barging Barghest at e4 (void)  [then their reply: eval +104 vs passing; you lose 9 life]",
+     "22. CAST Barging Barghest at e3 (void)  [then their reply: eval +77 vs passing; you lose 9 life]",
+     "23. CAST Barging Barghest at e1 (void)  [then their reply: eval +65 vs passing; you lose 9 life]",
+     "24. CAST Barging Barghest at d3 (void)  [then their reply: eval +103 vs passing; you lose 9 life]",
+     "25. CAST Barging Barghest at b4 (void)  [then their reply: eval +158 vs passing; you lose 9 life]",
+     "26. CAST Barging Barghest at b2 (void)  [then their reply: eval +120 vs passing; you lose 9 life]",
+     "27. CAST Barging Barghest at a4 (void)  [then their reply: eval +104 vs passing; you lose 9 life]",
+     "28. CAST Barging Barghest at a3 (void)  [then their reply: eval +112 vs passing; you lose 9 life]",
+     "29. CAST Barging Barghest at a2 (void)  [then their reply: eval +106 vs passing; you lose 9 life]",
+     "30. CAST Barging Barghest at a1 (void)  [then their reply: eval +80 vs passing; you lose 9 life]",
+     "31. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +20 vs passing; you lose 9 life]",
+     "32. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +19 vs passing; you lose 8 life]",
+     "33. ABILITY \"collapse\" of Sinkhole at b1 targeting Mobbed Court at c1  [then their reply: eval -65 vs passing; you lose 9 life]",
+     "34. ABILITY \"collapse\" of Sinkhole at b1 targeting Red Desert at c2  [then their reply: eval -5 vs passing; you lose 9 life]"
+    ],
+    "notes": "Your earlier turns — turn 8: Play Mirror Realm at d2 for more mana, then cast Colicky Dragonettes at c2 as a defender and shooter. | turn 10: Cast Clamor of Harpies at d1 to guard the Avatar and teleport/strike a weaker minion.",
+    "result": "claude",
+    "ms": 4414,
+    "engine": "CAST Barging Barghest at c1",
+    "picked": [
+     "CAST Barging Barghest at c2 (underground)"
+    ],
+    "plan": "Cast Barghest underground at c2 as the best simulated defence, then reassess."
+   },
+   {
+    "turn": 12,
+    "position": "Turn 12. It is YOUR turn (main phase).\nYou: 0 mana available; threshold 4 fire; 2 cards in hand; spellbook 54, atlas 24, cemetery 4.\nOpponent: threshold 6 air; 3 cards in hand (hidden); spellbook 51, atlas 24, cemetery 2.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 14; TAPPED; spellcaster; carrying Ring of Morrigan\n      ENEMY Highland Princess at c4 — 1 power; untapped\n  c3: The Manor at Daperyll Hill (opponent's)\n  b3: Wuthering Heights (opponent's)\n      ENEMY Stygian Archers at b3 — 3 power; TAPPED; ranged 1\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n  c2: Red Desert (yours)\n      YOUR Barging Barghest at c2 (underground) — 3 power; untapped; summoning sick; movement 1, voidwalk, burrowing; carrying Toolbox\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 10; TAPPED; spellcaster\n      ENEMY Gyre Hippogriffs at c1 — 3 power; TAPPED; airborne, charge\n      ENEMY Phase Assassin at c1 — 3 power; TAPPED; voidwalk\n  b1: Sinkhole (yours)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Gyre Hippogriffs (3), Phase Assassin (3)\n\nYOUR HAND:\n  Gift of the Serpent (Magic, cost 2)\n  Remote Desert (Site, cost 0)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gyre Hippogriffs — Minion (Beast), cost 4, needs 2 air. 3 power. Airborne, Charge\n  Highland Princess — Minion (Mortal), cost 2, needs 2 air. 1 power. Genesis → Search your spellbook for an artifact that costs ① or less, reveal it, and put it into your hand. Shuffle. [impact +1.7]\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  You reveals Ring of Morrigan and puts it into their hand.\n  You casts Ring of Morrigan.\n  You loses 2 life (now 14).\n  The Mobbed Court bays for blood — 2 life lost.\n  You draws a card from their atlas.\n  — Turn 12: Computer —\n  Computer draws a card from their spellbook.\n  Computer casts Barging Barghest.\n  Computer casts Toolbox.\n  Computer draws a card from their atlas.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) END YOUR TURN",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you lose 9 life; they lose Phase Assassin]  <- the search engine's choice",
+     "2. ABILITY \"collapse\" of Sinkhole at b1 targeting Mobbed Court at c1  [then their reply: eval -85 vs passing; you lose 9 life; they lose Phase Assassin]",
+     "3. ABILITY \"collapse\" of Sinkhole at b1 targeting Red Desert at c2  [then their reply: eval +17 vs passing; you lose 9 life]",
+     "4. Barging Barghest at c2 DROPS what it carries  [then their reply: eval -6 vs passing; you lose 9 life; they lose Phase Assassin]"
+    ],
+    "notes": "Your earlier turns — turn 8: Play Mirror Realm at d2 for more mana, then cast Colicky Dragonettes at c2 as a defender and shooter. | turn 10: Cast Clamor of Harpies at d1 to guard the Avatar and teleport/strike a weaker minion.\nThis turn so far — Cast Barghest underground at c2 as the best simulated defence, then reassess.",
+    "result": "claude",
+    "ms": 1039,
+    "engine": "END YOUR TURN",
+    "picked": [
+     "END YOUR TURN"
+    ],
+    "plan": "No mana left and nothing useful to do; end the turn with the Barghest underground as defender."
+   },
+   {
+    "turn": 14,
+    "position": "Turn 14. It is YOUR turn (main phase).\nYou: 5 mana available; threshold 4 fire; 3 cards in hand; spellbook 53, atlas 24, cemetery 6.\nOpponent: threshold 7 air; 3 cards in hand (hidden); spellbook 48, atlas 24, cemetery 5.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 14; TAPPED; spellcaster; carrying Ring of Morrigan\n  d3: Gothic Tower (opponent's)\n      ENEMY Skeleton at d3 — 1 power; untapped\n  c3: The Manor at Daperyll Hill (opponent's)\n      ENEMY Skeleton at c3 — 1 power; untapped\n      ENEMY Highland Falconer at c3 — 1 power; untapped\n      ENEMY Palliburrie Bats at c3 — 2 power; untapped; airborne, burrowing\n  b3: Wuthering Heights (opponent's)\n      ENEMY Stygian Archers at b3 — 3 power; untapped; ranged 1\n  e2: Cloud City (opponent's)\n      ENEMY Skeleton at e2 — 1 power; untapped; burrowing\n  d2: Red Desert (yours)\n  c2: Red Desert (yours)\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 7; untapped; spellcaster\n      ENEMY Phase Assassin at c1 — 3 power; TAPPED; voidwalk\n  b1: Sinkhole (yours)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Phase Assassin (3)\n\nYOUR HAND:\n  Gift of the Serpent (Magic, cost 2)\n  Remote Desert (Site, cost 0)\n  Vile Imp (Minion, cost 2)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gothic Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Gothic Tower you control, gain ① this turn.\n  Highland Falconer — Minion (Mortal), cost 2, needs 1 air. 1 power. Genesis → You may search your hand and spellbook for a Beast with Airborne and mana cost ② or less and summon it here. Shuffle if needed.\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Palliburrie Bats — Minion (Beast), cost 2, needs 1 air. 2 power. Airborne, Burrowing\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n\nRECENT EVENTS:\n  A Skeleton token appears.\n  A Skeleton token appears.\n  You casts Highland Falconer.\n  You loses 1 life (now 13).\n  The Mobbed Court bays for blood — 1 life lost.\n  Highland Princess takes 1 damage.\n  You gains 1 life (now 14).\n  Highland Princess dies. (killed by Interrogator)\n  — Turn 14: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to PLAY Remote Desert at b2",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you fall to Death's Door]",
+     "2. Necromancer at c1 stays and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: eval +22 vs passing; you fall to Death's Door]",
+     "3. Necromancer at c1 moves to d1  [then their reply: eval +57 vs passing; you fall to Death's Door]",
+     "4. Necromancer at c1 moves to c2  [then their reply: eval +16 vs passing; you fall to Death's Door]",
+     "5. Necromancer at c1 moves to b1  [then their reply: eval +57 vs passing; you fall to Death's Door]",
+     "6. Avatar: tap to PLAY Remote Desert at e1  [then their reply: eval +29 vs passing; you fall to Death's Door; they lose Skeleton]",
+     "7. Avatar: tap to PLAY Remote Desert at b2  [then their reply: eval +420 vs passing; you fall to Death's Door; they lose Skeleton, Highland Falconer]  <- the search engine's choice",
+     "8. Avatar: tap to PLAY Remote Desert at a1  [then their reply: eval +9 vs passing; you fall to Death's Door]",
+     "9. CAST Vile Imp at c1  [then their reply: eval +21 vs passing; you fall to Death's Door; they lose Phase Assassin]",
+     "10. CAST Vile Imp at c1 (underground)  [then their reply: eval +5 vs passing; you fall to Death's Door]",
+     "11. CAST Vile Imp at b1  [then their reply: eval +5 vs passing; you fall to Death's Door]",
+     "12. CAST Vile Imp at d1  [then their reply: eval +14 vs passing; you fall to Death's Door]",
+     "13. CAST Vile Imp at d1 (underground)  [then their reply: eval +5 vs passing; you fall to Death's Door]",
+     "14. CAST Vile Imp at c2  [then their reply: eval -58 vs passing; you fall to Death's Door; they lose Skeleton]",
+     "15. CAST Vile Imp at c2 (underground)  [then their reply: eval +76 vs passing; you fall to Death's Door]",
+     "16. CAST Vile Imp at d2  [then their reply: eval +34 vs passing; you fall to Death's Door; they lose Palliburrie Bats]",
+     "17. CAST Vile Imp at d2 (underground)  [then their reply: eval +14 vs passing; you fall to Death's Door]",
+     "18. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +0 vs passing; you fall to Death's Door]",
+     "19. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval -29 vs passing; you fall to Death's Door]",
+     "20. ABILITY \"collapse\" of Sinkhole at b1 targeting Mobbed Court at c1  [then their reply: eval -65 vs passing; you fall to Death's Door]",
+     "21. ABILITY \"collapse\" of Sinkhole at b1 targeting Red Desert at c2  [then their reply: eval -5 vs passing; you fall to Death's Door]"
+    ],
+    "notes": "Your earlier turns — turn 10: Cast Clamor of Harpies at d1 to guard the Avatar and teleport/strike a weaker minion. | turn 12: No mana left and nothing useful to do; end the turn with the Barghest underground as defender.",
+    "result": "claude",
+    "ms": 3624,
+    "engine": "Avatar: tap to PLAY Remote Desert at b2",
+    "picked": [
+     "Avatar: tap to PLAY Remote Desert at b2"
+    ],
+    "plan": "Play Remote Desert at b2 to kill skeleton and Falconer, then reassess for Vile Imp."
+   },
+   {
+    "turn": 16,
+    "position": "Turn 16. It is YOUR turn (main phase).\nYou: 4 mana available; threshold 4 fire; 2 cards in hand; spellbook 52, atlas 24, cemetery 9.\nOpponent: threshold 7 air; 3 cards in hand (hidden); spellbook 47, atlas 23, cemetery 6.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n  c4: Mountain Peaks (opponent's)\n      ENEMY Interrogator at c4 — Avatar, life 15; TAPPED; spellcaster; carrying Ring of Morrigan, Toolbox\n  d3: Gothic Tower (opponent's)\n  c3: The Manor at Daperyll Hill (opponent's)\n      ENEMY Tooth Faeries at c3 — 2 power; untapped; airborne\n  b3: Wuthering Heights (opponent's)\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n  c2: Rubble (opponent's)\n  b2: Remote Desert (yours)\n      ENEMY Stygian Archers at b2 — 3 power; TAPPED; ranged 1\n      ENEMY Palliburrie Bats at b2 — 2 power; TAPPED; airborne, burrowing\n  d1: Hellmouth (yours)\n  c1: Mobbed Court (yours)\n      YOUR Necromancer at c1 — Avatar, life 2; untapped; spellcaster\n      ENEMY Phase Assassin at c1 — 3 power; TAPPED; voidwalk\n  b1: Rubble (opponent's)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Phase Assassin (3), Palliburrie Bats (2)\n\nYOUR HAND:\n  Gift of the Serpent (Magic, cost 2)\n  Barging Barghest (Minion, cost 3)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gothic Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Gothic Tower you control, gain ① this turn.\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Palliburrie Bats — Minion (Beast), cost 2, needs 1 air. 2 power. Airborne, Burrowing\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n  Tooth Faeries — Minion (Faerie), cost 2, needs 1 air. 2 power. Airborne / At the start of your turn, tap target nearby enemy.\n\nRECENT EVENTS:\n  Skeleton takes 2 damage.\n  Vile Imp dies. (killed by Skeleton)\n  Skeleton dies. (killed by Vile Imp)\n  You casts Tooth Faeries.\n  You casts Toolbox.\n  Tooth Faeries takes 1 damage.\n  You gains 1 life (now 15).\n  You draws a card from their atlas.\n  — Turn 16: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) CAST Barging Barghest at d2 (underground)",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: eval +0 vs passing; you fall to Death's Door]",
+     "2. Necromancer at c1 stays and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval -98719 vs passing]",
+     "3. Necromancer at c1 moves to d1  [then their reply: eval +387 vs passing; you fall to Death's Door]",
+     "4. Necromancer at c1 moves to c2  [then their reply: eval -25 vs passing; you fall to Death's Door]",
+     "5. Necromancer at c1 moves to b1  [then their reply: eval -19 vs passing; you fall to Death's Door]",
+     "6. CAST Barging Barghest at c1  [then their reply: eval +114 vs passing; you fall to Death's Door; they lose Phase Assassin, Palliburrie Bats]",
+     "7. CAST Barging Barghest at c1 (underground)  [then their reply: eval +115 vs passing; you fall to Death's Door]",
+     "8. CAST Barging Barghest at d1  [then their reply: eval +95 vs passing; you fall to Death's Door]",
+     "9. CAST Barging Barghest at d1 (underground)  [then their reply: eval +95 vs passing; you fall to Death's Door]",
+     "10. CAST Barging Barghest at b2  [then their reply: eval +109 vs passing; you fall to Death's Door]",
+     "11. CAST Barging Barghest at d2  [then their reply: eval +149 vs passing; you fall to Death's Door]",
+     "12. CAST Barging Barghest at d2 (underground)  [then their reply: eval +149 vs passing; you fall to Death's Door]  <- the search engine's choice",
+     "13. CAST Barging Barghest at e4 (void)  [then their reply: eval +120 vs passing; you fall to Death's Door]",
+     "14. CAST Barging Barghest at e3 (void)  [then their reply: eval +135 vs passing; you fall to Death's Door]",
+     "15. CAST Barging Barghest at e1 (void)  [then their reply: eval +95 vs passing; you fall to Death's Door]",
+     "16. CAST Barging Barghest at b4 (void)  [then their reply: eval +147 vs passing; you fall to Death's Door]",
+     "17. CAST Barging Barghest at a4 (void)  [then their reply: eval +100 vs passing; you fall to Death's Door]",
+     "18. CAST Barging Barghest at a3 (void)  [then their reply: eval +95 vs passing; you fall to Death's Door]",
+     "19. CAST Barging Barghest at a2 (void)  [then their reply: eval +95 vs passing; you fall to Death's Door]",
+     "20. CAST Barging Barghest at a1 (void)  [then their reply: eval +75 vs passing; you fall to Death's Door]",
+     "21. Avatar: tap to DRAW a site from the atlas  [then their reply: eval +5 vs passing; you fall to Death's Door]",
+     "22. ABILITY \"raise\" of Necromancer at c1  [then their reply: eval +27 vs passing; you fall to Death's Door]"
+    ],
+    "notes": "Your earlier turns — turn 12: No mana left and nothing useful to do; end the turn with the Barghest underground as defender. | turn 14: Play Remote Desert at b2 to kill skeleton and Falconer, then reassess for Vile Imp.",
+    "result": "claude",
+    "ms": 4035,
+    "engine": "CAST Barging Barghest at d2 (underground)",
+    "picked": [
+     "CAST Barging Barghest at d2 (underground)"
+    ],
+    "plan": "Summon Barghest underground at d2 as the engine suggests, then reassess."
+   },
+   {
+    "turn": 18,
+    "position": "Turn 18. It is YOUR turn (main phase).\nYou: 4 mana available; threshold 4 fire; 2 cards in hand; spellbook 51, atlas 24, cemetery 9.\nOpponent: threshold 7 air; 3 cards in hand (hidden); spellbook 46, atlas 23, cemetery 6.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n      ENEMY Interrogator at d4 — Avatar, life 16; TAPPED; spellcaster; carrying Ring of Morrigan, Toolbox\n  c4: Mountain Peaks (opponent's)\n  d3: Gothic Tower (opponent's)\n      ENEMY Tooth Faeries at d3 — 2 power; TAPPED; airborne\n  c3: The Manor at Daperyll Hill (opponent's)\n  b3: Wuthering Heights (opponent's)\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n      YOUR Barging Barghest at d2 (underground) — 3 power; untapped; movement 1, voidwalk, burrowing\n  c2: Rubble (opponent's)\n      ENEMY Stygian Archers at c2 — 3 power; TAPPED; ranged 1, burrowing\n  b2: Remote Desert (yours)\n  d1: Hellmouth (yours)\n      YOUR Necromancer at d1 — Avatar, life 0 — AT DEATH'S DOOR; untapped; spellcaster\n      YOUR Skeleton at d1 — 1 power; untapped; burrowing\n  c1: Mobbed Court (yours)\n      ENEMY Phase Assassin at c1 — 3 power; untapped; voidwalk\n      ENEMY Palliburrie Bats at c1 — 2 power; TAPPED; airborne, burrowing\n  b1: Rubble (opponent's)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Phase Assassin (3), Palliburrie Bats (2)\n\nYOUR HAND:\n  Gift of the Serpent (Magic, cost 2)\n  Vile Imp (Minion, cost 2)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gothic Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Gothic Tower you control, gain ① this turn.\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Palliburrie Bats — Minion (Beast), cost 2, needs 1 air. 2 power. Airborne, Burrowing\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n  Tooth Faeries — Minion (Faerie), cost 2, needs 1 air. 2 power. Airborne / At the start of your turn, tap target nearby enemy.\n\nRECENT EVENTS:\n  Necromancer is at death's door!\n  Mobbed Court is struck for 2.\n  Interrogator moves to b1.\n  You casts Phase Assassin.\n  Tooth Faeries takes 1 damage.\n  You gains 1 life (now 16).\n  Phase Assassin melts into the void.\n  Tooth Faeries moves to b2.\n  — Turn 18: Computer —\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to DRAW a site from the atlas",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "2. Necromancer at d1 moves to c1 and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "3. Barging Barghest at d2 moves to e2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "4. Barging Barghest at d2 changes layer to surface  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "5. Barging Barghest at d2 moves to c2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "6. Barging Barghest at d2 moves to e3 (void)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "7. Barging Barghest at d2 moves to e2 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Phase Assassin]",
+     "8. Barging Barghest at d2 moves to d3 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest]",
+     "9. Barging Barghest at d2 moves to c2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "10. Barging Barghest at d2 moves to c2 and ATTACKS Stygian Archers (enemy) at c2 {may be defended by: Phase Assassin (3)}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Stygian Archers]",
+     "11. Barging Barghest at d2 moves to c1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "12. Skeleton at d1 moves to c1 and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Skeleton]",
+     "13. CAST Gift of the Serpent targeting Barging Barghest at d2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "14. CAST Gift of the Serpent targeting Skeleton at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "15. CAST Vile Imp at c1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "16. CAST Vile Imp at c1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "17. CAST Vile Imp at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "18. CAST Vile Imp at d1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "19. CAST Vile Imp at b2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "20. CAST Vile Imp at d2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "21. CAST Vile Imp at d2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "22. Avatar: tap to DRAW a site from the atlas  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]  <- the search engine's choice",
+     "23. ABILITY \"raise\" of Necromancer at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]"
+    ],
+    "notes": "Your earlier turns — turn 14: Play Remote Desert at b2 to kill skeleton and Falconer, then reassess for Vile Imp. | turn 16: Summon Barghest underground at d2 as the engine suggests, then reassess.",
+    "result": "claude",
+    "ms": 7318,
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "picked": [
+     "CAST Gift of the Serpent targeting Skeleton at d1"
+    ],
+    "plan": "Give the Skeleton Lethal, then use it to kill Phase Assassin. Then use Vile Imp to kill the Bats."
+   },
+   {
+    "turn": 18,
+    "position": "Turn 18. It is YOUR turn (main phase).\nYou: 2 mana available; threshold 4 fire; 2 cards in hand; spellbook 50, atlas 24, cemetery 10.\nOpponent: threshold 7 air; 3 cards in hand (hidden); spellbook 46, atlas 23, cemetery 6.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n      ENEMY Interrogator at d4 — Avatar, life 16; TAPPED; spellcaster; carrying Ring of Morrigan, Toolbox\n  c4: Mountain Peaks (opponent's)\n  d3: Gothic Tower (opponent's)\n      ENEMY Tooth Faeries at d3 — 2 power; TAPPED; airborne\n  c3: The Manor at Daperyll Hill (opponent's)\n  b3: Wuthering Heights (opponent's)\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n      YOUR Barging Barghest at d2 (underground) — 3 power; untapped; movement 1, voidwalk, burrowing\n  c2: Rubble (opponent's)\n      ENEMY Stygian Archers at c2 — 3 power; TAPPED; ranged 1, burrowing\n  b2: Remote Desert (yours)\n  d1: Hellmouth (yours)\n      YOUR Necromancer at d1 — Avatar, life 0 — AT DEATH'S DOOR; untapped; spellcaster\n      YOUR Skeleton at d1 — 1 power; untapped; lethal, burrowing\n  c1: Mobbed Court (yours)\n      ENEMY Phase Assassin at c1 — 3 power; untapped; voidwalk\n      ENEMY Palliburrie Bats at c1 — 2 power; TAPPED; airborne, burrowing\n  b1: Rubble (opponent's)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Phase Assassin (3), Palliburrie Bats (2)\n\nYOUR HAND:\n  Vile Imp (Minion, cost 2)\n  Sinterfee (Minion, cost 2)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gothic Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Gothic Tower you control, gain ① this turn.\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Palliburrie Bats — Minion (Beast), cost 2, needs 1 air. 2 power. Airborne, Burrowing\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n  Tooth Faeries — Minion (Faerie), cost 2, needs 1 air. 2 power. Airborne / At the start of your turn, tap target nearby enemy.\n\nRECENT EVENTS:\n  Interrogator moves to b1.\n  You casts Phase Assassin.\n  Tooth Faeries takes 1 damage.\n  You gains 1 life (now 16).\n  Phase Assassin melts into the void.\n  Tooth Faeries moves to b2.\n  — Turn 18: Computer —\n  Computer draws a card from their spellbook.\n  Computer casts Gift of the Serpent.\n  Computer draws a card from their spellbook.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) Avatar: tap to DRAW a site from the atlas",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "2. Necromancer at d1 moves to c1 and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "3. Barging Barghest at d2 moves to e2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "4. Barging Barghest at d2 changes layer to surface  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "5. Barging Barghest at d2 moves to c2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "6. Barging Barghest at d2 moves to e3 (void)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "7. Barging Barghest at d2 moves to e2 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Phase Assassin]",
+     "8. Barging Barghest at d2 moves to d3 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest]",
+     "9. Barging Barghest at d2 moves to c2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "10. Barging Barghest at d2 moves to c2 and ATTACKS Stygian Archers (enemy) at c2 {may be defended by: Phase Assassin (3)}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Stygian Archers]",
+     "11. Barging Barghest at d2 moves to c1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "12. Skeleton at d1 moves to c1 and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Skeleton; they lose Phase Assassin]",
+     "13. CAST Vile Imp at c1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "14. CAST Vile Imp at c1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "15. CAST Vile Imp at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "16. CAST Vile Imp at d1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "17. CAST Vile Imp at b2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "18. CAST Vile Imp at d2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "19. CAST Vile Imp at d2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "20. CAST Sinterfee at c1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "21. CAST Sinterfee at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "22. CAST Sinterfee at b2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "23. CAST Sinterfee at d2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "24. Avatar: tap to DRAW a site from the atlas  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]  <- the search engine's choice",
+     "25. ABILITY \"raise\" of Necromancer at d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]"
+    ],
+    "notes": "Your earlier turns — turn 14: Play Remote Desert at b2 to kill skeleton and Falconer, then reassess for Vile Imp. | turn 16: Summon Barghest underground at d2 as the engine suggests, then reassess.\nThis turn so far — Give the Skeleton Lethal, then use it to kill Phase Assassin. Then use Vile Imp to kill the Bats.",
+    "result": "claude",
+    "ms": 5497,
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "picked": [
+     "Skeleton at d1 moves to c1 and ATTACKS Phase Assassin (enemy) at c1 {no defender in reach}",
+     "CAST Vile Imp at c1"
+    ],
+    "plan": "Skeleton (lethal) kills Phase Assassin, then Vile Imp at c1 to blast the Bats and guard the Avatar."
+   },
+   {
+    "turn": 18,
+    "position": "Turn 18. It is YOUR turn (main phase).\nYou: 0 mana available; threshold 4 fire; 2 cards in hand; spellbook 50, atlas 23, cemetery 10.\nOpponent: threshold 7 air; 3 cards in hand (hidden); spellbook 46, atlas 23, cemetery 7.\n\nBOARD (a1 = your back-left corner; rows 1-2 are your side, rows 3-4 the opponent's; squares not listed are void):\n  d4: Lone Tower (opponent's)\n      ENEMY Interrogator at d4 — Avatar, life 16; TAPPED; spellcaster; carrying Ring of Morrigan, Toolbox\n  c4: Mountain Peaks (opponent's)\n  d3: Gothic Tower (opponent's)\n      ENEMY Tooth Faeries at d3 — 2 power; TAPPED; airborne\n  c3: The Manor at Daperyll Hill (opponent's)\n  b3: Wuthering Heights (opponent's)\n  e2: Cloud City (opponent's)\n  d2: Red Desert (yours)\n      YOUR Barging Barghest at d2 (underground) — 3 power; untapped; movement 1, voidwalk, burrowing\n  c2: Rubble (opponent's)\n      ENEMY Stygian Archers at c2 — 3 power; TAPPED; ranged 1, burrowing\n  b2: Remote Desert (yours)\n  d1: Hellmouth (yours)\n      YOUR Necromancer at d1 — Avatar, life 0 — AT DEATH'S DOOR; TAPPED; spellcaster\n  c1: Mobbed Court (yours)\n      ENEMY Palliburrie Bats at c1 — 2 power; TAPPED; airborne, burrowing\n      YOUR Vile Imp at c1 — 2 power; untapped; summoning sick; burrowing\n  b1: Rubble (opponent's)\n\nTHREAT: enemy units one step from your Avatar (they can attack it next turn unless you leave an untapped defender within a step of it): Palliburrie Bats (2)\n\nYOUR HAND:\n  Sinterfee (Minion, cost 2)\n  Court of Equity (Site, cost 0)\n\nCARD TEXT of what is in play:\n  Cloud City — Site, cost 0, needs 1 air. (A)(A)(A) — Once on your turn, this site may fly to a nearby void.\n  Gothic Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Gothic Tower you control, gain ① this turn.\n  Interrogator — Avatar, cost 0. Tap → Play or draw a site. / Whenever an ally strikes an enemy Avatar, draw a spell unless they pay 3 life.\n  Lone Tower — Site, cost 0, needs 1 air. Genesis → If this is the only Lone Tower you control, gain ① this turn. [impact +1.5]\n  Mountain Peaks — Site, cost 0, needs 2 air. (no text)\n  Palliburrie Bats — Minion (Beast), cost 2, needs 1 air. 2 power. Airborne, Burrowing\n  Phase Assassin — Minion (Mortal), cost 3, needs 2 air. 3 power. Voidwalk / Whenever Phase Assassin enters the void, he gains Stealth.\n  Stygian Archers — Minion (Undead), cost 3, needs 2 air. 3 power. Ranged / Whenever Stygian Archers kill an enemy, summon a Skeleton token where it died.\n  The Manor at Daperyll Hill — Site, cost 0, needs 1 air. (A)(A)(A)(A) — Once on your turn, this may deal 3 damage to target enemy here to heal you 3.\n  Tooth Faeries — Minion (Faerie), cost 2, needs 1 air. 2 power. Airborne / At the start of your turn, tap target nearby enemy.\n\nRECENT EVENTS:\n  Computer casts Gift of the Serpent.\n  Computer draws a card from their spellbook.\n  Skeleton moves to c4.\n  Skeleton attacks Phase Assassin!\n  Phase Assassin takes 1 damage.\n  Skeleton takes 3 damage.\n  Phase Assassin dies. (killed by Skeleton)\n  Skeleton dies. (killed by Phase Assassin)\n  Computer casts Vile Imp.\n  Computer draws a card from their atlas.\n\nTHE SEARCH ENGINE'S PLAN FOR THIS TURN (its best line; a tactical suggestion, not an order):\n  1) END YOUR TURN",
+    "moves": [
+     "1. END YOUR TURN  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]  <- the search engine's choice",
+     "2. Barging Barghest at d2 changes layer to surface  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "3. Barging Barghest at d2 moves to d1 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "4. Barging Barghest at d2 moves to c2 (underground)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "5. Barging Barghest at d2 moves to e3 (void)  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "6. Barging Barghest at d2 moves to e2 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Phase Assassin]",
+     "7. Barging Barghest at d2 moves to d3 and ATTACKS THE SITE there {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest]",
+     "8. Barging Barghest at d2 moves to d1  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "9. Barging Barghest at d2 moves to c2  [then their reply: YOUR AVATAR DIES; eval +0 vs passing]",
+     "10. Barging Barghest at d2 moves to c2 and ATTACKS Stygian Archers (enemy) at c2 {no defender in reach}  [then their reply: YOUR AVATAR DIES; eval +0 vs passing; you lose Barging Barghest; they lose Stygian Archers]"
+    ],
+    "notes": "Your earlier turns — turn 14: Play Remote Desert at b2 to kill skeleton and Falconer, then reassess for Vile Imp. | turn 16: Summon Barghest underground at d2 as the engine suggests, then reassess.\nThis turn so far — Skeleton (lethal) kills Phase Assassin, then Vile Imp at c1 to blast the Bats and guard the Avatar.",
+    "result": "claude",
+    "ms": 8115,
+    "engine": "END YOUR TURN",
+    "picked": [
+     "Barging Barghest at d2 moves to d1"
+    ],
+    "plan": "Move the Barghest next to the Avatar so it has two untapped guards, since Tooth Faeries can only tap one."
+   }
+  ]
+ },
+ "replay": {
+  "replayVersion": 1,
+  "createdAt": 1796768975312,
+  "mode": "bot",
+  "decks": [
+   {
+    "name": "Aerator Siege",
+    "avatar": "Interrogator",
+    "spellbook": {
+     "Amethyst Core": 1,
+     "Torshammar Trinket": 1,
+     "Ring of Morrigan": 1,
+     "Highland Princess": 1,
+     "Blink": 1,
+     "Highland Falconer": 2,
+     "Lightning Bolt": 3,
+     "Magic Missiles": 3,
+     "Palliburrie Bats": 1,
+     "Skeleton Mage": 2,
+     "Toolbox": 3,
+     "Tooth Faeries": 2,
+     "Vampire Bats": 2,
+     "Sissi Marksmen": 3,
+     "The White Death": 1,
+     "Gibbous Nightgaunts": 3,
+     "Grapple Shot": 2,
+     "Phase Assassin": 3,
+     "Sphere of Animosity": 1,
+     "Stygian Archers": 3,
+     "Sturmgeist": 2,
+     "The Hexham Haunts": 1,
+     "Avenging Angel": 1,
+     "Bane of Aventis": 1,
+     "Char Omphalos": 1,
+     "Gyre Hippogriffs": 3,
+     "Rolling Boulder": 2,
+     "Skirmishers of Mu": 1,
+     "The Black Plague": 1,
+     "Witherwing Hero": 1,
+     "Daperyll Vampire": 2,
+     "Hounds of Ondaros": 1,
+     "Legion of Gall": 1,
+     "Whirling Blades": 2,
+     "Arcane Barrage": 1
+    },
+    "atlas": {
+     "Bottomless Pit": 2,
+     "Cloud City": 1,
+     "Darkest Dungeon": 1,
+     "Dark Tower": 2,
+     "Free City": 1,
+     "Gothic Tower": 2,
+     "Lone Tower": 2,
+     "Mirror Realm": 1,
+     "Mountain Peaks": 3,
+     "Old Mortimer's Den": 1,
+     "Open Mausoleum": 2,
+     "Perilous Bridge": 2,
+     "River Rapids": 2,
+     "The Manor at Daperyll Hill": 1,
+     "The Void": 1,
+     "Updraft Ridge": 3,
+     "Watchtower": 1,
+     "Wuthering Heights": 2
+    },
+    "collection": {
+     "Zap!": 1,
+     "Blink": 1,
+     "Disenchant": 1,
+     "Displace": 1,
+     "Lightning Bolt": 1,
+     "Grapple Shot": 1,
+     "Murder of Crows": 1,
+     "Raise Militia": 1,
+     "Arc Lightning": 1,
+     "Highland Clansmen": 1
+    },
+    "id": "starter:Aerator Siege"
+   },
+   {
+    "name": "Fire Necromancer (Siege 5th)",
+    "avatar": "Necromancer",
+    "spellbook": {
+     "Saracen Raiders": 3,
+     "Colicky Dragonettes": 3,
+     "Siege Giant": 3,
+     "Redcap Powries": 3,
+     "Barging Barghest": 2,
+     "Quarrelsome Kobolds": 3,
+     "War Horse": 3,
+     "Vile Imp": 4,
+     "Infiltrate": 2,
+     "Firebolts": 2,
+     "Torshammar Trinket": 3,
+     "Blaze of Glory": 1,
+     "Ring of Morrigan": 1,
+     "Toolbox": 3,
+     "Jihad": 1,
+     "Gift of the Serpent": 3,
+     "Snapjaw Raptor": 2,
+     "Redmane Hyena": 3,
+     "Sinterfee": 3,
+     "Clamor of Harpies": 3,
+     "Khamaseen Mummy": 1,
+     "Rolling Boulder": 3,
+     "Lava Flow": 1,
+     "Wild Fanatic": 4,
+     "Morgana le Fay": 1
+    },
+    "atlas": {
+     "Court of Equity": 2,
+     "Mobbed Court": 2,
+     "Mirror Realm": 1,
+     "Wuthering Heights": 2,
+     "Temple of Moloch": 1,
+     "Red Desert": 4,
+     "Sinkhole": 2,
+     "River of Blood": 3,
+     "Bureau of Occult Control": 2,
+     "Garden of Eden": 1,
+     "Boulevard of Bones": 1,
+     "Rift Valley": 2,
+     "Active Volcano": 2,
+     "Remote Desert": 4,
+     "Hellmouth": 1
+    },
+    "collection": {
+     "Bury": 1,
+     "Dispel": 1,
+     "Minor Explosion": 1,
+     "Detonate": 1,
+     "Vandal Imp": 1,
+     "Flame Strike": 1,
+     "Gift of the Serpent": 1,
+     "Firebolts": 1,
+     "Boil": 1,
+     "Pit Vipers": 1
+    },
+    "id": "starter:Fire Necromancer (Siege 5th)"
+   }
+  ],
+  "names": [
+   "You",
+   "Computer"
+  ],
+  "seed": 1254337654,
+  "firstPlayer": 0,
+  "clock": null,
+  "secondSeer": false,
+  "actions": [
+   {
+    "seat": 1,
+    "action": {
+     "t": "mulligan",
+     "back": [
+      "c130",
+      "c173"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "mulligan",
+     "back": [
+      "c80",
+      "c86",
+      "c42"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p186",
+     "choice": "c75"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p188",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p189",
+     "choice": "c159"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p193",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c85",
+     "x": 2,
+     "y": 1
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p195",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c167",
+     "x": 2,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p197",
+     "choice": []
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c121",
+     "casterId": "u94",
+     "targets": [],
+     "extra": {
+      "direction": "s"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u192",
+     "path": [
+      {
+       "x": 2,
+       "y": 2,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p198",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c92",
+     "x": 3,
+     "y": 1
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c41",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 1,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p201",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c142",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 2,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c185",
+     "x": 1,
+     "y": 3
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p206",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c65",
+     "x": 1,
+     "y": 1
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "u200",
+     "ability": "ranged",
+     "extra": {
+      "direction": "n"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p208",
+     "choice": [
+      "u202"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c48",
+     "casterId": "u2",
+     "at": {
+      "x": 3,
+      "y": 1,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u211",
+     "path": [
+      {
+       "x": 2,
+       "y": 2,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s196"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p212",
+     "choice": []
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p213",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c160",
+     "x": 1,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p215",
+     "choice": {
+      "x": 2,
+      "y": 2
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p216",
+     "choice": []
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c100",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 2,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u192",
+     "path": [
+      {
+       "x": 2,
+       "y": 1,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s194"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p220",
+     "choice": "n"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p221",
+     "choice": [
+      "u210"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p222",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "s194",
+     "ability": "feast"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p223",
+     "choice": [
+      "u192"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "u200",
+     "ability": "ranged",
+     "extra": {
+      "direction": "n"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p224",
+     "choice": [
+      "u217"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u211",
+     "path": [
+      {
+       "x": 2,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p227",
+     "choice": [
+      "u205"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p228",
+     "choice": false
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c37",
+     "casterId": "u2",
+     "at": {
+      "x": 3,
+      "y": 3,
+      "region": "void"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c72",
+     "x": 1,
+     "y": 0
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c43",
+     "casterId": "u2",
+     "at": {
+      "x": 1,
+      "y": 1,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "s207",
+     "ability": "fly"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p232",
+     "choice": {
+      "x": 0,
+      "y": 2
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p233",
+     "choice": "atlas"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c143",
+     "casterId": "u94",
+     "at": {
+      "x": 1,
+      "y": 3,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p235",
+     "choice": [
+      "u226"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p236",
+     "choice": true
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c169",
+     "x": 3,
+     "y": 3
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p240",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u200",
+     "path": [
+      {
+       "x": 3,
+       "y": 1,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c14",
+     "casterId": "u2",
+     "extra": {
+      "direction": "n"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p241",
+     "choice": [
+      "u239"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p242",
+     "choice": [
+      "u219"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p243",
+     "choice": [
+      "u94"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u231",
+     "path": [
+      {
+       "x": 1,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u234"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u211",
+     "path": [],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p244",
+     "choice": "let them draw"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u229",
+     "path": [
+      {
+       "x": 2,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p245",
+     "choice": "let them draw"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c6",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 0,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p247",
+     "choice": "Ring of Morrigan"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c5",
+     "casterId": "u2",
+     "extra": {
+      "giveTo": "u2"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "draw"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p249",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c108",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 2,
+      "region": "underground"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c129",
+     "casterId": "u94",
+     "extra": {
+      "giveTo": "u250"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "draw"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p252",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c71",
+     "x": 1,
+     "y": 1
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u211",
+     "path": [],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p254",
+     "choice": [
+      "u250"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p255",
+     "choice": false
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "pickUp",
+     "unitId": "u229",
+     "artifactIds": [
+      "a251"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u229",
+     "path": [],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p256",
+     "choice": "let them draw"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "activate",
+     "sourceId": "a251",
+     "ability": "rummage"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p257",
+     "choice": "Raise Militia"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c8",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 1,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p265",
+     "choice": [
+      "u246"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p267",
+     "choice": "Palliburrie Bats"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p269",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "play",
+     "cardId": "c182",
+     "x": 3,
+     "y": 2
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p271",
+     "choice": [
+      "s194"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c116",
+     "casterId": "u94",
+     "at": {
+      "x": 1,
+      "y": 3,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "s237",
+     "ability": "collapse",
+     "targets": [
+      "s196"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p279",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u200",
+     "path": [
+      {
+       "x": 3,
+       "y": 2,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s270"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u229",
+     "path": [],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p280",
+     "choice": [
+      "u274"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p281",
+     "choice": false
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u268",
+     "path": [
+      {
+       "x": 3,
+       "y": 2,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s270"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u264",
+     "path": [
+      {
+       "x": 1,
+       "y": 2,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s214"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p282",
+     "choice": [
+      "u272"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u262",
+     "path": [
+      {
+       "x": 1,
+       "y": 2,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u272"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c23",
+     "casterId": "u2",
+     "at": {
+      "x": 2,
+      "y": 1,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c19",
+     "casterId": "u2",
+     "extra": {
+      "giveTo": "u2"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p284",
+     "choice": [
+      "u283"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "avatarSite",
+     "mode": "draw"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p286",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c107",
+     "casterId": "u94",
+     "at": {
+      "x": 1,
+      "y": 2,
+      "region": "underground"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u94",
+     "path": [
+      {
+       "x": 1,
+       "y": 3,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "activate",
+     "sourceId": "u94",
+     "ability": "raise"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p290",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u200",
+     "path": [
+      {
+       "x": 2,
+       "y": 2,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u268",
+     "path": [
+      {
+       "x": 2,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "site": "s190"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u2",
+     "path": [
+      {
+       "x": 1,
+       "y": 0,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c35",
+     "casterId": "u2",
+     "at": {
+      "x": 0,
+      "y": 3,
+      "region": "void"
+     }
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p291",
+     "choice": [
+      "u283"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u283",
+     "path": [
+      {
+       "x": 1,
+       "y": 1,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p293",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c134",
+     "casterId": "u94",
+     "targets": [
+      "u289"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u289",
+     "path": [
+      {
+       "x": 2,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u229"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "castSpell",
+     "cardId": "c115",
+     "casterId": "u94",
+     "at": {
+      "x": 2,
+      "y": 3,
+      "region": "surface"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "avatarSite",
+     "mode": "draw"
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u287",
+     "path": [
+      {
+       "x": 1,
+       "y": 2,
+       "region": "surface"
+      },
+      {
+       "x": 1,
+       "y": 3,
+       "region": "surface"
+      }
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "endTurn"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p295",
+     "choice": "spellbook"
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u268",
+     "path": [
+      {
+       "x": 1,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p296",
+     "choice": [
+      "u294"
+     ]
+    }
+   },
+   {
+    "seat": 1,
+    "action": {
+     "t": "prompt",
+     "promptId": "p297",
+     "choice": false
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "moveAttack",
+     "unitId": "u292",
+     "path": [
+      {
+       "x": 1,
+       "y": 3,
+       "region": "surface"
+      }
+     ],
+     "attack": {
+      "unit": "u94"
+     }
+    }
+   }
+  ],
+  "winner": 0
+ }
+}
