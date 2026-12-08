@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T14:42:15.229Z",
+ "savedAt": "2026-12-08T14:42:38.226Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "Computer",
@@ -767,6 +767,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game turned on Pathfinder's life total. Your own sites cost you 3 life twice, the avatar was at 0 life from turn 18, and a Rolling Boulder push finished it on turn 23, one turn after your Legion put the Computer's avatar at 0 as well.\n\nKey moments:\n- Turn 10 (you): Infiltrate on Daperyll Vampire failed. The Computer's Watchtower spotted it and it returned to its owner. On turn 11 the Vampire hit Wizard's Den for 4, the Computer's score jumped by about 200, and your Infiltrate was spent for nothing. Checking for Watchtower before casting was the better play.\n- Turns 16 and 18 (you): Sinkhole took you from 8 to 5 life, and Lightning Bolt then took you to 2. On turn 18, at 2 life, you played Mismanaged Mortuary and it dealt another 3, leaving you at 0. Skipping the site, if the game lets you, would have kept you at 2.\n- Turn 18 (you): You cast Courtesan Thaïs while at 0 life. The Computer played your turn 20, moved Pathfinder, and sent your Hyena, Thaïs and Legion into d2, where the Legion's damage killed the Hyena and Thaïs. The score went to 1500 the next turn.\n- Turn 22: The Computer was at 0 life after your Legion hit, but you didn't finish it. The log is too thin to say whether you had a way to deal the last point of damage.\n\nFor you: when you are at 3 life or less, stop playing sites that damage your avatar, and don't cast cards that hand your turn to the opponent. Count your own damage sources before each site drop.\n\nFor the bot: it leaves Watchtower exposed to a big Legion hit repeatedly, and its avatar fell to 0 life while Interrogator stayed in play. It did find the Boulder-push kill at the end, so its close-out tactics are decent. I don't see a clear rules mistake by the simulator. Disintegrate hitting your own Legion on turn 22 looks odd, but the log doesn't show whether you chose that target.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796740223295,
