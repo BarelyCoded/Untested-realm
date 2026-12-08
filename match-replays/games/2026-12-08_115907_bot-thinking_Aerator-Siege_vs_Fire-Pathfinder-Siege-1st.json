@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T12:13:17.882Z",
+ "savedAt": "2026-12-08T12:13:37.096Z",
  "codeCommit": "f9dd3cc",
  "finished": true,
  "winner": "You",
@@ -901,6 +901,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by the human's steady lead in site and minion pressure. The Computer's score stayed negative every turn, and its avatar was run down to death's door by repeated attacks on its sites, finished by a Lightning Bolt on turn 28.\n\nKey moments:\n- Turn 20: You sent Sturmgeist and Palliburrie Bats at River of Flame and Plague Pits. Hitting sites drained the Computer from 14 to 8 life while it was not defending, which was the right approach.\n- Turn 22: You committed Sissi Marksmen and Skeleton Mage and left Sturmgeist and the Bats on the surface. On turn 23 Supervolcano killed all four (and the Computer's own Thaïs). The engine agrees the Computer's first move was correct. The log doesn't show whether you could see the trap, so I can't say it was a clear mistake. It was still an expensive overextension.\n- Turn 25: The Computer sacrificed Vesuvius to kill Avenging Angel and The Hexham Haunts, but the blast also hit its own Pathfinder, dropping it from 4 to 1 life. That was poor for the Computer.\n- Turn 21: The Computer cast Siege Giant at a3 where the engine preferred a2. The Giant died the next turn to Legion of Gall.\n\nFor you: Before filling the board, count the known threats. Pathfinder had been playing a Volcanic Eruption trap and other sites since turn 9. Keep a minion or two in hand or off the surface when a board wipe is plausible. You also took back plays on turns 13, 14 and 20. Think a line through first so you spend less on corrections.\n\nFor the bot: It ignores its own life total when using area damage (the turn 25 Vesuvius). It also let site attacks take it from 14 to 6 life with almost no defenders, and its turn 27 Snapjaw Raptor was spotted at once by Hounds of Ondaros (the engine would have placed it at d1, not e2). I saw no clear simulator rules errors. The Quarrelsome Kobolds dying to \"Quarrelsome Kobolds\" on turn 13 looks odd, but the log is too thin to judge it.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796731147057,
