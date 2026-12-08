@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T14:16:03.804Z",
+ "savedAt": "2026-12-08T14:16:22.988Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
@@ -725,6 +725,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by a race: you fell to 4 life, but flyers and Hounds of Ondaros got the Computer's Pathfinder to 0 life on turn 19, and a death blow finished it on turn 21.\n\nKey moments:\n- Turns 10-14 (your error): Snapjaw Raptor's stealth attacks on Cloud City cost you 2, 5 and 2 life. On turn 13 you took back the Cloud City flight and left it where the Raptor could hit it, then lost 2 more on turn 14. You only moved it and killed the Raptor with Grapple Shot on turn 15. Moving it a turn or two earlier, or killing the Raptor sooner, would have saved about 7 life.\n- Turn 13 (your trade): Phase Assassin for Boudicca and Gibbous Nightgaunts for Colicky Dragonettes were even trades. They left you with fewer bodies while the Computer's damage kept coming, and the score swung +89 to the Computer.\n- Turn 16 (Computer, good play): Redcap Powries hit Open Mausoleum for 3 and put you at 4. You answered it on turn 17.\n- Turns 17-19 (your best stretch): Hounds killed Redcap Powries, then Hippogriffs and Sturmgeist went at the avatar and took it to 0. You also killed War Horse on turn 19.\n\nFor you: keep sites that can be hit by stealth minions out of reach, or move them before the damage lands, and don't take back a defensive move. At 7 life your only margin was that the Computer had few threats left.\n\nFor the bot: it let the avatar sit at 5 life and then 0 with no defenders. On turns 18 and 20 it cast War Horse, Ring of Morrigan and Redmane Hyena instead of protecting it. The engine re-check chose the same first moves on turns 2, 18 and 20, so I can't say what the better play was. I see no clear rules mistakes. Two oddities: the log credits kills to \"Interrogator\" (apparently your avatar's name), and it lists \"Volcanic Eruption\" as the target of a Hounds attack.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796738784074,
