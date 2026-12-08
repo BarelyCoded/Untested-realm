@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-08T14:29:42.739Z",
+ "savedAt": "2026-12-08T14:30:01.107Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "Computer",
@@ -750,6 +750,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The Computer won the development race: it reached 9 sites against your 6 and kept adding minions while your hand shrank to one card. Your avatar was then worn down through site attacks.\n\nKey moments:\n- Turn 6-7: Phase Assassin hit the Pathfinder for 3 with Stealth, then sat at d3 next to it and died to Firebolts on turn 7. The 3-point trade of life for a minion favoured the Computer. The log doesn't show whether you had a safer follow-up, so I can't say what was better.\n- Turn 10-11: You cast Sturmgeist and it died the next turn to the Combusting Busts trap (3 damage to each unit at an adjacent location). That trap had been visible since turn 7. Holding the unit back or keeping it away from adjacency was better. This was your error.\n- Turn 12-13 (+222 swing): You spent your turn on Highland Princess, Ring of Morrigan and Toolbox. Redmane Hyena killed the Princess on turn 13, and Saracen Raiders followed, so the engine score jumped. Your development was too thin to hold the board. The better play was to keep a blocker or defender in place.\n- Turns 17-21: Rebecks was left alive and hit Updraft Ridge for 4 on turns 19 and 21. Those hits took your life from 9 to 0. Spending turn 18 on lifegain and Phase Assassin, rather than killing or walling Rebecks, was the missed chance.\n\nFor you: after a three-card mulligan you cannot afford to trade cards for single hits or to leave your sites exposed. Count which of your sites an enemy minion can reach, and answer a repeated attacker like Rebecks before you add more value.\n\nFor the bot: it plays well here. Two small weaknesses:\n- It played Funeral Pyre with an empty cemetery (\"consumes 0 cards\") and gained nothing from it.\n- It left its life at 11 from turn 12 and never faced pressure on it.\n\nI don't see any clear rules mistake by the simulator. Your avatar staying alive at 0 life (\"death's door\") looks like intended behaviour.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796739688841,
