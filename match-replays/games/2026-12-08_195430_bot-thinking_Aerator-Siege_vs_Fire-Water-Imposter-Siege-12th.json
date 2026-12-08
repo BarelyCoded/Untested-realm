@@ -1,11 +1,571 @@
 {
- "savedAt": "2026-12-08T20:01:28.945Z",
+ "savedAt": "2026-12-08T20:01:30.628Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
  "turns": 15,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 15,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -279
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -136
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -276
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -219
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     5,
+     0
+    ],
+    "score": -323
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     17
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     4
+    ],
+    "score": -170
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     14
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -300
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     18,
+     14
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     5
+    ],
+    "score": -149
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     18,
+     11
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -404
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     16,
+     11
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     2
+    ],
+    "score": -353
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     16,
+     6
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     11,
+     0
+    ],
+    "score": -696
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     16,
+     6
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": -536
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     11,
+     0
+    ],
+    "score": -1255
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     8,
+     2
+    ],
+    "score": -810
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     16,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     8,
+     0
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 4,
+    "player": 1,
+    "change": -83,
+    "log": [
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Updraft Ridge at (3,2).",
+     "You casts Sissi Marksmen.",
+     "— Turn 4: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mirror Realm at (3,3).",
+     "The Mirror Realm becomes a perfect image of Updraft Ridge.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Ironclad from the collection and dons their face."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "change": -104,
+    "log": [
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Vile Imp moves to d2.",
+     "Vile Imp attacks Wuthering Heights!",
+     "You loses 2 life (now 18).",
+     "Wuthering Heights is struck for 2.",
+     "Computer casts Colicky Dragonettes.",
+     "Computer plays River of Blood at (2,4).",
+     "Sturmgeist takes 1 damage.",
+     "— Turn 9: You —",
+     "You draws a card from their spellbook.",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Grapple Shot.",
+     "Vile Imp takes 1 damage.",
+     "River of Blood reduces the healing: 1 → 0.",
+     "Colicky Dragonettes takes 3 damage.",
+     "Colicky Dragonettes dies. (killed by Sturmgeist)",
+     "Sturmgeist attacks Imposter!",
+     "Imposter takes 1 damage (life 13).",
+     "The Imposter's mask of Ironclad cracks and falls away.",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Imposter.",
+     "Imposter takes 2 damage (life 11).",
+     "You draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": -292,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays River of Blood at (1,4).",
+     "Vile Imp attacks Wuthering Heights!",
+     "You loses 2 life (now 16).",
+     "Wuthering Heights is struck for 2.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Sorcerer from the collection and dons their face.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You plays Dark Tower at (2,1).",
+     "Dark Tower hums with power: +① this turn.",
+     "Sissi Marksmen shoots Imposter.",
+     "Imposter takes 2 damage (life 9).",
+     "The Imposter's mask of Sorcerer cracks and falls away.",
+     "You draws a card from their spellbook.",
+     "Sturmgeist attacks Imposter!",
+     "Imposter takes 3 damage (life 6).",
+     "You draws a card from their spellbook.",
+     "You casts Gibbous Nightgaunts.",
+     "Vile Imp takes 1 damage.",
+     "2× River of Blood reduce the healing: 1 → 0.",
+     "You casts Phase Assassin.",
+     "Vile Imp takes 1 damage."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -559,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Pathfinder from the collection and dons their face.",
+     "Imposter: Play topmost atlas site adjacent & move there.",
+     "Pathfinder plays Thin Ice.",
+     "Computer plays Thin Ice at (4,4).",
+     "Computer casts Lugbog Cat.",
+     "CRACK — the ice gives way!",
+     "Phase Assassin drowns!",
+     "Phase Assassin dies.",
+     "Lugbog Cat drowns!",
+     "Lugbog Cat dies.",
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays The Manor at Daperyll Hill at (4,1).",
+     "Sissi Marksmen moves to d1.",
+     "Sturmgeist moves to d4.",
+     "Sturmgeist attacks Imposter!",
+     "Imposter takes 3 damage (life 3).",
+     "The Imposter's mask of Pathfinder cracks and falls away.",
+     "Computer loses 3 life (now 0).",
+     "Imposter is at death's door!",
+     "You casts Toolbox."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": -245,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redmane Hyena.",
+     "The Hyena swells with demonic marrow!",
+     "Computer casts Adept Illusionist.",
+     "Imposter moves to c4.",
+     "Imposter: Don a new mask (banish an Avatar from your collection).",
+     "🎭 The Imposter banishes Witch from the collection and dons their face.",
+     "CRACK — the ice gives way!",
+     "Sturmgeist drowns!",
+     "Sturmgeist dies.",
+     "Redmane Hyena drowns!",
+     "Redmane Hyena dies.",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "You casts Arcane Barrage.",
+     "Adept Illusionist takes 1 damage.",
+     "Adept Illusionist takes 1 damage.",
+     "Adept Illusionist dies.",
+     "Death blow! Imposter is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 10,
+    "played": [
+     "Avatar: tap to PLAY River of Blood at e1",
+     "Vile Imp at b3 stays and ATTACKS THE SITE there {no defender in reach}",
+     "ABILITY \"imposter:mask\" of Imposter at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Imposter at c1 moves to d1",
+    "same": false
+   },
+   {
+    "turn": 12,
+    "played": [
+     "ABILITY \"imposter:mask\" of Imposter at c1",
+     "ABILITY \"blaze\" of Imposter at c1",
+     "CAST Lugbog Cat at b1",
+     "END YOUR TURN"
+    ],
+    "engine": "Imposter at c1 moves to d1",
+    "same": false
+   },
+   {
+    "turn": 14,
+    "played": [
+     "CAST Redmane Hyena at b1",
+     "CAST Adept Illusionist at c2",
+     "Imposter at b1 moves to c1",
+     "ABILITY \"imposter:mask\" of Imposter at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Imposter at b1 moves to c1",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796759670184,
@@ -1263,6 +1823,16 @@
     "action": {
      "t": "prompt",
      "promptId": "p267",
+     "choice": [
+      "u94"
+     ]
+    }
+   },
+   {
+    "seat": 0,
+    "action": {
+     "t": "prompt",
+     "promptId": "p268",
      "choice": [
       "u94"
      ]
