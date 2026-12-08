@@ -83,6 +83,20 @@ export interface EvalWeights {
   standingThreat: number
   /** extra per point when none of my units can strike that minion back next turn */
   standingThreatUnanswered: number
+  /** LINE OF FIRE. Per point, for every enemy Ranged minion whose shot lands on my Avatar's square by the
+   *  engine's own rule (Sissi Marksmen across the top and bottom edges included): its damage, plus
+   *  `interrogationTax` when the enemy Avatar is an Interrogator. Counted tapped or not, because it shoots
+   *  again every turn, and worth about two turns of it: the Avatar steps out of the line once. 0 = off. */
+  lineOfFire: number
+  /** the share of that counted for a shooter that is not aimed now but would be after one step (its shot
+   *  comes a turn later, because moving taps it) */
+  lineOfFireReaim: number
+  /** the same for my Ranged minions lined up on the enemy Avatar (less: they still have to live to shoot) */
+  lineOfFireMine: number
+  /** flat extra per enemy shooter when my Avatar is at death's door (that shot ends the game) */
+  lineOfFireDeathsDoor: number
+  /** what an Interrogator's "draw a spell unless they pay 3 life" costs the struck Avatar, in life */
+  interrogationTax: number
   /** penalty for spending the avatar's Tap on a NON-site special ability (Sorcerer's "Draw a spell", …)
    *  instead of developing. HEAVY under 5 sites, moderate at 5, slight at 6, NOTHING above 6 (fully
    *  developed). Below 4 sites the bot never even considers it (a hard ban in moves.ts). */
@@ -231,6 +245,11 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   avatarAbroad: 60, // more than two site hits are worth (~24 each + pressure)
   standingThreat: 0, // off until a self-play test says otherwise
   standingThreatUnanswered: 0,
+  lineOfFire: 16,
+  lineOfFireReaim: 0.4,
+  lineOfFireMine: 6,
+  lineOfFireDeathsDoor: 250,
+  interrogationTax: 3,
   avatarTapWaste: 45, // Tap squandered on a non-site ability vs developing — heavy (>a card/site's worth) so
   //                     it beats even a strong Tap while developing; scaled ×1 <5 / ×0.5 at 5 / ×0.2 at 6 / 0 above 6
   pathfinderIdle: 50, // SEVERE — a Pathfinder that can blaze but doesn't is wasting a site play AND a board

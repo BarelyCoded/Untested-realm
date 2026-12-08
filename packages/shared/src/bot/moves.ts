@@ -235,6 +235,9 @@ function boardSig(s: GameState, keepTap?: { id: string; tapped: boolean }): stri
   return `${s.nextId}#${s.prompts.length}#${s.winner ?? ''}#${pl}#${u}#${a}#${st}#${Object.keys(s.auras).length}#${JSON.stringify(s.flow ?? null, (k, v) => (FLOW_NOISE.has(k) ? undefined : v))}`
 }
 
+/** Switches for strength tests only (new against old in one process); all on in play. */
+export const moveGenSwitches = { rangedShots: true }
+
 /**
  * Every legal action for `player` right now, with the resulting state.
  * Handles the three decision contexts: an open prompt, the mulligan, and the main phase.
@@ -426,6 +429,21 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
     // a face-down trap of mine (the bot only ever sees its OWN traps' real names) can be sprung
     if (state.sites[src.id]?.trap?.realName && canActivate(state, me, src.id, 'trap:spring') === null) {
       push({ t: 'activate', sourceId: src.id, ability: 'trap:spring' })
+    }
+  }
+
+  // ── Ranged shots ("Tap → shoot a projectile": every Ranged unit has it). It is built into the engine and
+  //     not a scripted ability, so the loop above never listed it: the computer never fired a shot, and its
+  //     model of the opponent's turn never expected one (Sissi Marksmen shot its Avatar across the realm's
+  //     edge turn after turn while it stood still). A shot that flies off and hits nothing only taps the
+  //     shooter, so it is not a move. ──
+  if (moveGenSwitches.rangedShots) for (const u of myUnits) {
+    if (timeUp()) return out
+    if (!effKeywords(state, u).ranged) continue
+    for (const direction of ['n', 's', 'e', 'w']) {
+      const a: Action = { t: 'activate', sourceId: u.id, ability: 'ranged', extra: { direction } }
+      const next = tryAction(state, player, a)
+      if (next && boardSig(next) !== (baseSig ??= boardSig(state)) && boardSig(next, { id: u.id, tapped: false }) !== baseSig) out.push({ action: a, next })
     }
   }
 

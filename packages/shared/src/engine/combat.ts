@@ -1496,51 +1496,27 @@ registerCont('ranged:origin', (state, ctx: { unitId: string; player: PlayerId; d
   if (sq && typeof sq.x === 'number' && typeof sq.y === 'number') shootProjectile(state, ctx.player, ctx.unitId, ctx.dir, { x: sq.x, y: sq.y })
 })
 
-export function shootProjectile(state: GameState, player: PlayerId, unitId: string, direction: Direction, origin?: { x: number; y: number }, opts?: { skipTapCheck?: boolean }): string | null {
-  const unit = state.units[unitId]
-  if (!unit) return 'No such unit.'
-  if (unit.controller !== player) return 'Not your unit.'
+/** The flight of a Ranged shot by `unit` in `direction`: the squares it reaches in order (its own first),
+ *  and the units it can hit on the first of them that holds any (the shooter picks among several; none
+ *  when the shot flies off). It changes nothing, so the computer's evaluation can ask who stands in a
+ *  shooter's line of fire by the engine's own rule. */
+export function rangedShotTrace(state: GameState, unit: UnitState, direction: Direction, origin?: { x: number; y: number }): { squares: { x: number; y: number }[]; lands: UnitState[] } {
+  const player = unit.controller
   const kw = effKeywords(state, unit)
-  if (!kw.ranged) return `${unit.name} has no Ranged ability.`
-  if (isDisabled(state, unit)) return `${unit.name} is disabled.`
-  // skipTapCheck: a bonus ranged strike taken DURING a Move (Skirmishers of Mu) — the unit already
-  // tapped to move, so it neither re-checks nor re-taps; it just looses the shot.
-  if (!opts?.skipTapCheck) {
-    if (!canTap(state, unit)) return unit.tapped ? `${unit.name} is already tapped.` : `${unit.name} has summoning sickness.`
-    tapUnit(state, unit)
-  }
-  breakStealth(state, unit)
-  // both-player reveal: golden shooter + "<card> shoots!" over its (glowing) site (like a cast).
-  beginAreaReveal(state, undefined, unit.name, unitId, false)
-  markRevealShoots(state)
-  sealAbilityReveal(state, `${unit.name} shoots!`)
-
   // an oversized/stretched shooter fires from a CHOSEN occupied square (origin); the unit itself stays put
   const ox = origin?.x ?? unit.x
   const oy = origin?.y ?? unit.y
+  const squares = [{ x: ox, y: oy }]
   const dx = direction === 'e' ? 1 : direction === 'w' ? -1 : 0
   const dy = direction === 'n' ? 1 : direction === 's' ? -1 : 0
   // Truesight Crossbow: the bearer sees through Stealth
   const truesight = unit.carrying.some((id) => { const a = state.artifacts[id]; return !!a && !!artScript(state, a)?.bearerTruesight })
   const hittable = (u: UnitState) => projectileCanHit(state, u) || (truesight && u.stealth)
-  // resolve the impact: one hittable unit → resolve now; 2+ → the SHOOTER chooses
-  // which is hit (rulebook Projectiles), never an engine auto-pick.
-  const impact = (here: UnitState[]) => {
-    if (here.length === 1) resolveProjectileHit(state, unitId, here[0].id)
-    else pushPrompt(state, {
-      player,
-      kind: 'chooseTargets',
-      title: `${unit.name}'s shot — which unit does it hit?`,
-      data: { candidates: here.map((u) => u.id), count: 1, upTo: false, kind: 'unit' }, // which one, not whether
-      cont: 'projectile:hit',
-      ctx: { shooterId: unitId },
-    })
-  }
   // the shot begins at the shooter's OWN square: enemies sharing it are hit first
   // (allies at the starting location are ignored per the rulebook; not the shooter)
   {
-    const atOrigin = unitsAt(state, ox, oy, unit.region).filter((u) => u.id !== unitId && u.controller !== player && hittable(u))
-    if (atOrigin.length > 0) { impact(atOrigin); return null }
+    const atOrigin = unitsAt(state, ox, oy, unit.region).filter((u) => u.id !== unit.id && u.controller !== player && hittable(u))
+    if (atOrigin.length > 0) return { squares, lands: atOrigin }
   }
   // Magellan Globe: a Ranged shot flies around the joined edge (same region), exactly like a spell
   // projectile's raySquares — wrap the coords on leaving the board, and a `visited` guard stops the
@@ -1569,9 +1545,52 @@ export function shootProjectile(state: GameState, player: PlayerId, unitId: stri
     // ("here" = his location), so a surface blocker doesn't stop a subsurface shot and vice-versa
     if (unitsAt(state, x, y, unit.region).some((u) => u.controller !== player && getScript(u.name)?.unitBlocksProjectiles && !abilitiesOff(state, u))) break
     visited.add(`${x},${y}`)
+    squares.push({ x, y })
     const here = unitsAt(state, x, y, unit.region).filter(hittable)
-    if (here.length > 0) { impact(here); return null }
+    if (here.length > 0) return { squares, lands: here }
   }
+  return { squares, lands: [] }
+}
+
+/** the units a Ranged shot by `unit` in `direction` can hit (see rangedShotTrace) */
+export function rangedShotLands(state: GameState, unit: UnitState, direction: Direction, origin?: { x: number; y: number }): UnitState[] {
+  return rangedShotTrace(state, unit, direction, origin).lands
+}
+
+export function shootProjectile(state: GameState, player: PlayerId, unitId: string, direction: Direction, origin?: { x: number; y: number }, opts?: { skipTapCheck?: boolean }): string | null {
+  const unit = state.units[unitId]
+  if (!unit) return 'No such unit.'
+  if (unit.controller !== player) return 'Not your unit.'
+  const kw = effKeywords(state, unit)
+  if (!kw.ranged) return `${unit.name} has no Ranged ability.`
+  if (isDisabled(state, unit)) return `${unit.name} is disabled.`
+  // skipTapCheck: a bonus ranged strike taken DURING a Move (Skirmishers of Mu) — the unit already
+  // tapped to move, so it neither re-checks nor re-taps; it just looses the shot.
+  if (!opts?.skipTapCheck) {
+    if (!canTap(state, unit)) return unit.tapped ? `${unit.name} is already tapped.` : `${unit.name} has summoning sickness.`
+    tapUnit(state, unit)
+  }
+  breakStealth(state, unit)
+  // both-player reveal: golden shooter + "<card> shoots!" over its (glowing) site (like a cast).
+  beginAreaReveal(state, undefined, unit.name, unitId, false)
+  markRevealShoots(state)
+  sealAbilityReveal(state, `${unit.name} shoots!`)
+
+  // resolve the impact: one hittable unit → resolve now; 2+ → the SHOOTER chooses
+  // which is hit (rulebook Projectiles), never an engine auto-pick.
+  const impact = (here: UnitState[]) => {
+    if (here.length === 1) resolveProjectileHit(state, unitId, here[0].id)
+    else pushPrompt(state, {
+      player,
+      kind: 'chooseTargets',
+      title: `${unit.name}'s shot — which unit does it hit?`,
+      data: { candidates: here.map((u) => u.id), count: 1, upTo: false, kind: 'unit' }, // which one, not whether
+      cont: 'projectile:hit',
+      ctx: { shooterId: unitId },
+    })
+  }
+  const landed = rangedShotLands(state, unit, direction, origin)
+  if (landed.length > 0) { impact(landed); return null }
   pushLog(state, player, `${unit.name}'s shot hits nothing.`)
   endStealthGrace(state.units[unitId])
   return null

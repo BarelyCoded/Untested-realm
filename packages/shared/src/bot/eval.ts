@@ -12,7 +12,7 @@
 // pathfinding (the search itself resolves exact reachability by applying moves).
 // ─────────────────────────────────────────────────────────────────────────────
 import type { GameState, PlayerId, UnitState } from '../engine/types'
-import { avatarOf, siteAt, orthAdjacentWrapped, GRID_H } from '../engine/grid'
+import { avatarOf, siteAt, orthAdjacentWrapped, GRID_H, GRID_W } from '../engine/grid'
 import { opponent } from '../engine/effects'
 import { effAttack, effDefence, effKeywords, siteSilenced, siteDisabledByArtifact, cemeteryActivations, isBlanked, isDisabled, withFrozenState } from '../engine/statics'
 import { affinity, baseSiteSquares } from '../engine/casting'
@@ -24,6 +24,7 @@ import { DEFAULT_WEIGHTS, type EvalWeights } from './eval.weights'
 import { imposterMaskOf, maskWorth } from './imposter'
 import { deckPlanFor, planWallScore, planMatchup, type PlanMatchup } from './plans'
 import { boulderPath } from '../cards/scripts/multi-card-utils/rolling-boulder'
+import { rangedShotLands, rangedShotTrace } from '../engine/combat'
 
 const ELEMENTS = ['air', 'earth', 'fire', 'water'] as const
 
@@ -34,6 +35,7 @@ const ELEMENTS = ['air', 'earth', 'fire', 'water'] as const
 let memoState: GameState | null = null
 const reachMemo = new Map<string, number>()
 const attackMemo = new Map<string, number>()
+const rangedMemo = new Map<string, number>()
 const unitsMemo: [UnitState[] | null, UnitState[] | null] = [null, null]
 
 /** non-avatar units a player controls that are actually on the board (not carried). */
@@ -83,6 +85,30 @@ function nearestUnitDistance(state: GameState, player: PlayerId, point: { x: num
   let d = none
   for (const u of boardUnits(state, player)) d = Math.min(d, stepDistance(u, point))
   return d
+}
+
+
+const NEIGHBOURS = [[1, 0], [-1, 0], [0, 1], [0, -1]] as const
+
+/** a unit's Ranged reach (0 when it has none or is disabled), memoized for the position being scored */
+function rangedOf(state: GameState, u: UnitState): number {
+  if (memoState !== state) return isDisabled(state, u) ? 0 : effKeywords(state, u).ranged ?? 0
+  let v = rangedMemo.get(u.id)
+  if (v === undefined) { v = isDisabled(state, u) ? 0 : effKeywords(state, u).ranged ?? 0; rangedMemo.set(u.id, v) }
+  return v
+}
+
+/** Would a Ranged minion of `by` reach this square with a shot (an Avatar standing there gets hit)? By the
+ *  engine's own flight rule, so Sissi Marksmen across the top and bottom edges count. */
+function underFire(state: GameState, by: PlayerId, at: { x: number; y: number; region: string }): boolean {
+  for (const u of boardUnits(state, by)) {
+    if ((u.x !== at.x && u.y !== at.y) || u.region !== at.region) continue // a shot flies straight, in its own region
+    if (!rangedOf(state, u)) continue
+    for (const d of u.x === at.x ? (['n', 's'] as const) : (['e', 'w'] as const)) {
+      if (rangedShotTrace(state, u, d).squares.some((sq) => sq.x === at.x && sq.y === at.y)) return true
+    }
+  }
+  return false
 }
 
 /** total enemy attack-power that can reach the square `at` (avatar-threat / defence estimate). */
@@ -427,7 +453,11 @@ function avatarDisciplineTerms(state: GameState, me: PlayerId, turn: number, w: 
   if (mySites < 6) {
     const canDevelop = state.players[me].atlas.length > 0 || hasSiteInHand(state, me)
     if (!myAv.tapped || (roamed && canDevelop)) terms.avatarIdle = -w.avatarIdle
-    if (canDevelop && (roamed || (!myAv.tapped && acted))) {
+    // a step out of an enemy shooter's line of fire is not roaming: the Avatar moved this turn, is not
+    // under fire where it stands, and a square one step away is (the lost site play still counts, above)
+    const dodged = roamed && w.lineOfFire > 0 && !underFire(state, opponent(me), myAv)
+      && orthAdjacentWrapped(state, myAv.x, myAv.y).some((sq) => underFire(state, opponent(me), { x: sq.x, y: sq.y, region: myAv.region }))
+    if (canDevelop && !dodged && (roamed || (!myAv.tapped && acted))) {
       const weak = effAttack(state, myAv) <= 1 || !!CASTER_AVATARS[myAv.name]
       const mult = weak ? 2 : mySites < 4 ? 1 : 0.5
       terms.avatarWander = -w.avatarWander * mult
@@ -499,7 +529,7 @@ export function explainEval(state: GameState, me: PlayerId, w: EvalWeights = DEF
     return withFrozenState(state, () => explainEvalRaw(state, me, w))
   } finally {
     memoState = null
-    reachMemo.clear(); attackMemo.clear(); unitsMemo[0] = null; unitsMemo[1] = null
+    reachMemo.clear(); attackMemo.clear(); rangedMemo.clear(); unitsMemo[0] = null; unitsMemo[1] = null
   }
 }
 
@@ -538,6 +568,49 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
       pts += atk * (w.standingThreat + (answered ? 0 : w.standingThreatUnanswered))
     }
     if (pts) terms.standingThreat = -pts
+  }
+  // LINE OF FIRE: a Ranged minion whose shot lands on an Avatar's square shoots it every turn. The search
+  // rarely saw it coming (its model of the opponent's turn is cut short on a busy board, and a step out of
+  // the line never made its shortlist), so an Avatar stood on its back row while two Sissi Marksmen shot it
+  // across the realm's edge for five turns. Each shooter counts its damage, plus the Interrogator's tax.
+  if (w.lineOfFire || w.lineOfFireMine) {
+    const aimedAt = (by: PlayerId, av: UnitState, taxed: boolean, doomed: number): number => {
+      let pts = 0
+      for (const u of boardUnits(state, by)) {
+        const range = rangedOf(state, u)
+        if (!range) continue
+        // does its shot land on the Avatar when fired from (ox, oy)? Only the directions that could reach
+        // are traced: straight at it, or the other way round the realm (Sissi Marksmen across the top and
+        // bottom edges, anything with a Magellan Globe). The engine's flight rule decides.
+        const hitsFrom = (ox: number, oy: number): boolean => {
+          const column = ox === av.x
+          if (!column && oy !== av.y) return false // a shot flies straight
+          const gap = column ? Math.abs(av.y - oy) : Math.abs(av.x - ox)
+          const span = column ? GRID_H : GRID_W
+          const ahead = column ? av.y >= oy : av.x >= ox
+          const toward = column ? (ahead ? 'n' : 's') : (ahead ? 'e' : 'w')
+          const away = column ? (ahead ? 's' : 'n') : (ahead ? 'w' : 'e')
+          const hits = (d: 'n' | 's' | 'e' | 'w') => rangedShotLands(state, u, d, { x: ox, y: oy }).some((t) => t.id === av.id)
+          return (gap <= range && hits(toward)) || (gap > 0 && span - gap <= range && hits(away))
+        }
+        const worth = unitAttack(state, u) + (taxed ? w.interrogationTax : 0)
+        if (hitsFrom(u.x, u.y)) { pts += worth + (av.deathsDoor ? doomed : 0); continue }
+        // not aimed now, but one step puts it in line: the shot comes a turn later (moving taps it), and a
+        // sidestep along the back row only buys that turn
+        if (!w.lineOfFireReaim) continue
+        let steps: { x: number; y: number; region: string }[] | null = null
+        for (const [dx, dy] of NEIGHBOURS) {
+          const qx = u.x + dx, qy = u.y + dy
+          if (qx !== av.x && qy !== av.y) continue
+          steps ??= legalStepsFrom(state, u, { x: u.x, y: u.y, region: u.region })
+          if (steps.some((t) => t.x === qx && t.y === qy && t.region === u.region) && hitsFrom(qx, qy)) { pts += worth * w.lineOfFireReaim; break }
+        }
+      }
+      return pts
+    }
+    const v = w.lineOfFireMine * aimedAt(me, foeAv, iAmInterrogator, 0)
+      - w.lineOfFire * aimedAt(foe, myAv, foeIsInterrogator, w.lineOfFireDeathsDoor / (w.lineOfFire || 1))
+    if (v) terms.lineOfFire = v
   }
   // Interrogator: striking the enemy avatar taxes them 3 life OR draws me a spell — so avatar
   // aggression is a genuine goal for this pilot (the search also sees it via the mechanic).

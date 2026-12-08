@@ -1149,8 +1149,10 @@ export function projectileCanHit(state: GameState, unit: UnitState): boolean {
   if (typeof t === 'function' && !abilitiesOff(state, unit) && t(state, unit)) return false
   // Crawling Congregation also shields adjacent allies
   for (const other of Object.values(state.units)) {
-    if (other.id === unit.id || other.silenced || disabledByEffect(state, other) || other.controller !== unit.controller) continue
-    if (other.name === 'Crawling Congregation') {
+    // the name first: it is the cheap test, and the disable check behind it walks the board for every unit
+    if (other.name !== 'Crawling Congregation') continue
+    if (other.id === unit.id || other.silenced || other.controller !== unit.controller || disabledByEffect(state, other)) continue
+    {
       // adjacent (or co-located), Magellan-aware
       const adj = adjacentSquaresW(state, other.x, other.y).some((s) => s.x === unit.x && s.y === unit.y)
       if (adj) return false

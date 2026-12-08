@@ -175,6 +175,9 @@ export const DEFAULT_SEARCH: SearchConfig = {
   weights: DEFAULT_WEIGHTS,
 }
 
+/** the built-in "Tap → shoot" of a Ranged unit */
+const isRangedShot = (a: Action): boolean => a.t === 'activate' && a.ability === 'ranged'
+
 /** a move that razes an enemy site (declined when the foe avatar is at death's door). */
 const isSiteAttack = (a: Action): boolean => a.t === 'moveAttack' && !!a.attack && 'site' in a.attack
 
@@ -664,7 +667,10 @@ function greedyTurn(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
       // outcome, not just minions). On the ENEMY's modeled turn, cheap positional eval is enough by
       // default (the opponent-model options above refine it).
       for (const c of kids) {
-        const v = maximize ? resolvedEval(c.next, me, cfg, deadline) : evaluate(c.next, me, cfg.weights)
+        // a Ranged shot at a square holding several units stops to ask which one it hits: score it by where
+        // the shot lands (the opponent's worst choice for me), or it looks like nothing and is never fired
+        const v = maximize ? resolvedEval(c.next, me, cfg, deadline)
+          : evaluate(isRangedShot(c.action) && c.next.prompts[0] ? resolvePrompts(c.next, me, cfg, deadline) : c.next, me, cfg.weights)
         if (maximize ? v > bestVal : v < bestVal) { bestVal = v; best = c }
       }
     }
