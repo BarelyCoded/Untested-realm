@@ -30,6 +30,8 @@ import {
   cloneState,
   evaluate,
   avatarConduct,
+  guardConduct,
+  imposterMaskOf,
   lastOwnTurn,
   unusedLethalGrants,
   bestBoulderPush,
@@ -130,6 +132,16 @@ export interface SearchConfig {
    *  turn. They're excluded from the ROOT of the search + the plan replay, so the bot can't re-pick a
    *  score-neutral action in a loop (esp. after a timeout re-plan). */
   banned?: Set<string>
+  /** A win on the board outranks a win the look-ahead only predicts. When my turn ends without the win and
+   *  the rolled-forward game then has me winning (the modelled opponent loses on its own turn), the leaf
+   *  is worth nine tenths of a win, so a kill I can make now is always taken. And the modelled opponent
+   *  never plays itself to death: when one of its own choices loses it the game, it ends its turn there
+   *  instead. Before, "attack and win" tied with "end the turn; they will die anyway" and the first listed
+   *  was played: an Interrogator next to a death's-door Avatar played a site instead. Off only for A/B. */
+  winsOnBoardFirst?: boolean
+  /** the end-of-turn shortcut puts an Imposter's mask on only if it outlasts the opponent's modelled turn.
+   *  Off only for A/B. */
+  masksMustLast?: boolean
   /** A turn plan cut off at `maxPlanDepth` is scored like a turn that ended on its own (the same roll
    *  forward). Before, a cut-off plan got a milder opponent reply (six board actions), so a plan padded with
    *  do-nothing actions up to the cap looked better than the same turn ended properly. Off only for A/B. */
@@ -633,11 +645,30 @@ function boulderPushed(state: GameState, seat: PlayerId, cfg: SearchConfig): Gam
   return s
 }
 
+/** One greedy turn of the game from `state` (mine or the opponent's), in place. The modelled opponent picks
+ *  each action for what it does at once, so it can walk into its own death (its death's-door Avatar stepping
+ *  next to its own Infernal Legion, which burns it at the end of the turn). A real player doesn't: when the
+ *  opponent's modelled turn loses it the game, the turn is cut short at its latest free choice from which
+ *  ending the turn survives. If none does, the win stands. */
 function greedyTurn(state: GameState, me: PlayerId, cfg: SearchConfig, deadline: number, noPush = false): void {
+  const snaps: GameState[] | null = cfg.winsOnBoardFirst === false ? null : []
+  greedyTurnInner(state, me, cfg, deadline, noPush, snaps)
+  if (state.winner !== me || !snaps) return
+  const foeSeat = opponent(me)
+  for (let i = snaps.length - 1; i >= 0; i--) {
+    const s = snaps[i]
+    if (applyAction(s, foeSeat, { t: 'endTurn' }).ok && s.winner !== me) { Object.assign(state, s); return }
+  }
+}
+
+function greedyTurnInner(state: GameState, me: PlayerId, cfg: SearchConfig, deadline: number, noPush: boolean, snaps: GameState[] | null): void {
+  const foeSeat = opponent(me)
   for (let step = 0; step < 30; step++) {
     if (state.winner !== null || Date.now() > deadline || NODES > cfg.nodeBudget) return
     const p = state.prompts[0]
     const decider = p ? actingSeatFor(state, p.player) : actingSeatFor(state, state.activePlayer)
+    // the position before each free choice of the opponent on its own turn (see greedyTurn)
+    if (snaps && !p && decider === foeSeat && state.activePlayer === foeSeat) snaps.push(clone(state))
     // the opponent standing on a Rolling Boulder may push it where it does most (the user does). Step by
     // step the push looks like nothing until its direction is chosen, so the greedy pick never took it:
     // play the turn out both ways, with the push first and without it, and keep the one that is worse for me
@@ -734,8 +765,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
   //     turns ahead), where evaluate judges a later, played-out turn of mine instead
   if (!controlMine(state, me) && !oppMustAnswer(state, me)) {
     const rolled = rollForward(state, me, cfg, deadline)
-    const conduct = lastOwnTurn(rolled, me) === lastOwnTurn(state, me) ? 0 : avatarConduct(state, me, w)
-    return { val: evaluate(rolled, me, w) + conduct + drawBonus, plan: { kind: 'end' } }
+    const conduct = lastOwnTurn(rolled, me) === lastOwnTurn(state, me) ? 0 : avatarConduct(state, me, w) + guardConduct(state, rolled, me, w)
+    // a win the look-ahead only predicts is worth less than one on the board (see winsOnBoardFirst)
+    const predicted = rolled.winner === me && cfg.winsOnBoardFirst !== false ? w.win / 10 : 0
+    return { val: evaluate(rolled, me, w) + conduct + drawBonus - predicted, plan: { kind: 'end' } }
   }
 
   // ── MIN node: an opponent DEFEND during my turn — enumerate every answer, take the worst for me ──
@@ -766,9 +799,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
       settleMyEndOfTurn(ended, me) // its effects land before the score, even when time is up
       // scored like a turn that ended on its own: the same roll forward as the leaf above
       const replied = cfg.consistentCutoff === false ? opponentBoardReply(clone(ended), me, cfg, deadline) : rollForward(ended, me, cfg, deadline)
-      const conduct = lastOwnTurn(replied, me) === lastOwnTurn(ended, me) ? 0 : avatarConduct(ended, me, w)
+      const conduct = lastOwnTurn(replied, me) === lastOwnTurn(ended, me) ? 0 : avatarConduct(ended, me, w) + guardConduct(ended, replied, me, w)
       const wasted = w.drawValue * unusedLethalGrants(state, me) // a combat trick cast and never used in a fight
-      return { val: evaluate(replied, me, w) + conduct + drawBonus - wasted, plan: { kind: 'act', action: { t: 'endTurn' }, next: { kind: 'end' } } }
+      const predicted = replied.winner === me && cfg.winsOnBoardFirst !== false ? w.win / 10 : 0
+      return { val: evaluate(replied, me, w) + conduct + drawBonus - wasted - predicted, plan: { kind: 'act', action: { t: 'endTurn' }, next: { kind: 'end' } } }
     }
     // can't end (an open prompt of mine) → fall back to the single shallow-best child, no recursion
     let kids = expandActions(state, me, { deadline, minionCasters: cfg.minionCasters })
@@ -1057,11 +1091,24 @@ function endTurnCleanup(state: GameState, me: PlayerId, cfg: SearchConfig): Acti
   for (const s of abilityCandidates) {
     if (Date.now() > abilityDeadline) break
     const val = resolvedEval(s.c.next, me, cfg, abilityDeadline)
-    if (val > baseline + 1 && (!bestAbility || val > bestAbility.val)) bestAbility = { action: s.c.action, val }
+    if (val <= baseline + 1 || (bestAbility && val <= bestAbility.val)) continue
+    // an Imposter's mask falls off at the first damage: here it is put on only if it is still on after
+    // the opponent's modelled turn (the search itself sees that; this shortcut did not)
+    if ((s.c.action as { ability?: string }).ability === 'imposter:mask' && cfg.masksMustLast !== false && !maskOutlastsReply(s.c.next, me, cfg, abilityDeadline)) continue
+    bestAbility = { action: s.c.action, val }
   }
   if (bestAbility) return bestAbility.action
 
   return null
+}
+
+/** Would the mask this activation puts on still be worn when my next turn starts? `started` is the
+ *  position with the activation applied and its choice of mask still open. */
+function maskOutlastsReply(started: GameState, me: PlayerId, cfg: SearchConfig, deadline: number): boolean {
+  const s = resolvePrompts(clone(started), me, cfg, deadline)
+  if (!imposterMaskOf(s, me) || !applyAction(s, me, { t: 'endTurn' }).ok) return false
+  settleMyEndOfTurn(s, me)
+  return !!imposterMaskOf(rollForward(s, me, cfg, Date.now() + 400), me)
 }
 
 /** Hardcoded early development: on the bot's SECOND turn, plant a held site (a defensive one if it holds

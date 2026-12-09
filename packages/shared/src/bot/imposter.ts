@@ -61,6 +61,13 @@ export function maskWorth(state: GameState, me: PlayerId, name: string): number 
   }
 }
 
+/** how many masks this player's Imposter has left to put on (Avatars in the collection, not banished) */
+export function spareMasks(state: GameState, me: PlayerId): number {
+  let n = 0
+  for (const name of collectionNames(state, me)) if (name !== 'Imposter' && getCard(name).type === 'Avatar' && !collectionBanned(state, me, name)) n++
+  return n
+}
+
 /** The avatars this player could mask as now (in the collection, not banned), the best first. */
 export function maskChoices(state: GameState, me: PlayerId): { name: string; worth: number }[] {
   return collectionNames(state, me)

@@ -21,7 +21,7 @@ import { getCard } from '../cards/db'
 import { cardImpact } from '../cards/pso'
 import { getScript } from '../cards/scripts/registry'
 import { DEFAULT_WEIGHTS, type EvalWeights } from './eval.weights'
-import { imposterMaskOf, maskWorth } from './imposter'
+import { imposterMaskOf, maskWorth, spareMasks } from './imposter'
 import { deckPlanFor, planWallScore, planMatchup, type PlanMatchup } from './plans'
 import { boulderPath } from '../cards/scripts/multi-card-utils/rolling-boulder'
 import { rangedShotLands, rangedShotTrace } from '../engine/combat'
@@ -320,8 +320,27 @@ export function boulderThreat(state: GameState, by: PlayerId, w: EvalWeights, do
 }
 
 /** true if a friendly non-avatar unit shares the avatar's square (can defend a strike on it). */
-function avatarDefended(state: GameState, player: PlayerId, avatar: UnitState): boolean {
-  return boardUnits(state, player).some((u) => u.x === avatar.x && u.y === avatar.y && u.region === avatar.region)
+function avatarDefended(state: GameState, player: PlayerId, avatar: UnitState, w: EvalWeights): boolean {
+  if (!w.guardMustBeReady) return boardUnits(state, player).some((u) => u.x === avatar.x && u.y === avatar.y && u.region === avatar.region)
+  // a guard is a minion that could answer "Tap defenders?": untapped, not disabled, and one step from the
+  // Avatar at most (the engine lets any unit that can reach the fight defend it)
+  return boardUnits(state, player).some((u) => !u.tapped && u.region === avatar.region
+    && Math.abs(u.x - avatar.x) + Math.abs(u.y - avatar.y) <= 1 && !isDisabled(state, u))
+}
+/** what an Avatar with no guard costs (the avatarUndefended term) */
+function undefendedCost(state: GameState, me: PlayerId, myAv: UnitState, w: EvalWeights): number {
+  const foeAv = avatarOf(state, opponent(me))
+  return w.avatarUndefended + (foeAv && isInterrogator(foeAv) ? w.avatarUndefendedVsInterrogator : 0) + (myAv.deathsDoor ? w.avatarUndefendedDeathsDoor : 0)
+}
+/** Guards are judged as my turn ENDS, which is how they stand through the opponent's turn: a minion that
+ *  moved or attacked is tapped and can't defend. The rolled-forward position the search scores is my next
+ *  turn, with everything untapped again, so there the Avatar looks guarded by minions that were not. This
+ *  is the avatarUndefended penalty for that case (0 when the rolled-forward position already carries it). */
+export function guardConduct(ended: GameState, rolled: GameState, me: PlayerId, w: EvalWeights = DEFAULT_WEIGHTS): number {
+  if (!w.guardMustBeReady) return 0
+  const av = avatarOf(ended, me), later = avatarOf(rolled, me)
+  if (!av || !later || avatarDefended(ended, me, av, w) || !avatarDefended(rolled, me, later, w)) return 0
+  return -undefendedCost(ended, me, av, w)
 }
 
 const isInterrogator = (av: UnitState): boolean => av.name === 'Interrogator'
@@ -548,7 +567,7 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
   const iAmInterrogator = isInterrogator(myAv)
 
   // ── life / win-proximity (NONLINEAR: an HP is worth more when low, for both avatars) ──
-  terms.avatarLife = lifeUtility(myAv.life ?? 0, w) - lifeUtility(foeAv.life ?? 0, w)
+  terms.avatarLife = w.ownLifeFactor * lifeUtility(myAv.life ?? 0, w) - lifeUtility(foeAv.life ?? 0, w)
   // DEALING DAMAGE is the driver — reward every point the foe is below its starting life (on top of the
   // differential). This is what pushes the bot to the face and to raze sites (razing = foe life loss).
   terms.foeLifePressure = w.foeLifePressure * Math.max(0, (getCard(foeAv.name).life ?? 20) - (foeAv.life ?? 0))
@@ -625,9 +644,7 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
 
   // ── avatar undefended (no co-located defender) — always a small penalty, larger vs an Interrogator
   //    (an unblocked strike taxes you) and at death's door (a single strike ends it). ──
-  if (!avatarDefended(state, me, myAv)) {
-    terms.avatarUndefended = -(w.avatarUndefended + (foeIsInterrogator ? w.avatarUndefendedVsInterrogator : 0) + (myAv.deathsDoor ? w.avatarUndefendedDeathsDoor : 0))
-  }
+  if (!avatarDefended(state, me, myAv, w)) terms.avatarUndefended = -undefendedCost(state, me, myAv, w)
 
   // ── death's door: an avatar at 0 life dies only to real DAMAGE on a later turn. Life is floored
   // at 0, so without an explicit pull the bot never hunts the finisher (nor flees its own). ──
@@ -709,6 +726,14 @@ function explainEvalRaw(state: GameState, me: PlayerId, w: EvalWeights): EvalBre
   { const mine = imposterMaskOf(state, me), theirs = imposterMaskOf(state, foe)
     const v = (mine ? maskWorth(state, me, mine) : 0) - (theirs ? maskWorth(state, foe, theirs) : 0)
     if (v) terms.imposterMask = w.imposterMask * v }
+  // each Avatar left in an Imposter's collection is a mask it can still put on: putting one on spends it.
+  // Without this a mask that the opponent knocks off before it does anything scored the same as keeping
+  // it, and the computer put one on whenever it had 3 mana over.
+  if (w.imposterMaskSpare) {
+    const spare = (p: PlayerId, av: UnitState) => av.name === 'Imposter' ? spareMasks(state, p) : 0
+    const v = spare(me, myAv) - spare(foe, foeAv)
+    if (v) terms.imposterMaskSpare = w.imposterMaskSpare * v
+  }
 
   // ── HOME TERRITORY: the 6 squares nearest your avatar — columns b–d (x 1–3), your two back rows.
   //    Fill your home before expanding; keep the enemy out of it; and around a Harbinger, respect the

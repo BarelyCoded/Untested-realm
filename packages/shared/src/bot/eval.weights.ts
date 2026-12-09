@@ -27,6 +27,9 @@ export interface EvalWeights {
   /** below this life total, each further HP lost is penalised quadratically (life matters more when
    *  low — for BOTH avatars). */
   lowLifeThreshold: number
+  /** my own life counts this many times the opponent's (1 = the same). Above 1 the computer defends more
+   *  and races less. For strength tests; 1 in play. */
+  ownLifeFactor: number
   /** coefficient on the convex low-life penalty: −lowLifeQuadratic × max(0, threshold − life)². */
   lowLifeQuadratic: number
   /** per point the FOE avatar is BELOW its starting life — DEALING DAMAGE is the bot's driving force,
@@ -63,6 +66,9 @@ export interface EvalWeights {
   // ── Avatar safety: undefended = no co-located friendly defender ────────────
   /** flat penalty for an undefended avatar EVEN with no attacker in sight (small, always on). */
   avatarUndefended: number
+  /** 1 = only an untapped, able minion within a step of the Avatar counts as its guard (a tapped one can't
+   *  defend); 0 = any minion on its square, as before. */
+  guardMustBeReady: number
   /** extra undefended penalty when the FOE is an Interrogator (an unblocked strike taxes you). */
   avatarUndefendedVsInterrogator: number
   /** extra undefended penalty when MY avatar is at death's door (a single strike ends it). */
@@ -179,6 +185,8 @@ export interface EvalWeights {
   /** × what the mask the Imposter wears is worth on this board (bot/imposter.ts maskWorth): the search
    *  pays its (3) when the mask beats what else the mana buys. */
   imposterMask: number
+  /** value of each mask an Imposter has not yet put on (so putting one on has a price) */
+  imposterMaskSpare: number
   /** SEVERE penalty per enemy-controlled site inside MY home (columns b–d, my two back rows). */
   homeIntruded: number
   /** penalty per site I hold OUTSIDE my home while my home still has fillable voids (non-Pathfinder). */
@@ -224,6 +232,7 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   win: 100000,
 
   avatarLifePerHp: 10,
+  ownLifeFactor: 1,
   lowLifeThreshold: 12, // (was 8) start guarding life EARLIER — the convex zone now covers 20→12→0
   lowLifeQuadratic: 1.8, // (was 1.5) steeper ramp: each HP lost hurts more the lower you already are
   foeLifePressure: 14, // DEALING DAMAGE is the driver: foe HP lost ≈ 10 (differential) + 14 = ~24 each
@@ -238,6 +247,7 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   interrogatorAggression: 20, // striking the enemy avatar IS the win condition (tax 3 or draw) — prized high
 
   avatarUndefended: 9, // always on — value keeping a defender on the avatar
+  guardMustBeReady: 1,
   avatarUndefendedVsInterrogator: 26, // much more vs an Interrogator (an unblocked strike taxes you)
   avatarUndefendedDeathsDoor: 42, // and heavily at death's door (a single strike ends you)
   avatarIdle: 26, // (was 12) while developing (<6 sites) an untapped avatar is a WASTED site play — prized
@@ -288,6 +298,7 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   planBlazeRoom: 8, // Aerator vs Pathfinder: fill the squares it would blaze into // the Aerator wall: Perilous Bridge in front of the Avatar, Pit / Void beside it
   hostileSite: 12, // ≈ a 3-cost aura: worth removing the enemy's, worth keeping your own
   imposterMask: 1,
+  imposterMaskSpare: 4,
   homeIntruded: 40, // SEVERE — an enemy site inside your home
   homePremature: 12, // expanding outside home before filling it — penalised, but less
   harbingerEnemySlot: 35, // HEAVY — a site wasted on the enemy's Harbinger portent
