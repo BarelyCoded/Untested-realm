@@ -1,11 +1,799 @@
 {
- "savedAt": "2026-12-09T20:06:05.054Z",
+ "savedAt": "2026-12-09T20:06:06.783Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
  "turns": 23,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 23,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -313
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -135
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     3,
+     1
+    ],
+    "score": -237
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -28
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -146
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     3,
+     5
+    ],
+    "score": 68
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     16,
+     14
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     3
+    ],
+    "score": -124
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     16,
+     14
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 84
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     16,
+     14
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": -28
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     15,
+     14
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     4,
+     8
+    ],
+    "score": 147
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     14
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     6,
+     6
+    ],
+    "score": -245
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     19,
+     14
+    ],
+    "hand": [
+     2,
+     0
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     10
+    ],
+    "score": -40
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     14
+    ],
+    "hand": [
+     1,
+     0
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     9,
+     8
+    ],
+    "score": -122
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     13
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     3,
+     5
+    ],
+    "power": [
+     9,
+     11
+    ],
+    "score": -70
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     13,
+     8
+    ],
+    "score": -296
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     13
+    ],
+    "hand": [
+     2,
+     0
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     9,
+     12
+    ],
+    "score": -156
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     10
+    ],
+    "hand": [
+     2,
+     0
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     7,
+     7
+    ],
+    "score": -322
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     10
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     7,
+     12
+    ],
+    "score": -182
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     20,
+     7
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     7,
+     8
+    ],
+    "score": -439
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     12,
+     3
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -237
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     12,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -551
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     12,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -422
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     12,
+     0
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 11,
+    "player": 0,
+    "change": -217,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Colicky Dragonettes.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton: Sacrifice this minion to Moloch → gain ②.",
+     "Moloch is pleased. ② granted.",
+     "Skeleton dies. (killed by Skeleton)",
+     "Computer draws a card from their atlas.",
+     "Computer casts Sinterfee.",
+     "Interrogator takes 1 damage (life 15).",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "Daperyll Vampire moves to d3.",
+     "Daperyll Vampire attacks Sinterfee!",
+     "You gains 4 life (now 19).",
+     "Sinterfee takes 4 damage.",
+     "Daperyll Vampire takes 2 damage.",
+     "Sinterfee dies. (killed by Daperyll Vampire)",
+     "You draws a card from their atlas.",
+     "You casts The White Death."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": 123,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Wild Fanatic.",
+     "Computer plays River of Blood at (2,4).",
+     "Computer casts Vile Imp.",
+     "Sinkhole: Sacrifice → Destroy a nearby site.",
+     "The Manor at Daperyll Hill is destroyed and reduced to rubble.",
+     "Sinkhole is destroyed and reduced to rubble.",
+     "The ground gives way with a roar.",
+     "Wild Fanatic takes 1 damage.",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "You plays Gothic Tower at (5,2).",
+     "Gothic Tower hums with power: +① this turn.",
+     "The White Death loses Stealth.",
+     "The White Death shoots Vile Imp.",
+     "Vile Imp takes 2 damage.",
+     "Vile Imp dies. (killed by The White Death)",
+     "You casts Sturmgeist."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": -174,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Wild Fanatic.",
+     "Computer draws a card from their atlas.",
+     "Colicky Dragonettes moves to c3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Necromancer takes 1 damage (life 13).",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "The White Death shoots Wild Fanatic.",
+     "Wild Fanatic takes 2 damage.",
+     "Wild Fanatic dies. (killed by The White Death)",
+     "Daperyll Vampire moves to c4.",
+     "Daperyll Vampire attacks Necromancer!",
+     "Skeleton defends!",
+     "River of Blood reduces the healing: 4 → 2.",
+     "You gains 2 life (now 20).",
+     "Skeleton takes 4 damage.",
+     "Daperyll Vampire takes 1 damage.",
+     "Skeleton dies. (killed by Daperyll Vampire)",
+     "You casts Daperyll Vampire.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "change": -117,
+    "log": [
+     "— Turn 18: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Siege Giant.",
+     "Computer draws a card from their atlas.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 19: You —",
+     "You draws a card from their spellbook.",
+     "The White Death shoots Siege Giant.",
+     "Siege Giant takes 2 damage.",
+     "Tooth Faeries moves to c3.",
+     "Tooth Faeries attacks Siege Giant!",
+     "Siege Giant takes 2 damage.",
+     "Tooth Faeries takes 4 damage.",
+     "Siege Giant dies. (killed by Tooth Faeries)",
+     "Tooth Faeries dies. (killed by Siege Giant)",
+     "Sturmgeist moves to c3.",
+     "Sturmgeist attacks Remote Desert!",
+     "Computer loses 3 life (now 7).",
+     "Remote Desert is struck for 3.",
+     "You casts Vampire Bats.",
+     "You casts Rolling Boulder.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "change": -112,
+    "log": [
+     "— Turn 20: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Gyre Hippogriffs loses Stealth.",
+     "Gyre Hippogriffs: Push the Rolling Boulder.",
+     "Gyre Hippogriffs's cover is blown — it returns to its owner.",
+     "Interrogator takes 4 damage (life 16).",
+     "The White Death takes 4 damage.",
+     "Sturmgeist takes 4 damage.",
+     "Necromancer takes 4 damage (life 3).",
+     "Daperyll Vampire takes 4 damage.",
+     "Skeleton takes 4 damage.",
+     "The Boulder thunders to a stop at (3,4).",
+     "The White Death dies.",
+     "Sturmgeist dies.",
+     "Daperyll Vampire dies.",
+     "Skeleton dies.",
+     "Necromancer: Push the Rolling Boulder.",
+     "Interrogator takes 4 damage (life 12).",
+     "Gyre Hippogriffs takes 4 damage.",
+     "The Boulder thunders to a stop at (3,1).",
+     "Gyre Hippogriffs dies.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Toolbox."
+    ]
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "change": -949,
+    "log": [
+     "— Turn 22: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Bureau of Occult Control at (4,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Torshammar Trinket.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 23: You —",
+     "You draws a card from their spellbook.",
+     "You casts Magic Missiles.",
+     "Death blow! Necromancer is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 10,
+    "played": [
+     "CAST Colicky Dragonettes at c1",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "ABILITY \"moloch:offer\" of Skeleton at c1",
+     "Avatar: tap to DRAW a site from the atlas",
+     "CAST Sinterfee at b2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Colicky Dragonettes at c1",
+    "same": true
+   },
+   {
+    "turn": 14,
+    "played": [
+     "CAST Wild Fanatic at b2",
+     "Avatar: tap to DRAW a site from the atlas",
+     "Colicky Dragonettes at c1 moves to c2",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to DRAW a site from the atlas",
+    "same": false
+   },
+   {
+    "turn": 22,
+    "played": [
+     "Avatar: tap to PLAY Bureau of Occult Control at b1",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "CAST Torshammar Trinket handed to Skeleton at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Bureau of Occult Control at a2",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796845910504,
