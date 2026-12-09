@@ -98,8 +98,13 @@ function promptChoices(prompt: any, state: GameState): any[] {
       break
     }
     case 'yesNo':
-    case 'stayInFight':
       add(true); add(false); break
+    case 'stayInFight':
+      // A defender has stepped in for this unit. An Avatar's way out is listed first: whoever picks among
+      // answers that score the same (a search cut short, a position lost either way) takes the first, and
+      // an Avatar that stays in a fight it could leave risks its life for nothing.
+      if (moveGenSwitches.avatarLeavesFirst && state.units[d.unitId]?.isAvatar) { add(false); add(true) } else { add(true); add(false) }
+      break
     case 'chooseOption':
       for (const o of d.options ?? []) add(o)
       break
@@ -270,7 +275,7 @@ function boardSig(s: GameState, keepTap?: { id: string; tapped: boolean }): stri
 }
 
 /** Switches for strength tests only (new against old in one process); all on in play. */
-export const moveGenSwitches = { rangedShots: true }
+export const moveGenSwitches = { rangedShots: true, avatarLeavesFirst: true }
 
 /**
  * Every legal action for `player` right now, with the resulting state.

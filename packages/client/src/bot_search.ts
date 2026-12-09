@@ -142,6 +142,12 @@ export interface SearchConfig {
   /** the end-of-turn shortcut puts an Imposter's mask on only if it outlasts the opponent's modelled turn.
    *  Off only for A/B. */
   masksMustLast?: boolean
+  /** The two fight questions asked of me on the opponent's turn ("tap defenders?", "does the attacked unit
+   *  stay in the fight?"): the Fast computer's answer is looked at first, so it is the one played when the
+   *  answers score the same (a position lost either way) or the search is cut short after one of them.
+   *  And an Avatar at death's door always leaves a fight a defender has joined: any damage there is a
+   *  death blow. On unless set to false (strength tests only). */
+  safeFightAnswers?: boolean
   /** A turn plan cut off at `maxPlanDepth` is scored like a turn that ended on its own (the same roll
    *  forward). Before, a cut-off plan got a milder opponent reply (six board actions), so a plan padded with
    *  do-nothing actions up to the cap looked better than the same turn ended properly. Off only for A/B. */
@@ -808,6 +814,10 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
     let kids = expandActions(state, me, { deadline, minionCasters: cfg.minionCasters })
     if (depth === ROOT_DEPTH && cfg.banned?.size) kids = kids.filter((c) => !cfg.banned!.has(botActionKey(c.action)))
     if (!kids.length) return { val: evaluate(state, me, w) + drawBonus, plan: { kind: 'end' } }
+    // out of time on a fight question: the Fast computer's answer (a static score of the half-asked
+    // question can't tell the answers apart)
+    const fast = cfg.safeFightAnswers !== false ? fastFightAnswer(state, me, kids) : null
+    if (fast) return { val: evaluate(fast.next, me, w) + drawBonus, plan: { kind: 'act', action: fast.action, next: { kind: 'end' } } }
     let best = kids[0], bestS = -Infinity
     for (const c of kids) { const s = evaluate(c.next, me, w); if (s > bestS) { bestS = s; best = c } }
     return { val: bestS + drawBonus, plan: { kind: 'act', action: best.action, next: { kind: 'end' } } }
@@ -868,6 +878,9 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
     return { c, di, own, s }
   })
   scored.sort((a, b) => b.s - a.s)
+  // a fight question: the Fast computer's answer goes first, so a tie or a cut-off search plays it
+  const fast = cfg.safeFightAnswers !== false ? fastFightAnswer(state, me, scored.map((r) => r.c)) : null
+  if (fast) { const i = scored.findIndex((r) => r.c === fast); if (i > 0) scored.unshift(...scored.splice(i, 1)) }
   const chosen = scored.slice(0, k)
   const endEntry = scored.find((r) => r.c.action.t === 'endTurn')
   if (endEntry && !chosen.includes(endEntry)) chosen.push(endEntry) // "stop now" always competes
@@ -900,6 +913,20 @@ function searchNode(state: GameState, me: PlayerId, cfg: SearchConfig, deadline:
   } finally { if (loopK) PATH_KEYS.pop() }
   if (depth === ROOT_DEPTH) ROOT_PICK = bestPick
   return { val: bestVal, plan: { kind: 'act', action: bestAction, next: bestNext } }
+}
+
+/** The Fast computer's answer to a fight question asked of me ("tap defenders?", "does the attacked unit
+ *  stay in the fight?"), as one of `kids`; null for any other position. Its rules are plain ones a player
+ *  would follow (bodies in front of the Avatar, the Avatar out of a fight a defender has joined), which
+ *  makes it the right answer to fall back on. */
+function fastFightAnswer<T extends { action: Action }>(state: GameState, me: PlayerId, kids: T[]): T | null {
+  const p = state.prompts[0]
+  if (!p || (p.kind !== 'defend' && p.kind !== 'stayInFight') || actingSeatFor(state, p.player) !== me) return null
+  const norm = (a: Action): string => (a.t === 'prompt' ? JSON.stringify(Array.isArray(a.choice) ? [...a.choice].sort() : a.choice) : '')
+  try {
+    const want = norm(botAction(state, me))
+    return kids.find((c) => c.action.t === 'prompt' && norm(c.action) === want) ?? null
+  } catch { return null }
 }
 
 /** is `a` the cast of an Artifact card? */
@@ -1201,6 +1228,13 @@ function searchBotActionInner(state: GameState, me: PlayerId, cfg: SearchConfig)
     // no plan: the user's rule — a plain site under the Avatar, defensive sites kept for the front
     const pick = plan ? planFirstSite(plan, state, ids) : cfg.humanOpenings === false ? null : humanFirstSite(state, ids, (n) => hostileSiteWeight(n) > 0)
     if (pick) return { t: 'prompt', promptId: p0.id, choice: pick }
+  }
+  // A defender has stepped in for my Avatar at death's door: the Avatar leaves the fight. Staying means the
+  // attacker puts one point on it and the game is over; nothing its own strike could do is worth that.
+  if (cfg.safeFightAnswers !== false && p0 && p0.kind === 'stayInFight' && actingSeatFor(state, p0.player) === me) {
+    const u = state.units[p0.data?.unitId]
+    const leave: Action = { t: 'prompt', promptId: p0.id, choice: false }
+    if (u?.isAvatar && u.controller === me && u.deathsDoor && legal(state, me, leave)) { PLAN = null; CONTS[me] = null; return leave }
   }
   // Hardcoded turn-2 opening: plant a held site directly in front of the avatar before searching.
   if (!p0 && state.activePlayer === me) {
