@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-09T15:54:34.320Z",
+ "savedAt": "2026-12-09T15:54:49.689Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
@@ -468,6 +468,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turn 9, when Whirling Blades with Stygian Archers wiped the Computer's board and took its Necromancer from 14 life to 3.\n\nKey moments:\n\nTurn 8 (Computer): It cast Snapjaw Raptor and War Horse and sent both at Dark Tower, committing most of its army next to your Archers. The engine would open the same way (Temple of Moloch), so the opening was not the error. The cost was that the whole board stood exposed to a sweep. The two hits cost you 4 life but did not threaten you.\n\nTurn 9 (You): This was the decisive play. Whirling Blades with the Archers killed two War Horses, the Raptor, the Hyena and a Skeleton. Each kill gave you a Skeleton, so you got five. You then attacked the Necromancer with Archers, Nightgaunts and Bats, leaving it at 3. The log doesn't show whether lethal was possible that turn, so I can't call it a miss.\n\nTurn 11 (You): A Skeleton attack brought the Necromancer to 0 life, \"death's door\". It still had to be hit again, and you cast Vampire Bats rather than finish it. It lived two more turns.\n\nTurn 12 (Computer): It cast Infiltrate to steal Stygian Archers. The engine would instead have moved the Necromancer from c1 to c2. Stealing the Archers did not save a Necromancer already at 0 life, and you finished it with the Bats on turn 13.\n\nFor you: once the opposing avatar is at 0 life, count exactly what can reach it and send that first. Hold back anything that can't reach it. You gave the Computer two extra turns.\n\nFor the bot: it plays into obvious sweeper range, as on turn 8. It also spends its turn on a flashy steal instead of dealing with its avatar's danger. On turn 10 its Torshammar Trinket \"flies back to its owner\", which looks like a wasted cast. I see no clear rules mistake by the simulator. The odd Whirling Blades damage lines (a 1 and then several 3s) may be a display quirk, but the log is too thin to say.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796831290796,
