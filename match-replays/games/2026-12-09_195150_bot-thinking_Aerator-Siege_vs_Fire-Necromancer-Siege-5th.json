@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-09T20:06:06.783Z",
+ "savedAt": "2026-12-09T20:06:27.073Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
@@ -794,6 +794,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turn 20, when the Computer pushed your Rolling Boulder through its own avatar at 7 life and left itself at 3, which you finished a few turns later.\n\nKey moments:\n\nTurn 12 (Computer, good play): It sacrificed Sinkhole to destroy your Manor at Daperyll Hill, a swing of about +123 in its favour. The Computer had been behind in the score, and this brought it back into the game.\n\nTurn 17 (You, error): Daperyll Vampire attacked Colicky Dragonettes into Wild Fanatic and two River of Blood sites. The healing dropped from 4 to 1 and the Vampire died to a double block. Attacking a stronger target, or one without those sites around it, would have kept your lifegain.\n\nTurn 19 (You, risky): Tooth Faeries killed Siege Giant and Sturmgeist hit for 3, putting the Computer at 7. Then you cast Rolling Boulder with your whole board clustered. The Computer controlled the stolen Gyre Hippogriffs, which could push it, and the Boulder killed four of your units. It was not fatal, because the pushes also hurt the Computer.\n\nTurn 20 (Computer, error): It pushed the Boulder, and its own Necromancer took 4 (7 to 3). It had a safer second push, which still hit your avatar, so the first push was unnecessary self-damage. Your reply with Magic Missiles and Vampire Bats then took it to 0.\n\nFor you: before casting Rolling Boulder, check whether the opponent has a unit that can push it, and keep your best minions out of its path. Don't send a lifedrain attacker into River of Blood and a possible blocker.\n\nFor the bot: it knowingly used a mass-damage effect that hit its own avatar at low life. It also kept stealing your minions with Infiltrate (Hippogriffs on turn 8, Vampire on turn 16) but did not use them well. I see no clear rules mistakes by the simulator. The engine re-check only disagreed on minor sequencing on turns 14 and 22.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796845910504,
