@@ -1,11 +1,473 @@
 {
- "savedAt": "2026-12-09T15:54:33.059Z",
+ "savedAt": "2026-12-09T15:54:34.320Z",
  "codeCommit": "6edd270",
  "finished": true,
  "winner": "You",
  "turns": 13,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 13,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -315
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     2,
+     1
+    ],
+    "score": -129
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     5,
+     1
+    ],
+    "score": -228
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": -145
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     18,
+     14
+    ],
+    "hand": [
+     2,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     8,
+     2
+    ],
+    "score": -258
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     14
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     8,
+     6
+    ],
+    "score": -139
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     18,
+     14
+    ],
+    "hand": [
+     1,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     8,
+     5
+    ],
+    "score": -191
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     14,
+     14
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     3,
+     6
+    ],
+    "power": [
+     8,
+     10
+    ],
+    "score": 8
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     15,
+     3
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     8,
+     1
+    ],
+    "power": [
+     13,
+     1
+    ],
+    "score": -776
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     14,
+     3
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     8,
+     2
+    ],
+    "power": [
+     13,
+     2
+    ],
+    "score": -749
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     8,
+     1
+    ],
+    "power": [
+     14,
+     1
+    ],
+    "score": -1239
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     11,
+     4
+    ],
+    "score": -730
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     0
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     7,
+     2
+    ],
+    "power": [
+     11,
+     4
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 87,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Active Volcano at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Dark Tower at (3,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "You casts Gibbous Nightgaunts.",
+     "Palliburrie Bats moves to c2."
+    ]
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "change": 147,
+    "log": [
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays The Manor at Daperyll Hill at (4,2).",
+     "Stygian Archers moves to c2.",
+     "Palliburrie Bats moves to b3.",
+     "Palliburrie Bats attacks Skeleton!",
+     "Skeleton takes 2 damage.",
+     "Palliburrie Bats takes 1 damage.",
+     "Skeleton dies. (killed by Palliburrie Bats)",
+     "You casts Ring of Morrigan.",
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Temple of Moloch at (4,3).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "Computer casts Snapjaw Raptor.",
+     "War Horse moves to c2.",
+     "War Horse attacks Dark Tower!",
+     "You loses 2 life (now 16).",
+     "Dark Tower is struck for 2.",
+     "Computer casts War Horse.",
+     "Snapjaw Raptor moves to c2.",
+     "Snapjaw Raptor attacks Dark Tower!",
+     "Snapjaw Raptor has Stealth: this attack can't be defended."
+    ]
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "change": -757,
+    "log": [
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Gothic Tower at (2,2).",
+     "Gothic Tower hums with power: +① this turn.",
+     "You casts Whirling Blades.",
+     "War Horse takes 1 damage.",
+     "You gains 1 life (now 15).",
+     "War Horse takes 3 damage.",
+     "Snapjaw Raptor takes 3 damage.",
+     "War Horse takes 3 damage.",
+     "Necromancer takes 3 damage (life 11).",
+     "Redmane Hyena takes 3 damage.",
+     "Skeleton takes 3 damage.",
+     "War Horse dies. (killed by Stygian Archers)",
+     "Redmane Hyena dies. (killed by Stygian Archers)",
+     "Skeleton dies. (killed by Stygian Archers)",
+     "Snapjaw Raptor dies. (killed by Stygian Archers)",
+     "War Horse dies. (killed by Stygian Archers)",
+     "A Skeleton token appears.",
+     "The fallen rises again, fletched with stygian arrows.",
+     "A Skeleton token appears.",
+     "The fallen rises again, fletched with stygian arrows.",
+     "A Skeleton token appears.",
+     "The fallen rises again, fletched with stygian arrows."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -261,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays River of Blood at (1,3).",
+     "Computer casts Infiltrate.",
+     "Computer gains control of Stygian Archers!",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Palliburrie Bats attacks Necromancer!",
+     "Skeleton defends!",
+     "Death blow! Necromancer is defeated.",
+     "Skeleton takes 1 damage.",
+     "Palliburrie Bats takes 1 damage.",
+     "Palliburrie Bats takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 8,
+    "played": [
+     "Avatar: tap to PLAY Temple of Moloch at b2",
+     "CAST Snapjaw Raptor at c2",
+     "War Horse at c2 moves to c3 and ATTACKS THE SITE there {no defender in reach}",
+     "CAST War Horse at c2",
+     "Snapjaw Raptor at c2 moves to c3 and ATTACKS THE SITE there {cannot be defended: Stealth}",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Temple of Moloch at b2",
+    "same": true
+   },
+   {
+    "turn": 12,
+    "played": [
+     "Avatar: tap to PLAY River of Blood at e2",
+     "CAST Infiltrate targeting Stygian Archers (enemy) at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Necromancer at c1 moves to c2",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796831290796,
