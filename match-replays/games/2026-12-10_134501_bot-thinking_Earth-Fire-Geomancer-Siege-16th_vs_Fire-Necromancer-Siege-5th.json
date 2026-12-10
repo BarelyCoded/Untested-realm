@@ -1,11 +1,845 @@
 {
- "savedAt": "2026-12-10T14:00:05.149Z",
+ "savedAt": "2026-12-10T14:00:06.956Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
  "turns": 24,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 24,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -151
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -207
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": -124
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     3,
+     2
+    ],
+    "score": -224
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -96
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     1,
+     3
+    ],
+    "score": -178
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     1,
+     5
+    ],
+    "score": -13
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     6,
+     3
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     6,
+     4
+    ],
+    "score": -141
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     6,
+     2
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     6,
+     8
+    ],
+    "score": 103
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     7,
+     3
+    ],
+    "score": -60
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     12,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     3,
+     5
+    ],
+    "power": [
+     7,
+     6
+    ],
+    "score": 23
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     11,
+     19
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     6,
+     4
+    ],
+    "power": [
+     12,
+     4
+    ],
+    "score": -138
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     8,
+     19
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     10,
+     5
+    ],
+    "score": 6
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     8,
+     16
+    ],
+    "hand": [
+     5,
+     2
+    ],
+    "units": [
+     5,
+     3
+    ],
+    "power": [
+     13,
+     3
+    ],
+    "score": -109
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     8,
+     16
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     13,
+     8
+    ],
+    "score": -21
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     6,
+     14
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     15,
+     2
+    ],
+    "score": -88
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     4,
+     14
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     13,
+     7
+    ],
+    "score": 162
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     4,
+     9
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     14,
+     1
+    ],
+    "score": -110
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     4,
+     9
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     14,
+     5
+    ],
+    "score": 8
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     7
+    ],
+    "life": [
+     4,
+     3
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     16,
+     1
+    ],
+    "score": -306
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     3,
+     1
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     5,
+     1
+    ],
+    "power": [
+     16,
+     1
+    ],
+    "score": -375
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     8,
+     5
+    ],
+    "life": [
+     3,
+     0
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     5,
+     0
+    ],
+    "power": [
+     16,
+     0
+    ],
+    "score": -544
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     3,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     16,
+     3
+    ],
+    "score": -479
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     3,
+     0
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     5,
+     0
+    ],
+    "power": [
+     16,
+     0
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 83,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their spellbook.",
+     "You plays Valley at (2,2).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "The earth heaves up a spur of Rubble.",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Mobbed Court at (2,4).",
+     "Computer casts Snapjaw Raptor.",
+     "Computer casts Gift of the Serpent.",
+     "Computer draws a card from their spellbook.",
+     "Snapjaw Raptor moves to b2.",
+     "Snapjaw Raptor attacks Valley!",
+     "Snapjaw Raptor has Stealth: this attack can't be defended.",
+     "Snapjaw Raptor loses Stealth.",
+     "You loses 2 life (now 18).",
+     "Valley is struck for 2.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Boulevard of Bones!",
+     "You loses 1 life (now 17).",
+     "Boulevard of Bones is struck for 1."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "change": 116,
+    "log": [
+     "— Turn 8: You —",
+     "You draws a card from their spellbook.",
+     "Geomancer: Replace adjacent Rubble with topmost atlas site.",
+     "The Rubble is reshaped into Trapper's Rest.",
+     "You plays Trapper's Rest at (2,1).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "You casts Pudge Butcher.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Skeleton!",
+     "Skeleton takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies. (killed by Skeleton)",
+     "Skeleton dies. (killed by Skeleton)",
+     "— Turn 9: Computer —",
+     "Computer draws a card from their atlas.",
+     "Snapjaw Raptor moves to c2.",
+     "Snapjaw Raptor attacks Boulevard of Bones!",
+     "You loses 2 life (now 15).",
+     "Boulevard of Bones is struck for 2.",
+     "Computer plays Red Desert at (4,3).",
+     "Computer casts Redcap Powries.",
+     "Redcap Powries moves to c2.",
+     "Redcap Powries attacks Boulevard of Bones!"
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": 183,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You plays Rift Valley at (1,2).",
+     "Pudge Butcher: Throw the hook (projectile drag).",
+     "Pudge's hook drags Siege Giant in!",
+     "Siege Giant takes 5 damage.",
+     "Pudge Butcher takes 4 damage.",
+     "Siege Giant dies. (killed by Pudge Butcher)",
+     "Autumn Unicorn attacks Skeleton!",
+     "Skeleton takes 4 damage.",
+     "Autumn Unicorn takes 1 damage.",
+     "Skeleton dies. (killed by Autumn Unicorn)",
+     "Arjaro Exorcist moves to c3.",
+     "Arjaro Exorcist attacks Skeleton!",
+     "Skeleton takes 2 damage.",
+     "Arjaro Exorcist takes 1 damage.",
+     "Skeleton dies. (killed by Arjaro Exorcist)",
+     "Skeleton attacks Red Desert!",
+     "Computer loses 1 life (now 15).",
+     "Red Desert is struck for 1.",
+     "Skeleton moves to d3.",
+     "Skeleton attacks Red Desert!",
+     "Computer loses 1 life (now 14).",
+     "Red Desert is struck for 1."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "change": -154,
+    "log": [
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "You casts Onslaught.",
+     "ONSLAUGHT!",
+     "Skeleton attacks Quarrelsome Kobolds!",
+     "Quarrelsome Kobolds takes 2 damage.",
+     "Skeleton takes 2 damage.",
+     "Quarrelsome Kobolds dies. (killed by Skeleton)",
+     "Skeleton dies. (killed by Quarrelsome Kobolds)",
+     "Sir Priamus moves to b3.",
+     "Sir Priamus attacks Skeleton!",
+     "Sir Priamus's lance shatters after the blow.",
+     "Skeleton takes 4 damage.",
+     "Skeleton dies. (killed by Sir Priamus)",
+     "Autumn Unicorn moves to c3.",
+     "Autumn Unicorn attacks Court of Equity!",
+     "Computer loses 5 life (now 9).",
+     "Court of Equity is struck for 5.",
+     "Skeleton moves to d2.",
+     "Skeleton attacks War Horse!",
+     "War Horse takes 2 damage.",
+     "Skeleton takes 2 damage.",
+     "War Horse dies. (killed by Skeleton)",
+     "Skeleton dies. (killed by War Horse)"
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "change": -383,
+    "log": [
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "Geomancer moves to c2.",
+     "Pudge Butcher: Throw the hook (projectile drag).",
+     "Pudge's hook drags Saracen Raiders in!",
+     "Saracen Raiders takes 5 damage.",
+     "Pudge Butcher takes 3 damage.",
+     "Saracen Raiders dies. (killed by Pudge Butcher)",
+     "Sir Priamus moves to b4.",
+     "Sir Priamus attacks Mobbed Court!",
+     "Computer loses 2 life (now 7).",
+     "Mobbed Court is struck for 2.",
+     "Autumn Unicorn moves to c4.",
+     "Autumn Unicorn attacks Sinkhole!",
+     "Computer loses 4 life (now 3).",
+     "Sinkhole is struck for 4.",
+     "Clamor of Harpies moves to c3.",
+     "Clamor of Harpies attacks Skeleton!",
+     "Skeleton takes 3 damage.",
+     "Clamor of Harpies takes 1 damage.",
+     "Skeleton dies. (killed by Clamor of Harpies)",
+     "You casts Shield Maidens.",
+     "You casts Toolbox.",
+     "— Turn 21: Computer —"
+    ]
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "change": -956,
+    "log": [
+     "— Turn 23: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Remote Desert at (5,2).",
+     "Computer casts Sinterfee.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Torshammar Trinket.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 24: You —",
+     "You draws a card from their spellbook.",
+     "Clamor of Harpies attacks Necromancer!",
+     "Sinterfee defends!",
+     "Sinterfee takes 3 damage.",
+     "Clamor of Harpies takes 1 damage.",
+     "Sinterfee dies. (killed by Clamor of Harpies)",
+     "Autumn Unicorn attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 4 damage.",
+     "Skeleton dies. (killed by Autumn Unicorn)",
+     "Shield Maidens moves to d4.",
+     "Shield Maidens attacks Necromancer!",
+     "Death blow! Necromancer is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 17,
+    "played": [
+     "CAST Quarrelsome Kobolds at b2",
+     "CAST War Horse at b2",
+     "War Horse at b2 moves to b3 and ATTACKS THE SITE there {no defender in reach}",
+     "Skeleton at d1 moves to d2",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Skeleton at c1 moves to c2",
+     "Avatar: tap to PLAY Active Volcano at b1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Quarrelsome Kobolds at b2",
+    "same": true
+   },
+   {
+    "turn": 19,
+    "played": [
+     "CAST Saracen Raiders at b4",
+     "Necromancer at c1 moves to b1",
+     "ABILITY \"raise\" of Necromancer at b1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Saracen Raiders at b4",
+    "same": true
+   },
+   {
+    "turn": 23,
+    "played": [
+     "Avatar: tap to PLAY Remote Desert at a3",
+     "CAST Sinterfee at b1",
+     "ABILITY \"raise\" of Necromancer at b1",
+     "CAST Torshammar Trinket handed to Sinterfee at b1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Sinterfee at b2",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796910301740,
