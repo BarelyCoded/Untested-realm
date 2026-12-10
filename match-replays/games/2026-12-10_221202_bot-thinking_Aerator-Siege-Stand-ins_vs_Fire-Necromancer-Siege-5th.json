@@ -1,11 +1,822 @@
 {
- "savedAt": "2026-12-10T22:23:57.871Z",
+ "savedAt": "2026-12-10T22:24:18.665Z",
  "codeCommit": "f68d91b",
  "finished": true,
  "winner": "Computer",
  "turns": 25,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 25,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -143
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -199
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     4
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -103
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     4
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     3,
+     3
+    ],
+    "score": -265
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     3
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     3,
+     6
+    ],
+    "score": -106
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     6,
+     3
+    ],
+    "power": [
+     10,
+     4
+    ],
+    "score": -269
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": 86
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     16,
+     16
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -20
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     3,
+     4
+    ],
+    "life": [
+     15,
+     16
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 146
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     15,
+     16
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": 31
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     4,
+     5
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 229
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": 87
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     0,
+     4
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 212
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     14,
+     16
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": 89
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     11,
+     16
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     4,
+     8
+    ],
+    "score": 282
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     13,
+     16
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": 86
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     9,
+     16
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     4,
+     6
+    ],
+    "score": 257
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     11,
+     16
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     6,
+     5
+    ],
+    "score": 153
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     9,
+     16
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     6,
+     6
+    ],
+    "score": 244
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     9,
+     16
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     9,
+     2
+    ],
+    "score": 51
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     3,
+     16
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": 575
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     3,
+     13
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     4
+    ],
+    "power": [
+     2,
+     6
+    ],
+    "score": 477
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     13
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     6
+    ],
+    "power": [
+     2,
+     9
+    ],
+    "score": 1500
+   },
+   {
+    "turn": 24,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     13
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": 771
+   },
+   {
+    "turn": 25,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     0,
+     13
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     4
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 8,
+    "player": 0,
+    "change": 249,
+    "log": [
+     "— Turn 7: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Red Desert at (2,4).",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Computer casts Rolling Boulder.",
+     "Sinterfee: Push the Rolling Boulder.",
+     "Stygian Archers takes 4 damage.",
+     "Skeleton takes 4 damage.",
+     "Highland Falconer takes 4 damage.",
+     "Vampire Bats takes 4 damage.",
+     "Interrogator takes 4 damage (life 16).",
+     "Highland Falconer takes 4 damage.",
+     "Palliburrie Bats takes 4 damage.",
+     "The Boulder thunders to a stop at (3,1).",
+     "Stygian Archers dies.",
+     "Skeleton dies.",
+     "Highland Falconer dies.",
+     "Palliburrie Bats dies.",
+     "Highland Falconer dies.",
+     "Vampire Bats dies.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "— Turn 8: You —",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "change": 83,
+    "log": [
+     "— Turn 10: You —",
+     "You draws a card from their spellbook.",
+     "You plays Lone Tower at (4,1).",
+     "You casts Magic Missiles.",
+     "Colicky Dragonettes takes 1 damage.",
+     "Colicky Dragonettes takes 1 damage.",
+     "Colicky Dragonettes takes 1 damage.",
+     "Colicky Dragonettes dies. (killed by Interrogator)",
+     "— Turn 11: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Bureau of Occult Control at (4,3).",
+     "Computer casts Colicky Dragonettes.",
+     "Computer casts Vile Imp.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Interrogator takes 1 damage (life 14)."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "change": 70,
+    "log": [
+     "— Turn 14: You —",
+     "You draws a card from their atlas.",
+     "You casts Daperyll Vampire.",
+     "You plays Mountain Peaks at (1,1).",
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Temple of Moloch at (4,4).",
+     "Computer casts Snapjaw Raptor.",
+     "Computer casts Torshammar Trinket.",
+     "Snapjaw Raptor moves to d2.",
+     "Snapjaw Raptor attacks Updraft Ridge!",
+     "Snapjaw Raptor has Stealth: this attack can't be defended.",
+     "Snapjaw Raptor loses Stealth.",
+     "You loses 3 life (now 11).",
+     "Updraft Ridge is struck for 3.",
+     "Skeleton moves to d3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Vile Imp moves to c1.",
+     "The Torshammar Trinket flies back to its owner."
+    ]
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "change": 67,
+    "log": [
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Torshammar Trinket.",
+     "Computer casts Wild Fanatic.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Wild Fanatic moves to c1.",
+     "Wild Fanatic attacks Interrogator!",
+     "Interrogator takes 2 damage (life 11).",
+     "Wild Fanatic takes 1 damage.",
+     "Skeleton moves to d2.",
+     "Skeleton attacks Updraft Ridge!",
+     "You loses 2 life (now 9).",
+     "Updraft Ridge is struck for 2.",
+     "Computer draws a card from their atlas.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to c4.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "You plays Free City at (2,2).",
+     "You casts Torshammar Trinket.",
+     "Daperyll Vampire attacks Skeleton!",
+     "River of Blood reduces the healing: 5 → 2."
+    ]
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "change": 331,
+    "log": [
+     "— Turn 20: You —",
+     "You draws a card from their spellbook.",
+     "Sissi Marksmen shoots Skeleton.",
+     "Skeleton takes 2 damage.",
+     "Skeleton dies. (killed by Sissi Marksmen)",
+     "You casts Torshammar Trinket.",
+     "Interrogator moves to d1.",
+     "Interrogator attacks Wild Fanatic!",
+     "Wild Fanatic takes 2 damage.",
+     "Interrogator takes 2 damage (life 7).",
+     "Wild Fanatic dies. (killed by Interrogator)",
+     "Daperyll Vampire moves to c3.",
+     "Daperyll Vampire attacks Necromancer!",
+     "Skeleton defends!",
+     "River of Blood reduces the healing: 4 → 2.",
+     "You gains 2 life (now 9).",
+     "Skeleton takes 4 damage.",
+     "Daperyll Vampire takes 1 damage.",
+     "Skeleton dies. (killed by Daperyll Vampire)",
+     "You casts Gibbous Nightgaunts.",
+     "The Torshammar Trinket flies back to its owner.",
+     "— Turn 21: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Necromancer: Push the Rolling Boulder."
+    ]
+   },
+   {
+    "turn": 23,
+    "player": 1,
+    "change": 925,
+    "log": [
+     "— Turn 22: You —",
+     "You draws a card from their spellbook.",
+     "Interrogator picks up Rolling Boulder.",
+     "Interrogator moves to c1.",
+     "You casts Lightning Bolt.",
+     "Necromancer takes 3 damage (life 13).",
+     "— Turn 23: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Clamor of Harpies moves to d2.",
+     "Clamor of Harpies attacks Updraft Ridge!",
+     "You loses 3 life (now 0).",
+     "Interrogator is at death's door!",
+     "Updraft Ridge is struck for 3.",
+     "Computer casts Torshammar Trinket.",
+     "Skeleton moves to c1.",
+     "Computer casts War Horse.",
+     "Necromancer moves to d3.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Skeleton moves to c3.",
+     "The Torshammar Trinket flies back to its owner."
+    ]
+   }
+  ],
+  "checks": [],
+  "rejected": 0
+ },
+ "review": "The game turned on turn 7, when the Computer's Rolling Boulder wiped out your whole developing board. From then on you lost a race of small site attacks against your life total.\n\nKey moments:\n\nTurn 6-7 (You erred): You went to six minions (power 10) in one cast turn, with the Archers, two Falconers, Bats and a Skeleton all in the boulder's lane. Turn 7 Rolling Boulder plus Sinterfee's push killed six of them at once and cost you 4 life. The better play was to deploy fewer minions or spread them across rows. I can't tell from the log whether you could have known the Computer held the boulder.\n\nTurn 8 (You erred): You pushed the boulder and killed only Sinterfee, and it stopped at (3,4), the Computer's own area. The Necromancer picked it up on turn 9 and held it for the rest of the game. The report doesn't say what the engine would have played here.\n\nTurns 20-21 (You erred): Your Vampire attacked the Necromancer, which was holding the boulder. On turn 21 the Computer pushed it twice, killing the Vampire and the Nightgaunts, and your life fell to 3.\n\nTurn 22 (You erred): At 3 life you cast Lightning Bolt on the Necromancer (13 life left) and moved the Interrogator to c1. Updraft Ridge at d2 was still undefended, and Clamor of Harpies hit it for exactly 3 on turn 23. The log doesn't show whether the Harpies could have been killed, but protecting that site was the priority.\n\nFor you: Count the damage your sites can take each turn and keep a blocker or removal ready for every site on the Computer's side. Almost all of your life loss came from unblocked attacks on Updraft Ridge and Lone Tower.\n\nFor the bot: It sends Skeletons and the War Horse into boulder lanes. On turn 24 two Skeletons and the War Horse died to your pushes. It also plays the Torshammar Trinket every turn with little visible effect. I see no clear simulator rules mistakes in this log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796940722264,
