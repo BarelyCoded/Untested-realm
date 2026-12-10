@@ -1,11 +1,906 @@
 {
- "savedAt": "2026-12-10T14:20:07.039Z",
+ "savedAt": "2026-12-10T14:20:08.813Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
  "turns": 27,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 27,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -285
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -133
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -201
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     3
+    ],
+    "score": -110
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": -173
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     18,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": 16
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     2,
+     7
+    ],
+    "score": -61
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     3
+    ],
+    "units": [
+     1,
+     5
+    ],
+    "power": [
+     2,
+     11
+    ],
+    "score": 59
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     19,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     3,
+     4
+    ],
+    "power": [
+     5,
+     9
+    ],
+    "score": -109
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     16,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     11
+    ],
+    "score": 114
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     7,
+     4
+    ],
+    "life": [
+     15,
+     20
+    ],
+    "hand": [
+     2,
+     4
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     4,
+     8
+    ],
+    "score": 60
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     15,
+     20
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     5
+    ],
+    "power": [
+     4,
+     12
+    ],
+    "score": 136
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": -72
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     13,
+     18
+    ],
+    "hand": [
+     2,
+     2
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     5
+    ],
+    "score": 192
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     8,
+     5
+    ],
+    "life": [
+     12,
+     18
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     2
+    ],
+    "score": 134
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     12,
+     18
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     7
+    ],
+    "score": 299
+   },
+   {
+    "turn": 17,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     12,
+     18
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": 197
+   },
+   {
+    "turn": 18,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     12,
+     18
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     0,
+     3
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 260
+   },
+   {
+    "turn": 19,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     7,
+     10
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": 217
+   },
+   {
+    "turn": 20,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     6,
+     9
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": 276
+   },
+   {
+    "turn": 21,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     6,
+     8
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": 154
+   },
+   {
+    "turn": 22,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     4,
+     7
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     0,
+     2
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 317
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     4,
+     4
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -17
+   },
+   {
+    "turn": 24,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     3,
+     3
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     5
+    ],
+    "score": 107
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     6,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -444
+   },
+   {
+    "turn": 26,
+    "player": 1,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     6,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -287
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "sites": [
+     9,
+     6
+    ],
+    "life": [
+     6,
+     0
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 169,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Siege Giant moves to c3.",
+     "Skeleton moves to c4.",
+     "Computer casts Saracen Raiders.",
+     "Computer draws a card from their atlas.",
+     "Skeleton moves to b4.",
+     "Skeleton: Sacrifice this minion to Moloch → gain ②.",
+     "Moloch is pleased. ② granted.",
+     "Skeleton dies. (killed by Skeleton)",
+     "Computer casts Gift of the Serpent.",
+     "Computer draws a card from their spellbook.",
+     "Saracen Raiders attacks Fertile Earth!",
+     "You loses 3 life (now 16).",
+     "Fertile Earth is struck for 3.",
+     "Runeling takes 1 damage.",
+     "Runeling dies.",
+     "Common Sense is discarded — only its bonded caster could cast it.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You casts Magic Missiles.",
+     "Saracen Raiders takes 1 damage.",
+     "You gains 1 life (now 17).",
+     "Saracen Raiders takes 1 damage."
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -132,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Skeleton moves to c3.",
+     "Computer plays Remote Desert at (4,4).",
+     "Siege Giant takes 1 damage.",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Computer casts Snapjaw Raptor.",
+     "Computer casts War Horse.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "Archimago moves to c2.",
+     "You casts Magic Missiles.",
+     "Siege Giant takes 1 damage.",
+     "You gains 1 life (now 16).",
+     "Siege Giant takes 1 damage.",
+     "Siege Giant takes 1 damage.",
+     "Siege Giant takes 1 damage.",
+     "Siege Giant dies. (killed by Archimago)",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Archimago echoes Magic Missiles.",
+     "You casts Magic Missiles."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": 206,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer draws a card from their atlas.",
+     "Computer casts Vile Imp.",
+     "Computer casts Blaze of Glory.",
+     "Computer loses 2 life (now 18).",
+     "The Mobbed Court bays for blood — 2 life lost.",
+     "Vile Imp charges into a blaze of glory (2 foes)!",
+     "Root Spider takes 2 damage.",
+     "Vile Imp takes 2 damage.",
+     "Root Spider dies. (killed by Vile Imp)",
+     "Root Spider takes 2 damage.",
+     "Vile Imp takes 2 damage.",
+     "Root Spider dies. (killed by Vile Imp)",
+     "Vile Imp dies.",
+     "Colicky Dragonettes moves to d2.",
+     "Colicky Dragonettes attacks Windmill!",
+     "You loses 3 life (now 14).",
+     "Windmill is struck for 3.",
+     "Archimago takes 1 damage (life 13).",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "You plays Wormelow Tump at (1,1).",
+     "Archimago: Banish 3 dead magics → recast one."
+    ]
+   },
+   {
+    "turn": 23,
+    "player": 0,
+    "change": -171,
+    "log": [
+     "— Turn 22: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Colicky Dragonettes.",
+     "Necromancer attacks Archimago!",
+     "Archimago takes 1 damage (life 5).",
+     "Necromancer takes 1 damage (life 7).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Archimago takes 1 damage (life 4).",
+     "— Turn 23: You —",
+     "You draws a card from their spellbook.",
+     "You casts Bury.",
+     "Skeleton takes 1 damage.",
+     "River of Blood reduces the healing: 1 → 0.",
+     "Skeleton dies. (killed by Archimago)",
+     "Colicky Dragonettes is buried!",
+     "Colicky Dragonettes dies. (killed by Archimago)",
+     "You casts Paladins of Bazia.",
+     "Necromancer takes 1 damage (life 6).",
+     "River of Blood reduces the healing: 1 → 0.",
+     "Archimago: Banish 3 dead magics → recast one.",
+     "Archimago echoes Research.",
+     "You casts Research.",
+     "Necromancer takes 1 damage (life 5)."
+    ]
+   },
+   {
+    "turn": 25,
+    "player": 0,
+    "change": -427,
+    "log": [
+     "— Turn 24: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Redmane Hyena.",
+     "The Hyena swells with demonic marrow!",
+     "Necromancer moves to c3.",
+     "Necromancer attacks Archimago!",
+     "Archimago takes 1 damage (life 3).",
+     "Necromancer takes 1 damage (life 3).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 25: You —",
+     "You draws a card from their spellbook.",
+     "Paladins of Bazia moves to d3.",
+     "Paladins of Bazia attacks Hellmouth!",
+     "Redmane Hyena defends!",
+     "Redmane Hyena takes 4 damage.",
+     "Paladins of Bazia's ward breaks.",
+     "Redmane Hyena dies. (killed by Paladins of Bazia)",
+     "You casts Divine Healing.",
+     "Skeleton takes 1 damage.",
+     "River of Blood reduces the healing: 1 → 0.",
+     "Skeleton dies. (killed by Archimago)",
+     "River of Blood reduces the healing: 7 → 3.",
+     "You gains 3 life (now 6)."
+    ]
+   },
+   {
+    "turn": 27,
+    "player": 0,
+    "change": -1056,
+    "log": [
+     "— Turn 26: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Clamor of Harpies.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Necromancer moves to b3.",
+     "— Turn 27: You —",
+     "You draws a card from their spellbook.",
+     "You casts Lightning Bolt.",
+     "Death blow! Necromancer is defeated.",
+     "River of Blood reduces the healing: 1 → 0."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 22,
+    "played": [
+     "CAST Colicky Dragonettes at c1",
+     "Necromancer at c1 stays and ATTACKS Archimago (enemy) at c1 {no defender in reach}",
+     "ABILITY \"raise\" of Necromancer at c1",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Colicky Dragonettes at c2",
+    "same": false
+   },
+   {
+    "turn": 24,
+    "played": [
+     "CAST Redmane Hyena at c2",
+     "Necromancer at c1 moves to c2 and ATTACKS Archimago (enemy) at c2 {no defender in reach}",
+     "ABILITY \"raise\" of Necromancer at c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Redmane Hyena at c2",
+    "same": true
+   },
+   {
+    "turn": 26,
+    "played": [
+     "CAST Clamor of Harpies at c1",
+     "ABILITY \"raise\" of Necromancer at c2",
+     "Necromancer at c2 moves to d2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Clamor of Harpies at c2",
+    "same": false
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796911570676,
