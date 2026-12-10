@@ -60,7 +60,11 @@ export interface EvalWeights {
   /** per point of MY attack-power that can reach the FOE avatar next turn (bonus — pressure). */
   foeAvatarThreatened: number
   /** EXTRA per-point foe-avatar pressure when I pilot the Interrogator (striking the enemy avatar
-   *  taxes them 3 life or draws me a spell — so avatar aggression is doubly good). */
+   *  taxes them 3 life or draws me a spell — so avatar aggression is doubly good). This pays for standing
+   *  in reach, not for the strike (the strike is paid in life and in the tax), so together with
+   *  foeAvatarThreatened and one step of interrogatorChase it must stay below what the same minion's hit
+   *  pays. At 20 it did not (26 a point against ~24), and an attacker in reach of the enemy Avatar was
+   *  held back turn after turn sooner than sent at an unguarded site one step further away. */
   interrogatorAggression: number
 
   // ── Avatar safety: undefended = no co-located friendly defender ────────────
@@ -244,7 +248,7 @@ export const DEFAULT_WEIGHTS: EvalWeights = {
   fleeDeathsDoor: 3,
   noUnitDistance: 8, // the realm is 5×4: no two squares are more than 7 steps apart
   foeAvatarThreatened: 6, // avatar aggression — kept
-  interrogatorAggression: 20, // striking the enemy avatar IS the win condition (tax 3 or draw) — prized high
+  interrogatorAggression: 6, // (was 20) with foeAvatarThreatened: 12 a point of power in reach, half the ~24 a point of damage pays
 
   avatarUndefended: 9, // always on — value keeping a defender on the avatar
   guardMustBeReady: 1,
