@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-10T14:00:06.956Z",
+ "savedAt": "2026-12-10T14:00:16.900Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
@@ -840,6 +840,7 @@
   ],
   "rejected": 0
  },
+ "review": "Decided by a late swing: you fell to 4 life while the Computer sat at 14, then Onslaught on turn 18 and a massed attack on turn 20 took it from 9 to 3, and its avatar finally fell on turn 24.\n\nKey moments:\nTurn 9 (Computer's turn, +116 swing): Snapjaw Raptor and Redcap Powries hit Boulevard of Bones for 5, putting you at 12. Your turn 8 skeleton trade and Pudge Butcher left no real blockers. This was the Computer's best stretch, and the log doesn't show a clearly better turn-8 line.\n\nTurn 10 (you): Cave-In killed both attackers at once and swung the game back. This was your best play.\n\nTurn 16-17: You hooked Siege Giant with Pudge and killed it. But casting Sir Priamus cost you 2 life to Mobbed Court's bay-for-blood trigger, leaving you at 6. Turn 17 then took you to 4 (War Horse hit Funeral Pyre). Your life total was the thing nearly losing you the game, and you paid it voluntarily. The engine's first move on turn 17 matched the Computer's (Kobolds), so that turn was not an obvious Computer error.\n\nTurn 20-21: You hit hard (Sinkhole for 4, Court of Equity earlier for 5). Computer's own Blaze of Glory cost it life and left it at 1, which was bad play by the Computer.\n\nTurn 23: The Computer cast Sinterfee at b1, but the engine preferred b2. Its avatar was at death's door and it was still outnumbered, so it was lost either way.\n\nFor you: Watch your life against Mobbed Court. Each creature you cast there cost you 1-2 life, and you reached 4 life against a Skeleton deck. Hold expensive spells until you can cast them safely, or kill the Court first.\n\nFor the bot: It paid life for Blaze of Glory at 3 life (down to 1) and killed only one skeleton. It also left its avatar exposed at the front instead of keeping blockers around it. I see no clear rules mistake by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796910301740,
