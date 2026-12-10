@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-10T14:20:08.813Z",
+ "savedAt": "2026-12-10T14:20:16.974Z",
  "codeCommit": "074b9e4",
  "finished": true,
  "winner": "You",
@@ -901,6 +901,7 @@
   ],
   "rejected": 0
  },
+ "review": "Decided by attrition: the Computer's avatar kept trading life for skeletons while you whittled it down with spell-triggered pings, and your Lightning Bolt landed the death blow once it was at death's door.\n\nKey moments:\nTurn 6: The Computer's Siege Giant hurled War Horse into Perilous Bridge, which opened a long run where it out-developed you (score went from -173 to +16). You were two sites behind on minions, so there was no clean answer. The log is too thin to say what you should have done differently.\n\nTurn 10: Saracen Raiders hit Fertile Earth and killed your Runeling. You paid for Ring of Morrigan and Tithe with Mobbed Court life loss on turns 7 and 11. The swing was in the Computer's favour (+169), and your self-damage cards fed it.\n\nTurns 14-15: Vile Imp with Blaze of Glory killed both Root Spiders. On turn 15 you played Key to the City, which cost you 2 life, and then spent the rest of the turn on five failed Banish attempts. You had no minions and 12 life, so that turn was weak.\n\nTurns 19-23: When the Peaks Fell cleared the board but cost you 2 life and hit your own Archimago, leaving you at 7. You then fell to 3 by turn 24. This was the closest you came to losing; the Necromancer was trading hits with you each turn.\n\nFor you: Count the Mobbed Court's life drain before casting. It cost you about 8 life, and several of those turns ended with you near death. Remove or supplant it earlier, and do not try Banish when you do not have three dead magics.\n\nFor the bot: It attacked Archimago with the Necromancer on turns 20, 22 and 24, trading its own life each time and dropping to 3. The engine's own re-check agreed with most of its casts, though it preferred a different square for Dragonettes and Harpies. It also walked its avatar next to your Lightning Bolt range at 0 life. I see no clear rules mistake. River of Blood's healing reduction was applied consistently.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796911570676,
