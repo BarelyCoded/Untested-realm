@@ -749,6 +749,77 @@ export const featuredDecks: DeckList[] = [
       "Highland Clansmen": 1
     }
   },
+  // Aerator Siege (Stand-ins) (10 Dec 2026): Aerator Siege without the 15 cards that may not arrive before the weekend's
+  // tournament, for practice with the list that would actually be sleeved. Spellbook: 2 Sturmgeist → 2 Plumed Pegasus,
+  // The Hexham Haunts → 2nd Palliburrie Bats, Witherwing Hero → 2nd Avenging Angel, Bane of Aventis → 3rd Daperyll
+  // Vampire, Sphere of Animosity → 3rd Whirling Blades, The Black Plague → Thunderstorm, Char Omphalos → Research,
+  // Amethyst Core → 4th Magic Missiles. Atlas: Cloud City, Mirror Realm, Darkest Dungeon → a 3rd Lone, Gothic and Dark
+  // Tower; 2 Bottomless Pit and Old Mortimer's Den → Mountain Pass, 2nd Watchtower, Spire. Collection unchanged.
+  {
+    "name": "Aerator Siege (Stand-ins)",
+    "avatar": "Interrogator",
+    "spellbook": {
+      "Torshammar Trinket": 1,
+      "Ring of Morrigan": 1,
+      "Highland Princess": 1,
+      "Blink": 1,
+      "Highland Falconer": 2,
+      "Lightning Bolt": 3,
+      "Magic Missiles": 4,
+      "Palliburrie Bats": 2,
+      "Skeleton Mage": 2,
+      "Toolbox": 3,
+      "Tooth Faeries": 2,
+      "Vampire Bats": 2,
+      "Sissi Marksmen": 3,
+      "The White Death": 1,
+      "Gibbous Nightgaunts": 3,
+      "Grapple Shot": 2,
+      "Phase Assassin": 3,
+      "Plumed Pegasus": 2,
+      "Research": 1,
+      "Stygian Archers": 3,
+      "Avenging Angel": 2,
+      "Gyre Hippogriffs": 3,
+      "Rolling Boulder": 2,
+      "Skirmishers of Mu": 1,
+      "Thunderstorm": 1,
+      "Daperyll Vampire": 3,
+      "Hounds of Ondaros": 1,
+      "Legion of Gall": 1,
+      "Whirling Blades": 3,
+      "Arcane Barrage": 1
+    },
+    "atlas": {
+      "Dark Tower": 3,
+      "Free City": 1,
+      "Gothic Tower": 3,
+      "Lone Tower": 3,
+      "Mountain Pass": 1,
+      "Mountain Peaks": 3,
+      "Open Mausoleum": 2,
+      "Perilous Bridge": 2,
+      "River Rapids": 2,
+      "Spire": 1,
+      "The Manor at Daperyll Hill": 1,
+      "The Void": 1,
+      "Updraft Ridge": 3,
+      "Watchtower": 2,
+      "Wuthering Heights": 2
+    },
+    "collection": {
+      "Zap!": 1,
+      "Blink": 1,
+      "Disenchant": 1,
+      "Displace": 1,
+      "Lightning Bolt": 1,
+      "Grapple Shot": 1,
+      "Murder of Crows": 1,
+      "Raise Militia": 1,
+      "Arc Lightning": 1,
+      "Highland Clansmen": 1
+    }
+  },
   // ── Siege at the Core 2026: the best-finishing list of each of the ten best-finishing avatars ──
   // 1st of 120, 9-1 — "Mono Fire Pathfinder - Siege at the Core 2026" by Moritz B, Siege at the Core 2026 Grand Contest (Zaventem, 5 Dec 2026)
   {
@@ -1439,7 +1510,7 @@ export const featuredDecks: DeckList[] = [
 ]
 
 /** Your builds: shown in the picker but kept out of the meta field that bot tests and self-play use. */
-export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi', 'Aerator Siege'])
+export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi', 'Aerator Siege', 'Aerator Siege (Stand-ins)'])
 
 /** The meta field that bot tests, deck gauntlets and self-play play against: the Siege at the Core lists. */
 export const metaDecks: DeckList[] = featuredDecks.filter((d) => !OWN_BUILDS.has(d.name))
