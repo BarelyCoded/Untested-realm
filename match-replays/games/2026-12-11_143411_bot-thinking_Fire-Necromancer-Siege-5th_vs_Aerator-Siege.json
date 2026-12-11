@@ -1,11 +1,576 @@
 {
- "savedAt": "2026-12-11T14:40:21.643Z",
+ "savedAt": "2026-12-11T14:40:22.483Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "Computer",
  "turns": 16,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 1,
+  "turns": 16,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -397
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -268
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     2,
+     0
+    ],
+    "power": [
+     2,
+     0
+    ],
+    "score": -363
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     2,
+     2
+    ],
+    "score": -82
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -99
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     2
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": 66
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     4,
+     0
+    ],
+    "power": [
+     4,
+     0
+    ],
+    "score": -240
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": 35
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     6,
+     1
+    ],
+    "power": [
+     8,
+     3
+    ],
+    "score": -26
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     8,
+     6
+    ],
+    "score": 136
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     14,
+     20
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     8,
+     1
+    ],
+    "power": [
+     12,
+     3
+    ],
+    "score": 64
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     2,
+     20
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": 687
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     2,
+     20
+    ],
+    "hand": [
+     1,
+     2
+    ],
+    "units": [
+     6,
+     1
+    ],
+    "power": [
+     8,
+     3
+    ],
+    "score": 636
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     5,
+     6
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     1,
+     1
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     2,
+     3
+    ],
+    "score": 918
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": 938
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     0,
+     20
+    ],
+    "hand": [
+     0,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     5,
+     3
+    ],
+    "score": 1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 5,
+    "player": 0,
+    "change": 264,
+    "log": [
+     "— Turn 4: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Perilous Bridge at (3,3).",
+     "Computer casts Sissi Marksmen.",
+     "— Turn 5: You —",
+     "You draws a card from their spellbook.",
+     "You plays Red Desert at (2,2).",
+     "Skeleton moves to b2.",
+     "Skeleton moves to b1.",
+     "You casts War Horse."
+    ]
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "change": -141,
+    "log": [
+     "— Turn 6: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Bottomless Pit at (2,3).",
+     "Computer casts Cloud Spirit.",
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays Red Desert at (4,1).",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "You casts Blaze of Glory.",
+     "War Horse charges into a blaze of glory (2 foes)!",
+     "Sissi Marksmen takes 2 damage.",
+     "War Horse takes 2 damage.",
+     "Sissi Marksmen dies. (killed by War Horse)",
+     "Cloud Spirit takes 2 damage.",
+     "War Horse takes 2 damage.",
+     "Cloud Spirit dies. (killed by War Horse)",
+     "War Horse dies.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "change": 214,
+    "log": [
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer casts Gibbous Nightgaunts.",
+     "Computer plays Mountain Peaks at (2,4).",
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Mobbed Court at (4,2).",
+     "You casts Saracen Raiders.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Skeleton moves to d1.",
+     "Skeleton moves to b1."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": 90,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Dark Tower at (3,2).",
+     "Dark Tower hums with power: +① this turn.",
+     "A Skeleton token appears.",
+     "Bones rattle up from beneath the boulevard.",
+     "Computer casts Stygian Archers.",
+     "Computer casts Magic Missiles.",
+     "Skeleton takes 1 damage.",
+     "Skeleton dies.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "— Turn 11: You —",
+     "You draws a card from their spellbook.",
+     "You casts Vile Imp.",
+     "Stygian Archers takes 2 damage.",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Stygian Archers!",
+     "Gibbous Nightgaunts defends!",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "Skeleton takes 3 damage.",
+     "Skeleton dies. (killed by Gibbous Nightgaunts)",
+     "Necromancer moves to c2.",
+     "Necromancer attacks Stygian Archers!"
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": 572,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Whirling Blades.",
+     "Necromancer takes 3 damage (life 11).",
+     "Skeleton takes 3 damage.",
+     "Saracen Raiders takes 3 damage.",
+     "Vile Imp takes 3 damage.",
+     "Snapjaw Raptor takes 3 damage.",
+     "Saracen Raiders dies. (killed by Gibbous Nightgaunts)",
+     "Vile Imp dies. (killed by Gibbous Nightgaunts)",
+     "Snapjaw Raptor dies. (killed by Gibbous Nightgaunts)",
+     "Skeleton dies. (killed by Gibbous Nightgaunts)",
+     "You loses 3 life (now 8).",
+     "Gibbous Nightgaunts moves to c2.",
+     "Gibbous Nightgaunts attacks Necromancer!",
+     "Necromancer takes 3 damage (life 5).",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "You loses 3 life (now 2).",
+     "Computer draws a card from their atlas.",
+     "— Turn 13: You —",
+     "You draws a card from their spellbook.",
+     "You casts Quarrelsome Kobolds.",
+     "You casts War Horse.",
+     "You draws a card from their atlas."
+    ]
+   },
+   {
+    "turn": 16,
+    "player": 1,
+    "change": 582,
+    "log": [
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "You casts Colicky Dragonettes.",
+     "You plays Remote Desert at (5,2).",
+     "Gibbous Nightgaunts takes 1 damage.",
+     "— Turn 16: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Magic Missiles.",
+     "Death blow! Necromancer is defeated."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 6,
+    "played": [
+     "Avatar: tap to PLAY Bottomless Pit at d2",
+     "CAST Cloud Spirit at d2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Bottomless Pit at d2",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796999651899,
