@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-11T14:25:29.704Z",
+ "savedAt": "2026-12-11T14:25:50.556Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "Computer",
@@ -653,6 +653,7 @@
   "checks": [],
   "rejected": 0
  },
+ "review": "The game was decided by the computer's steady chip damage on your life total and its repeated Skeleton plus Rolling Boulder pushes, which killed every minion you played after turn 6.\n\nKey moments:\n- Turn 6 (you): Cloud Spirit attacked at c3 into Redmane Hyena, Colicky Dragonettes and a Skeleton. It traded with the Dragonettes only and died, leaving you with no board. The score swung +265 over turns 6-7. Keeping it home as a blocker, or waiting for backup, looks better.\n- Turns 9-11 (you): Arc Lightning on Siege Giant in turn 8 was good. But you had no blockers, so Powries, Hyena and a Skeleton took you from 18 to 12 on turn 9. In turn 11 the Skeleton pushed the Boulder through your Hippogriffs, which had just killed the Hyena.\n- Turns 12-13 (you): Sturmgeist came down next to the Boulder lane. The computer cast a second Rolling Boulder, and a Skeleton pushed it for 4, killing Sturmgeist. The Skeleton was the enabler, and you left it alive. The log is too thin to say whether a different placement was possible.\n- Turns 14-15 (you): you spent your turn on Black Plague, which killed only one Skeleton, and moved the Avatar. You had no minions, and Powries (4) and Wild Fanatic (2) took you to 0 life. You then spent four more turns on the edge of death.\n\nFor you: your Avatar was exposed all game. Keep a blocker back, and kill Skeletons or the Necromancer's summon engine before they get a free Boulder push. Don't play minions into a Boulder lane.\n\nFor the bot: it is careless with the Boulder. On turn 19 its push hit its own Necromancer (4 damage) and killed its own Clamor of Harpies, and a second push hit the Necromancer again. It also took four turns to finish you after you hit 0 life. I see nothing in the log that looks like a simulator rules error.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796998638457,
