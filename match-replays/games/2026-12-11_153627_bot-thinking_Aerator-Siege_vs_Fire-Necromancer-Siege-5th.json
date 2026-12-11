@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-11T15:45:26.606Z",
+ "savedAt": "2026-12-11T15:45:41.832Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "You",
@@ -648,6 +648,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by chipping away at the Computer's Necromancer. Sissi Marksmen's shots, Phase Assassin and Whirling Blades took it to death's door by T15, and Avenging Angel finished the job on T17. Your own life was down to 3 by then.\n\nKey moments:\n- T8 (Computer): Blaze of Glory on Redcap Powries killed Sissi Marksmen and Gyre Hippogriffs and also hit Interrogator, a +121 swing. The engine agrees with the bot's first move (Powries attacking Interrogator), so this was a good bot turn. The log doesn't show whether you could have known about the Blaze, so I can't call your T7 deployment a mistake. It did leave your minions bunched up where one spell could hit three of them.\n- T9 (You): Whirling Blades killed two Skeletons and hit the Necromancer for 3. Phase Assassin then hit it again, taking it from 7 to 4. This was your best turn, a -143 swing.\n- T11 (You): Phase Assassin had lost Stealth on T7, so on T11 its attack on the Necromancer could be defended. Colicky Dragonettes defended and traded with it. The Necromancer stayed at 4, so you gave up your best attacker for a minor creature. This was your error.\n- T13 (You): Sturmgeist attacked Red Desert into an untapped Saracen Raiders and the two killed each other. The site attack did not reach the Necromancer, so the trade looks poor.\n\nFor you: before attacking with a unit that has lost Stealth, check for untapped defenders. Also keep a defender or two back once your life is low, since you ended at 3 life.\n\nFor the bot:\n- It didn't defend its avatar once it was at death's door. On T16 it sent Kobolds to attack Interrogator, and the engine would have played Redmane Hyena at c2 instead of d1.\n- On T12 it cast Saracen Raiders at c2, where the engine prefers c1, and it attacked a site into Sturmgeist, losing Wild Fanatic for nothing. Sending lone Wild Fanatics forward into defenders happened repeatedly.\n- I saw no clear rules errors by the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797003387989,
