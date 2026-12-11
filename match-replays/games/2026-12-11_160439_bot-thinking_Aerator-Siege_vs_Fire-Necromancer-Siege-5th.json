@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-11T16:19:22.238Z",
+ "savedAt": "2026-12-11T16:19:37.462Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "You",
@@ -888,6 +888,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided by life totals. You pressured the Computer's life with Hippogriffs, Bats and Bane, while its Necromancer stayed exposed, and Whirling Blades on turn 20 broke its board and left the Necromancer at 3 life.\n\nKey moments:\n- Turn 14 (you): You cast Bane of Aventis into a Computer with open mana, and on turn 15 it took control with Infiltrate. Swing: +128 for the Computer. Holding Bane until Infiltrate-style tricks were less likely would have been safer. Bane came back on turn 19 when its cover was blown.\n- Turn 19 (Computer): It sent a Skeleton at Gothic Tower and cast Blaze of Glory. That cost a card to kill Cloud Spirit and hurt Interrogator. The engine agrees with its first move (Redmane Hyena) and the log doesn't show a clear alternative, so I can't call it a clear blunder. It cost the Computer its board, though, since Whirling Blades on turn 20 cleaned up the Hyena and Skeletons and left the Necromancer at 3 life. Swing: -252.\n- Turn 24 (you): Bane hit Rift Valley and put the Computer's life at 0, so the Necromancer was at death's door. You then spent the Daperyll Vampire on Hellmouth instead of going for the Avatar. Toolbox was already on the board, so Zap! may have been available a turn sooner. The log doesn't show mana, so I can't confirm it. The Computer got a free turn 25.\n\nFor you: when the opponent's Avatar is at 0 life, any damage ends the game, so build the turn around that. Count whether Toolbox plus a damage spell is affordable before attacking sites.\n\nFor the bot:\n- It casts Torshammar Trinket almost every turn and it flies straight back. That looks like wasted mana and a wasted card slot.\n- On turn 25 it moved the Necromancer to c4, next to your Bane, at 0 life. The engine would have cast Dragonettes at c1 instead; the log doesn't show what else it considered.\n- Rules oddity: the log shows \"Computer plays Rift Valley at (3,4)\" twice, which looks like a duplicate log line.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797005079709,
