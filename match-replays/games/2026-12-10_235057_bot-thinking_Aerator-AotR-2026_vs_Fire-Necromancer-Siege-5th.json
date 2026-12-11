@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-11T00:07:36.702Z",
+ "savedAt": "2026-12-11T00:07:54.079Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "Computer",
@@ -1037,6 +1037,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turns 13 to 15, when your life fell from 13 to 0 and you spent the rest of the game one hit from defeat. The bot's avatar was also at death's door by the end, but you were the one who got hit first.\n\nKey moments:\n\nTurn 12 (you): You cast Thundering Giant, and it only killed a Skeleton token that stepped in to defend. You had one minion and your sites were open. On turn 13 Harpies, Redcap Powries and Wild Fanatic hit Cloud City and the Manor, taking you from 13 to 5. Keeping the Giant home or holding up blockers would likely have blunted that. The log doesn't show enough to say exactly what the best line was.\n\nTurn 15 (you): Harpies hit Cloud City for 4, and the pushed Rolling Boulder killed your Giant and put Interrogator at 0 life. The turn before, Cloud City flew to a1, where Harpies could still reach it. Protecting your avatar and your life total mattered more than the sites.\n\nTurns 30 to 33 (you): The bot was at 1 life, then at 0 after Sturmgeist's hit on turn 32. On turn 32 you moved Interrogator to c2 with nothing guarding it, and on turn 33 a lone Skeleton walked in for the death blow. Another hit on its avatar would have won, so keep your avatar out of reach or behind a defender.\n\nFor you: once you are at death's door, treat every Skeleton, Harpies or Boulder as lethal. Count the opponent's reach before moving your avatar or spending a turn on sites, and fall back on defenders.\n\nFor the bot: it cast Torshammar Trinket almost every turn, and it returned to hand each time, which used up mana and cards for no visible effect. It also sent its avatar and Siege Giant into trades while its own life was low. The engine re-check agrees with its opening move on turn 29, so I can't call that turn a clear mistake. I saw no clear rules errors in the simulator.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796946657224,
