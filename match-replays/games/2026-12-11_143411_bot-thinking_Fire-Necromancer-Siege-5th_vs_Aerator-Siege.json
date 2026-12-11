@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-11T14:40:22.483Z",
+ "savedAt": "2026-12-11T14:40:39.489Z",
  "codeCommit": "4e2f6df",
  "finished": true,
  "winner": "Computer",
@@ -571,6 +571,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turns 11-14, when your Necromancer walked into the front line and the Computer's Whirling Blades swept your board twice while the avatar's life collapsed.\n\nKey moments:\n- Turn 7 (Computer's loss, your good play): Blaze of Glory with War Horse killed Sissi Marksmen and Cloud Spirit. That was the best trade of the game and swung the score by 141 in your favour.\n- Turn 11 (your error): the Necromancer moved to c2 and attacked Stygian Archers next to Gibbous Nightgaunts. Your life went from 20 to 14 in that one turn. Killing a 2-power Archers wasn't worth putting the avatar in range. Staying back and building the Skeleton and minion count was better.\n- Turn 12 (your exposure): Whirling Blades killed four of your units and took you from 14 to 8. Nightgaunts then attacked the avatar, leaving you at 2. The score went from 64 to 687.\n- Turn 13 (your error): at 2 life you cast Kobolds and War Horse into the same sweeper. Whirling Blades came again on turn 14, killed four more units and brought you to 0. Holding cards back or keeping the avatar out of reach was the only real hope.\n\nFor you: after a sweeper, don't refill the same board. Keep one or two threats in hand, and treat your avatar's life as a resource you can't spend freely. The Computer kept finding burn.\n\nFor the bot: nothing clearly exploitable shows in the log. The engine re-check of turn 6 agrees with its play. It did take a three-card mulligan and still curved out well.\n\nPossible simulator issue: every hit on your Necromancer appears twice. For example \"Necromancer takes 3 damage (life 17)\" is followed by \"You loses 3 life (now 14)\", and the same happens at life 11→8 and 5→2. If that isn't a card effect, avatar damage is being double-counted. That would explain why 20 life vanished so fast. The log alone can't confirm which it is.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1796999651899,
