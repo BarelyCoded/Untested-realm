@@ -891,6 +891,66 @@ export const featuredDecks: DeckList[] = [
       "Highland Clansmen": 1
     }
   },
+  // Fire Necromancer (Sunday backup) (11 Dec 2026): the Siege 5th Fire Necromancer without the cards not owned, as a
+  // backup for Sunday's event. Spellbook (61 → 60): Morgana le Fay, Blaze of Glory and Jihad out; a 3rd Barging Barghest
+  // and a 3rd Firebolts in. Atlas: 2 Court of Equity, 2 Mobbed Court, Garden of Eden, Temple of Moloch, Hellmouth and
+  // Mirror Realm → 2 Arid Desert, 2 Vast Desert, 2 Poisoned Well, Shifting Sands, Funeral Pyre. Collection unchanged.
+  {
+    "name": "Fire Necromancer (Sunday backup)",
+    "avatar": "Necromancer",
+    "spellbook": {
+      "Saracen Raiders": 3,
+      "Colicky Dragonettes": 3,
+      "Siege Giant": 3,
+      "Redcap Powries": 3,
+      "Barging Barghest": 3,
+      "Quarrelsome Kobolds": 3,
+      "War Horse": 3,
+      "Vile Imp": 4,
+      "Infiltrate": 2,
+      "Firebolts": 3,
+      "Torshammar Trinket": 3,
+      "Ring of Morrigan": 1,
+      "Toolbox": 3,
+      "Gift of the Serpent": 3,
+      "Snapjaw Raptor": 2,
+      "Redmane Hyena": 3,
+      "Sinterfee": 3,
+      "Clamor of Harpies": 3,
+      "Khamaseen Mummy": 1,
+      "Rolling Boulder": 3,
+      "Lava Flow": 1,
+      "Wild Fanatic": 4
+    },
+    "atlas": {
+      "Wuthering Heights": 2,
+      "Red Desert": 4,
+      "Sinkhole": 2,
+      "River of Blood": 3,
+      "Bureau of Occult Control": 2,
+      "Boulevard of Bones": 1,
+      "Rift Valley": 2,
+      "Active Volcano": 2,
+      "Remote Desert": 4,
+      "Arid Desert": 2,
+      "Vast Desert": 2,
+      "Poisoned Well": 2,
+      "Shifting Sands": 1,
+      "Funeral Pyre": 1
+    },
+    "collection": {
+      "Bury": 1,
+      "Dispel": 1,
+      "Minor Explosion": 1,
+      "Detonate": 1,
+      "Vandal Imp": 1,
+      "Flame Strike": 1,
+      "Gift of the Serpent": 1,
+      "Firebolts": 1,
+      "Boil": 1,
+      "Pit Vipers": 1
+    }
+  },
   // ── Siege at the Core 2026: the best-finishing list of each of the ten best-finishing avatars ──
   // 1st of 120, 9-1 — "Mono Fire Pathfinder - Siege at the Core 2026" by Moritz B, Siege at the Core 2026 Grand Contest (Zaventem, 5 Dec 2026)
   {
@@ -1581,7 +1641,7 @@ export const featuredDecks: DeckList[] = [
 ]
 
 /** Your builds: shown in the picker but kept out of the meta field that bot tests and self-play use. */
-export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi', 'Aerator Siege', 'Aerator Siege (Stand-ins)', 'Aerator Siege (Sunday)'])
+export const OWN_BUILDS: ReadonlySet<string> = new Set(['Back Line', 'Interrogator Reacharound', 'Interrogator Air/Fire (Hex USQ)', 'Smoke Interrogator', 'You Grab My A$$?! I Know Your Tricks!', 'IntExp', 'IntExp Fire Edges', 'IntExp Globe', 'Aerator Sissi', 'Aerator Siege', 'Aerator Siege (Stand-ins)', 'Aerator Siege (Sunday)', 'Fire Necromancer (Sunday backup)'])
 
 /** The meta field that bot tests, deck gauntlets and self-play play against: the Siege at the Core lists. */
 export const metaDecks: DeckList[] = featuredDecks.filter((d) => !OWN_BUILDS.has(d.name))
