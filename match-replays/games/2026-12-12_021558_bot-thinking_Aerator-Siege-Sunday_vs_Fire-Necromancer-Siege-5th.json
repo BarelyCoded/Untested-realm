@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-12T02:30:13.585Z",
+ "savedAt": "2026-12-12T02:30:32.061Z",
  "codeCommit": "6697ee6",
  "finished": true,
  "winner": "You",
@@ -751,6 +751,7 @@
   ],
   "rejected": 0
  },
+ "review": "The game was decided on turn 15, when you drove the Computer's avatar to 0 life (\"death's door\"). The Computer then spent six turns failing to protect it until your stealthy Phase Assassin landed the killing blow on turn 21.\n\nKey moments:\n- Turn 8: Clamor of Harpies killed your Sissi Marksmen, which had been pinging the Necromancer each turn. That was your best damage source, and the Computer's score rose by 97 over turns 7-8. Whether you could have protected her, the log doesn't show.\n- Turn 12: The Computer erred. It cast Redcap Powries with nothing to fight, so they turned on themselves and died. The engine would have just drawn a site. The score swung by -368 over turns 12-13, as Archers and Grapple Shot then cleared Sinterfee and Saracen Raiders.\n- Turn 15: Your best turn. Skeleton and Tooth Faeries hits took the Necromancer from 5 life to death's door, while the Computer lost 3 and then 2 life, ending at 0. The Pegasus attack afterwards did nothing (\"immune to damage this turn\"). Phase Assassin was cast here too, but it was your only unblockable threat and took until turn 21 to strike.\n- Turn 20: The Computer erred again. The engine would have moved the Necromancer to d1, away from your approaching Assassin. The bot instead cast Toolbox and made a Skeleton, which cannot block stealth.\n\nFor you: once the enemy avatar is at death's door, any damage wins. Route your stealth or ranged threat toward it immediately, and don't spend Archer shots on minions (Vile Imp, Hyena) if the avatar is in reach. Moving the Assassin a4, then a3, then attacking cost you three turns. I can't tell from the log whether a faster path existed.\n\nFor the bot: it kept its avatar exposed near your units at 0 life, and it relied on Skeleton chump blockers that stealth ignores. It also wasted spells, like the Redcap Powries. On the simulator, the Pegasus \"immune to damage this turn\" message on turn 15 is odd. It may be a rule for avatars at death's door, but the log doesn't confirm it.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797041758709,
