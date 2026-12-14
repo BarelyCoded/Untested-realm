@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T18:17:17.273Z",
+ "savedAt": "2026-12-14T18:17:38.885Z",
  "codeCommit": "4e7711c",
  "finished": true,
  "winner": "You",
@@ -800,6 +800,7 @@
   ],
   "rejected": 0
  },
+ "review": "You won by grinding the Computer down to 0 life and finishing it on turn 23, after Chaos Twister and Mobbed Court damage had done most of the work.\n\nKey moments:\n- Turn 9 (you): Chaos Twister threw Siege Giant onto the Imp and killed both. Daperyll Vampire then hit the Temple of Moloch for 4, taking the Computer from 16 to 6. This was the decisive swing. The Computer's turn 8 only differs slightly from the engine's choice (River of Blood at d1 instead of b1), so its error there was minor.\n- Turn 12 (Computer): It cast Morgana le Fay while at 6 life and lost 2 to its own Mobbed Court, going to 4. A low-life player should have been wary of casting into that site.\n- Turns 15-18 (you): The Vampire attacked into Redmane Hyena and traded, and Skirmishers of Mu were cast into a Rolling Boulder lane. The Computer's Skeleton pushed the Boulder each turn for 4 damage to your avatar, killing the Vampire and then the Skirmishers. You were feeding it free kills.\n- Turn 19 (you): Nightgaunts hit Mobbed Court (Computer to 1) and Hippogriffs put it at 0. It then survived until turn 23 because it kept chump-blocking with Clamor of Harpies and Skeletons.\n\nFor you: The Boulder hit your avatar and your minions three times. When the Computer has a pushable Boulder and a Skeleton, move the avatar and minions out of that line, or hold units back. Once the Computer was at 0 life, a second attacker per turn was needed to get through its blockers.\n\nFor the bot: It spent turns 16 and 18 on Boulder pushes that only traded 4 damage for single cards. At 0 life it kept its avatar exposed behind single Skeleton blockers and sent Snapjaw Raptor at Cloud City rather than keeping blockers home. Also, Mobbed Court bayed for blood on every one of your casts and on its turn 12 cast. It logged nothing on its casts on turns 20 and 22 while it sat at 0 life. That may be a simulator quirk worth checking, but the log alone can't confirm it.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797271630389,
