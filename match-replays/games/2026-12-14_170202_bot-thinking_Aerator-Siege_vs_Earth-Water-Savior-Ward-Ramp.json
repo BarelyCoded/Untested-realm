@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-14T17:09:57.720Z",
+ "savedAt": "2026-12-14T17:10:14.168Z",
  "codeCommit": "4e7711c",
  "finished": true,
  "winner": "You",
@@ -791,6 +791,7 @@
   ],
   "rejected": 0
  },
+ "review": "Decided: you won a race at the margin. The Computer's avatar sat on 1 life from turn 13, and your repeated pings (Gyre Hippogriffs, Torshammar Trinket, Toolbox) finally finished it on turn 23, when you had only 3 life left.\n\nKey moments:\n- Turn 11 (you, good): Rolling Boulder pushed through Savior, Sacred Stag and Albespine Pikemen, dropping the avatar to 6 and killing two minions.\n- Turn 13 (you): Cloud Spirit and Gyre Hippogriffs took the avatar from 6 to 1, but you had no finisher. On turn 14 Holy Nova killed both fliers at once. The log doesn't show your hand, so I can't say whether holding one back or finishing was available, but committing both into an open mana-rich opponent cost you the board.\n- Turns 16, 18, 22 (you): Silver Valkyries hit your sites for 4 each time (life 16 to 8 to 5 to 2), and you never answered it. Trinket and Plague pings were spent on other targets while it kept connecting. This nearly lost the game.\n- Turn 21 (Computer): the avatar went to 0 life but was protected by the Sanctuary ward. Your Trinket broke the ward, and on turn 23 Toolbox landed the death blow.\n\nFor you: your life total was your clock, so treat the Valkyries as the priority. Put a blocker or removal on it earlier, or keep the Bottomless Pit and sites it could hit out of reach, instead of spending pings elsewhere. You also took back a cast on turn 19, which suggests you were unsure about that turn.\n\nFor the bot: it let its avatar sit at 1 life, then 0, for ten turns, with no lifegain or defence against pings. The engine re-check agrees with its turn 12, 20 and 22 first moves, so I can't flag those as errors. On turn 22 it pushed the Boulder through its own Wraetannis Titan, costing it 4 damage. I see no clear rules errors from the simulator in this log.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797267722315,
