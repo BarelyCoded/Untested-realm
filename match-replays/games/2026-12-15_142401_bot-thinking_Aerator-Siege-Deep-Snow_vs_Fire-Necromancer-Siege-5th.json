@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-15T14:35:01.621Z",
+ "savedAt": "2026-12-15T14:35:21.630Z",
  "codeCommit": "f908ce6",
  "finished": true,
  "winner": "You",
@@ -881,6 +881,7 @@
   ],
   "rejected": 0
  },
+ "review": "The Computer's wide skeleton and raider swarm drove you to death's door on turn 13. Your Murder of Crows sweep on turn 14 then flipped the game, and your Hippogriffs finished its avatar on turn 26.\n\nKey moments:\n- Turns 7-9: The Computer's Saracen Raiders hit your Spire, and on turn 9 they killed Highland Princess. Your life fell from 20 to 14 while you built up only two minions. This is where you fell behind.\n- Turns 11-13 (your error): At 9 life you played The Void and a lone Gyre Hippogriffs, which did kill the Snapjaw Raptor. On turn 13 the Computer still hit you with Raiders, three Skeleton attacks, a War Horse and a stealthy Raptor, taking you from 9 to 0. A defender held back, or keeping life higher earlier, was needed. The log doesn't show whether you had other plays available.\n- Turn 14 (your best moment): Murder of Crows wiped seven Skeletons, the Raptor, the Hyena and the War Horse, and you cleared the Raiders as well. The Computer's board fell from 10 minions to 1.\n- Turns 23-26 (Computer's error): It hurled its own Necromancer with Siege Giant into your Hippogriffs' reach. The engine would have cast the Giant at d2 instead. You took the avatar to 0 on turn 24, and it died on turn 26.\n\nFor you: Don't let your life drop to single digits while the Computer has a wide board. Keep a defender or a blocking site up, so you aren't forced to live at death's door for 13 turns.\n\nFor the bot:\n- It leaves its avatar exposed. On turns 23 and 25 it kept the Necromancer in range, so one Skeleton blocker was all that stood between it and defeat.\n- Turn 19: It cast Redcap Powries and lost it immediately (\"Denied their violence\"). The engine would have cast it too, so this may be the best the bot had. The log doesn't explain why the Redcap died.\n- Possible simulator oddity: Gyre Hippogriffs attacked twice in one turn on turns 24 and 26, and Murder of Crows \"fizzled\" yet was cast again from the grave on turn 14. I can't tell from the log whether either is legal.",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797344641743,
