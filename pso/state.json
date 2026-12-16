@@ -1,12 +1,12 @@
 {
  "releasedThrough": "2026-12-14",
- "lastChecked": "2026-12-15T05:21:37.974Z",
+ "lastChecked": "2026-12-16T13:44:24.799Z",
  "etags": {
   "releases": "W/\"rbJvAQIE3vhs_mZOPzwecb8Cnno\"",
   "cards": "W/\"-NxVvNMGm1UZ_v_z97d7QLRxl6F\"",
   "meta": "W/\"Nw0_zjwt_s1yj6-wbwqnB5YW150\"",
   "sites": "W/\"i4geS0pv0SPHLTenLyZYMO8ujlJ\""
  },
- "result": "new release: through 2026-12-14",
+ "result": "up to date (released through 2026-12-14)",
  "nextReleaseAt": "2027-01-01T00:00:00.000Z"
 }
