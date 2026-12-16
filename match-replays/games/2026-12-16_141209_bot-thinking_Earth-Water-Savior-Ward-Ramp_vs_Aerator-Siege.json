@@ -1,5 +1,5 @@
 {
- "savedAt": "2026-12-16T14:25:46.292Z",
+ "savedAt": "2026-12-16T14:25:48.216Z",
  "codeCommit": "f908ce6",
  "finished": true,
  "winner": "You",
@@ -769,6 +769,7 @@
   ],
   "rejected": 0
  },
+ "review": "(no review: Anthropic API 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci5ZP33Aegedg5S6R1pBT\"})",
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797430329473,
