@@ -1,11 +1,774 @@
 {
- "savedAt": "2026-12-16T14:25:44.535Z",
+ "savedAt": "2026-12-16T14:25:46.292Z",
  "codeCommit": "f908ce6",
  "finished": true,
  "winner": "You",
  "turns": 22,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 22,
+  "firstPlayer": 1,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 1,
+    "sites": [
+     0,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -185
+   },
+   {
+    "turn": 2,
+    "player": 0,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -241
+   },
+   {
+    "turn": 3,
+    "player": 1,
+    "sites": [
+     1,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     6,
+     5
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -165
+   },
+   {
+    "turn": 4,
+    "player": 0,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -156
+   },
+   {
+    "turn": 5,
+    "player": 1,
+    "sites": [
+     2,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -20
+   },
+   {
+    "turn": 6,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -71
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "sites": [
+     4,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     0,
+     4
+    ],
+    "score": 168
+   },
+   {
+    "turn": 8,
+    "player": 0,
+    "sites": [
+     5,
+     4
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     4,
+     4
+    ],
+    "score": 13
+   },
+   {
+    "turn": 9,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     2,
+     1
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     9
+    ],
+    "score": 176
+   },
+   {
+    "turn": 10,
+    "player": 0,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     17,
+     20
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     2,
+     3
+    ],
+    "power": [
+     4,
+     6
+    ],
+    "score": -16
+   },
+   {
+    "turn": 11,
+    "player": 1,
+    "sites": [
+     5,
+     5
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     4,
+     2
+    ],
+    "units": [
+     2,
+     4
+    ],
+    "power": [
+     4,
+     9
+    ],
+    "score": 220
+   },
+   {
+    "turn": 12,
+    "player": 0,
+    "sites": [
+     6,
+     5
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     3,
+     2
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     10,
+     6
+    ],
+    "score": 8
+   },
+   {
+    "turn": 13,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     3,
+     0
+    ],
+    "units": [
+     4,
+     5
+    ],
+    "power": [
+     10,
+     9
+    ],
+    "score": 196
+   },
+   {
+    "turn": 14,
+    "player": 0,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     4,
+     0
+    ],
+    "units": [
+     5,
+     5
+    ],
+    "power": [
+     13,
+     9
+    ],
+    "score": 29
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "sites": [
+     6,
+     6
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     4,
+     3
+    ],
+    "power": [
+     13,
+     5
+    ],
+    "score": -85
+   },
+   {
+    "turn": 16,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     9,
+     20
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     5,
+     2
+    ],
+    "power": [
+     20,
+     3
+    ],
+    "score": -251
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     7,
+     20
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     4,
+     4
+    ],
+    "power": [
+     18,
+     8
+    ],
+    "score": 18
+   },
+   {
+    "turn": 18,
+    "player": 0,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     7,
+     5
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     18,
+     2
+    ],
+    "score": -443
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "sites": [
+     7,
+     6
+    ],
+    "life": [
+     7,
+     5
+    ],
+    "hand": [
+     4,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     14,
+     0
+    ],
+    "score": -640
+   },
+   {
+    "turn": 20,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     7,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     0
+    ],
+    "power": [
+     14,
+     0
+    ],
+    "score": -913
+   },
+   {
+    "turn": 21,
+    "player": 1,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     7,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     14,
+     4
+    ],
+    "score": -633
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "sites": [
+     8,
+     6
+    ],
+    "life": [
+     7,
+     0
+    ],
+    "hand": [
+     3,
+     1
+    ],
+    "units": [
+     5,
+     0
+    ],
+    "power": [
+     26,
+     0
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 5,
+    "player": 1,
+    "change": 145,
+    "log": [
+     "— Turn 4: You —",
+     "You draws a card from their spellbook.",
+     "You plays Blessed Village at (3,2).",
+     "You casts Aquamarine Core.",
+     "Aquamarine Core provides 1 mana.",
+     "You casts Goat for Azazel.",
+     "Savior: ① → Ward a minion summoned this turn.",
+     "The Savior's blessing wards Goat for Azazel.",
+     "— Turn 5: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays River Rapids at (2,4).",
+     "Computer casts Lightning Bolt.",
+     "Savior takes 3 damage (life 17)."
+    ]
+   },
+   {
+    "turn": 7,
+    "player": 1,
+    "change": 188,
+    "log": [
+     "— Turn 6: You —",
+     "You draws a card from their spellbook.",
+     "You plays Pilgrim's Shrine at (2,2).",
+     "You casts Overflow.",
+     "You draws a card from their atlas.",
+     "You plays Blessed Well at (4,2).",
+     "— Turn 7: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Wuthering Heights at (2,3).",
+     "Computer casts Gyre Hippogriffs.",
+     "Wuthering Heights: Fly a minion here to a nearby site."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 1,
+    "change": -281,
+    "log": [
+     "— Turn 14: You —",
+     "You draws a card from their spellbook.",
+     "You casts The Green Knight.",
+     "Savior: ① → Ward a minion summoned this turn.",
+     "The Savior's blessing wards The Green Knight.",
+     "You draws a card from their atlas.",
+     "— Turn 15: Computer —",
+     "Computer draws a card from their spellbook.",
+     "The Green Knight compels Highland Falconer — it must attack!",
+     "Highland Falconer moves to d2.",
+     "Highland Falconer attacks The Green Knight!",
+     "Goat for Azazel takes 1 damage.",
+     "Goat for Azazel dies. (killed by Highland Falconer)",
+     "The Goat for Azazel bears The Green Knight's suffering.",
+     "Highland Falconer takes 3 damage.",
+     "Highland Falconer dies. (killed by The Green Knight)",
+     "The Green Knight compels Gyre Hippogriffs — it must attack!",
+     "Gyre Hippogriffs moves to d2.",
+     "Gyre Hippogriffs attacks The Green Knight!",
+     "The Green Knight's ward breaks.",
+     "Gyre Hippogriffs takes 3 damage.",
+     "Gyre Hippogriffs dies. (killed by The Green Knight)",
+     "The Green Knight compels Vampire Bats — it must attack!",
+     "Vampire Bats moves to d2."
+    ]
+   },
+   {
+    "turn": 17,
+    "player": 1,
+    "change": 103,
+    "log": [
+     "— Turn 16: You —",
+     "You draws a card from their spellbook.",
+     "You plays Blessed Village at (5,2).",
+     "Angel Ascendant moves to b3.",
+     "Angel Ascendant attacks Wuthering Heights!",
+     "Vampire Bats defends!",
+     "Computer gains 2 life (now 20).",
+     "Vampire Bats takes 3 damage.",
+     "Angel Ascendant's ward breaks.",
+     "Vampire Bats dies. (killed by Angel Ascendant)",
+     "Seraphim moves to b2.",
+     "The Green Knight moves to d3.",
+     "Penitent Knight moves to d2.",
+     "You casts Midland Army.",
+     "— Turn 17: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Cloud Spirit.",
+     "Computer plays Open Mausoleum at (1,4).",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Old Mortimer deals with Angel Ascendant...",
+     "Angel Ascendant dies.",
+     "Sissi Marksmen shoots Savior.",
+     "Savior takes 2 damage (life 7).",
+     "Computer draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 19,
+    "player": 1,
+    "change": -658,
+    "log": [
+     "— Turn 18: You —",
+     "You draws a card from their spellbook.",
+     "You casts Earthquake.",
+     "The earth heaves — the sites grind into a new arrangement.",
+     "The quake swallows everything into the earth.",
+     "Skeleton dies.",
+     "Sissi Marksmen dies.",
+     "Skirmishers of Mu dies.",
+     "Seraphim moves to c3.",
+     "Seraphim attacks Wuthering Heights!",
+     "Computer loses 4 life (now 16).",
+     "Wuthering Heights is struck for 4.",
+     "The Green Knight moves to d4.",
+     "The Green Knight attacks Lone Tower!",
+     "Computer loses 3 life (now 13).",
+     "Lone Tower is struck for 3.",
+     "Midland Army moves to d4.",
+     "Midland Army attacks Lone Tower!",
+     "Computer loses 8 life (now 5).",
+     "Lone Tower is struck for 8.",
+     "Penitent Knight moves to d3.",
+     "You draws a card from their atlas.",
+     "— Turn 19: Computer —",
+     "Computer draws a card from their spellbook."
+    ]
+   },
+   {
+    "turn": 22,
+    "player": 0,
+    "change": -587,
+    "log": [
+     "— Turn 21: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer casts Hounds of Ondaros.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "Interrogator moves to c3.",
+     "— Turn 22: You —",
+     "You draws a card from their spellbook.",
+     "You casts Golden Dawn.",
+     "Faith Incarnate rises with the dawn.",
+     "Malakhim rises with the dawn.",
+     "Savior: ① → Ward a minion summoned this turn.",
+     "The Savior's blessing wards Faith Incarnate.",
+     "Savior: ① → Ward a minion summoned this turn.",
+     "The Savior's blessing wards Malakhim.",
+     "Midland Army moves to c3.",
+     "Midland Army attacks Interrogator!",
+     "Hounds of Ondaros defends!",
+     "Hounds of Ondaros takes 8 damage.",
+     "Midland Army takes 4 damage.",
+     "Hounds of Ondaros dies. (killed by Midland Army)",
+     "Penitent Knight moves to c3.",
+     "Penitent Knight attacks Interrogator!",
+     "Death blow! Interrogator is defeated.",
+     "Penitent Knight takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 13,
+    "played": [
+     "Avatar: tap to PLAY Bottomless Pit at e2",
+     "CAST Highland Falconer at d2",
+     "CAST Grapple Shot targeting Gyre Hippogriffs at b2",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Bottomless Pit at e2",
+    "same": true
+   },
+   {
+    "turn": 17,
+    "played": [
+     "CAST Cloud Spirit at b1",
+     "Avatar: tap to PLAY Open Mausoleum at e1",
+     "ABILITY \"gust\" of Wuthering Heights at d2",
+     "ABILITY \"ranged\" of Sissi Marksmen at c1, direction backward",
+     "CAST Skirmishers of Mu at d2",
+     "Skeleton at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Cloud Spirit at b1",
+    "same": true
+   },
+   {
+    "turn": 21,
+    "played": [
+     "CAST Hounds of Ondaros at c2",
+     "ABILITY \"gust\" of Wuthering Heights at c2",
+     "Interrogator at c1 moves to c2",
+     "END YOUR TURN"
+    ],
+    "engine": "CAST Hounds of Ondaros at c2",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797430329473,
