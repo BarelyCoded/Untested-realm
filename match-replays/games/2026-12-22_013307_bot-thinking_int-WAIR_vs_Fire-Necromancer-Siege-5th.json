@@ -1,11 +1,585 @@
 {
- "savedAt": "2026-12-22T01:39:31.026Z",
+ "savedAt": "2026-12-22T01:39:32.305Z",
  "codeCommit": "cc4a227",
  "finished": true,
  "winner": "You",
  "turns": 15,
  "botDifficulty": "thinking",
  "flags": [],
+ "report": {
+  "version": 1,
+  "botSeat": 1,
+  "winner": 0,
+  "turns": 15,
+  "firstPlayer": 0,
+  "rows": [
+   {
+    "turn": 1,
+    "player": 0,
+    "sites": [
+     1,
+     0
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     0
+    ],
+    "power": [
+     0,
+     0
+    ],
+    "score": -311
+   },
+   {
+    "turn": 2,
+    "player": 1,
+    "sites": [
+     1,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     5,
+     6
+    ],
+    "units": [
+     0,
+     1
+    ],
+    "power": [
+     0,
+     1
+    ],
+    "score": -141
+   },
+   {
+    "turn": 3,
+    "player": 0,
+    "sites": [
+     2,
+     1
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     1
+    ],
+    "power": [
+     4,
+     1
+    ],
+    "score": -221
+   },
+   {
+    "turn": 4,
+    "player": 1,
+    "sites": [
+     2,
+     2
+    ],
+    "life": [
+     20,
+     20
+    ],
+    "hand": [
+     4,
+     6
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -150
+   },
+   {
+    "turn": 5,
+    "player": 0,
+    "sites": [
+     3,
+     2
+    ],
+    "life": [
+     20,
+     16
+    ],
+    "hand": [
+     3,
+     6
+    ],
+    "units": [
+     1,
+     2
+    ],
+    "power": [
+     4,
+     2
+    ],
+    "score": -194
+   },
+   {
+    "turn": 6,
+    "player": 1,
+    "sites": [
+     3,
+     3
+    ],
+    "life": [
+     19,
+     16
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     1,
+     3
+    ],
+    "power": [
+     4,
+     3
+    ],
+    "score": -141
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "sites": [
+     4,
+     3
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     1
+    ],
+    "power": [
+     8,
+     1
+    ],
+    "score": -349
+   },
+   {
+    "turn": 8,
+    "player": 1,
+    "sites": [
+     4,
+     2
+    ],
+    "life": [
+     20,
+     12
+    ],
+    "hand": [
+     3,
+     5
+    ],
+    "units": [
+     2,
+     2
+    ],
+    "power": [
+     8,
+     2
+    ],
+    "score": -392
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "sites": [
+     5,
+     2
+    ],
+    "life": [
+     20,
+     4
+    ],
+    "hand": [
+     4,
+     5
+    ],
+    "units": [
+     3,
+     1
+    ],
+    "power": [
+     9,
+     1
+    ],
+    "score": -660
+   },
+   {
+    "turn": 10,
+    "player": 1,
+    "sites": [
+     5,
+     3
+    ],
+    "life": [
+     20,
+     4
+    ],
+    "hand": [
+     4,
+     4
+    ],
+    "units": [
+     3,
+     3
+    ],
+    "power": [
+     9,
+     4
+    ],
+    "score": -621
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "sites": [
+     6,
+     3
+    ],
+    "life": [
+     20,
+     4
+    ],
+    "hand": [
+     3,
+     4
+    ],
+    "units": [
+     4,
+     1
+    ],
+    "power": [
+     12,
+     1
+    ],
+    "score": -812
+   },
+   {
+    "turn": 12,
+    "player": 1,
+    "sites": [
+     6,
+     4
+    ],
+    "life": [
+     20,
+     4
+    ],
+    "hand": [
+     3,
+     3
+    ],
+    "units": [
+     4,
+     2
+    ],
+    "power": [
+     12,
+     4
+    ],
+    "score": -757
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "sites": [
+     7,
+     4
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     6,
+     2
+    ],
+    "power": [
+     18,
+     4
+    ],
+    "score": -1080
+   },
+   {
+    "turn": 14,
+    "player": 1,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     1,
+     3
+    ],
+    "units": [
+     6,
+     1
+    ],
+    "power": [
+     18,
+     1
+    ],
+    "score": -1142
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "sites": [
+     7,
+     5
+    ],
+    "life": [
+     20,
+     0
+    ],
+    "hand": [
+     2,
+     3
+    ],
+    "units": [
+     6,
+     0
+    ],
+    "power": [
+     18,
+     0
+    ],
+    "score": -1500
+   }
+  ],
+  "swings": [
+   {
+    "turn": 3,
+    "player": 0,
+    "change": 90,
+    "log": [
+     "— Turn 2: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Mirror Realm at (3,4).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 3: You —",
+     "You draws a card from their spellbook.",
+     "You plays Pond at (3,2).",
+     "You casts Lugbog Cat."
+    ]
+   },
+   {
+    "turn": 7,
+    "player": 0,
+    "change": -155,
+    "log": [
+     "— Turn 6: Computer —",
+     "Computer draws a card from their spellbook.",
+     "Computer plays Wuthering Heights at (4,3).",
+     "Skeleton moves to c2.",
+     "Skeleton attacks Pond!",
+     "You loses 1 life (now 19).",
+     "Pond is struck for 1.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts Toolbox.",
+     "Skeleton moves to c3.",
+     "— Turn 7: You —",
+     "You draws a card from their atlas.",
+     "You plays Deep Sea at (2,2).",
+     "Lugbog Cat moves to c4.",
+     "Lugbog Cat attacks Necromancer!",
+     "Necromancer takes 4 damage (life 12).",
+     "Lugbog Cat takes 1 damage.",
+     "You draws a card from their spellbook.",
+     "You casts Ruler of Thul.",
+     "Skeleton takes 1 damage.",
+     "You gains 1 life (now 20).",
+     "Skeleton dies. (killed by Interrogator)",
+     "Ruler of Thul moves to c4."
+    ]
+   },
+   {
+    "turn": 9,
+    "player": 0,
+    "change": -311,
+    "log": [
+     "— Turn 8: Computer —",
+     "Computer draws a card from their atlas.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer plays Sinkhole at (2,4).",
+     "Sinkhole: Sacrifice → Destroy a nearby site.",
+     "Bureau of Occult Control is destroyed and reduced to rubble.",
+     "Sinkhole is destroyed and reduced to rubble.",
+     "The ground gives way with a roar.",
+     "— Turn 9: You —",
+     "You draws a card from their atlas.",
+     "You plays Mountain Peaks at (2,1).",
+     "Toolbox: Sacrifice → fetch an Ordinary spell from your collection.",
+     "You casts Grapple Shot with Lugbog Cat.",
+     "Necromancer takes 5 damage (life 7).",
+     "You draws a card from their spellbook.",
+     "Lugbog Cat attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 5 damage.",
+     "Lugbog Cat takes 1 damage.",
+     "Skeleton dies. (killed by Lugbog Cat)",
+     "Ruler of Thul attacks Necromancer!",
+     "Necromancer takes 3 damage (life 4).",
+     "Ruler of Thul takes 1 damage."
+    ]
+   },
+   {
+    "turn": 11,
+    "player": 0,
+    "change": -152,
+    "log": [
+     "— Turn 10: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Red Desert at (4,4).",
+     "Lugbog Cat takes 1 damage.",
+     "Ruler of Thul takes 1 damage.",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "Computer casts War Horse.",
+     "Skeleton moves to d3.",
+     "Wuthering Heights: Fly a minion here to a nearby site.",
+     "— Turn 11: You —",
+     "You draws a card from their atlas.",
+     "You plays Troll Bridge at (3,3).",
+     "You casts The Green Knight.",
+     "Lugbog Cat attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 5 damage.",
+     "Lugbog Cat takes 1 damage.",
+     "Skeleton dies. (killed by Lugbog Cat)",
+     "Ruler of Thul moves to d4.",
+     "Ruler of Thul attacks War Horse!",
+     "War Horse takes 3 damage.",
+     "Ruler of Thul takes 2 damage.",
+     "War Horse dies. (killed by Ruler of Thul)"
+    ]
+   },
+   {
+    "turn": 13,
+    "player": 0,
+    "change": -268,
+    "log": [
+     "— Turn 12: Computer —",
+     "Computer draws a card from their atlas.",
+     "Computer plays Garden of Eden at (5,3).",
+     "Computer casts Clamor of Harpies.",
+     "Skeleton moves to c4.",
+     "— Turn 13: You —",
+     "You draws a card from their atlas.",
+     "You plays Thin Ice at (2,3).",
+     "The Green Knight moves to c4.",
+     "The Green Knight attacks Necromancer!",
+     "Necromancer takes 4 damage (life 0).",
+     "Necromancer is at death's door!",
+     "The Green Knight takes 1 damage.",
+     "You casts Coy Nixie.",
+     "Arctic Fox moves to c3.",
+     "You casts Sturmgeist."
+    ]
+   },
+   {
+    "turn": 15,
+    "player": 0,
+    "change": -420,
+    "log": [
+     "— Turn 14: Computer —",
+     "Computer draws a card from their atlas.",
+     "The Green Knight compels Clamor of Harpies — it must attack!",
+     "Clamor of Harpies moves to c4.",
+     "Clamor of Harpies attacks The Green Knight!",
+     "The Green Knight takes 3 damage.",
+     "Clamor of Harpies takes 4 damage.",
+     "Clamor of Harpies dies. (killed by The Green Knight)",
+     "The Green Knight compels Skeleton — it must attack!",
+     "Skeleton attacks The Green Knight!",
+     "The Green Knight takes 1 damage.",
+     "Skeleton takes 4 damage.",
+     "Skeleton dies. (killed by The Green Knight)",
+     "🌋 The land itself is pulled apart — a rift opens at (3,3)!",
+     "Computer plays Rift Valley at (3,3).",
+     "Computer plays Rift Valley at (3,3).",
+     "Necromancer: ① → Summon a Skeleton here.",
+     "A Skeleton token appears.",
+     "— Turn 15: You —",
+     "You draws a card from their spellbook.",
+     "The Green Knight attacks Necromancer!",
+     "Skeleton defends!",
+     "Skeleton takes 4 damage.",
+     "The Green Knight takes 1 damage."
+    ]
+   }
+  ],
+  "checks": [
+   {
+    "turn": 8,
+    "played": [
+     "ABILITY \"raise\" of Necromancer at c1",
+     "Avatar: tap to PLAY Sinkhole at d1",
+     "ABILITY \"collapse\" of Sinkhole at d1 targeting Bureau of Occult Control at c2",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Sinkhole at d2",
+    "same": false
+   },
+   {
+    "turn": 12,
+    "played": [
+     "Avatar: tap to PLAY Garden of Eden at a2",
+     "CAST Clamor of Harpies at b1",
+     "Skeleton at b1 moves to c1",
+     "END YOUR TURN"
+    ],
+    "engine": "Avatar: tap to PLAY Garden of Eden at a2",
+    "same": true
+   }
+  ],
+  "rejected": 0
+ },
  "replay": {
   "replayVersion": 1,
   "createdAt": 1797903187910,
