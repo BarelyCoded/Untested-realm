@@ -254,3 +254,106 @@ describe('Plunder, the Captain Baldassare puzzle', () => {
   })
 })
 
+
+describe('Eulogy, the Deathspeaker puzzle', () => {
+  const lesson = PUZZLES.find((p) => p.id === 'puzzle:eulogy')!
+  const line = lesson.steps[0].solve!
+  const me = (t: Tut, a: Action) => expect(applyAction(t.g, 0, a).ok, JSON.stringify(a)).toBe(true)
+  /** my answer to whatever I am asked */
+  const foe = (t: Tut) => { while (t.g.prompts[0]?.player === 1) expect(applyAction(t.g, 1, foeMove(lesson, 0, t)).ok).toBe(true) }
+  const attack = (t: Tut, key: string, to: [number, number], target: string): Action =>
+    ({ t: 'moveAttack', unitId: t.ids[key], path: [{ x: to[0], y: to[1], region: 'surface' }], attack: { unit: t.ids[target] } })
+  const dead = (t: Tut, p: 0 | 1) => t.g.players[p].cemetery.map((id) => t.g.cards[id].name)
+  /** swap my Ogre Goons for another minion (the card under the unit too, so its stats follow) */
+  const goonsAre = (t: Tut, name: string) => { const u = t.g.units[t.ids.goons]; u.name = name; t.g.cards[u.cardId].name = name }
+
+  it('nobody has died: the Deathspeaker has no one to speak for, and a strike of 2 does nothing to an Ironclad', () => {
+    const t = lesson.build()
+    expect(dead(t, 0)).toEqual([])
+    expect(dead(t, 1)).toEqual([])
+    expect(applyAction(cloneState(t.g), 0, { t: 'activate', sourceId: t.ids.me, ability: 'speak' }).ok).toBe(false)
+    expect(t.g.units[t.ids.foe]).toMatchObject({ name: 'Ironclad', deathsDoor: true })
+    expect(t.g.units[t.ids.me].name).toBe('Deathspeaker')
+  })
+
+  it('the win is forced, and only by sending the Hob at the Goons first', () => {
+    const t = lesson.build()
+    const s = new Solver(0, 400000)
+    expect(s.wins(t.g)).toBe(true)
+    const first = s.winningMoves(t.g)
+    expect(first).toHaveLength(1)
+    expect(first[0]).toMatchObject({ t: 'moveAttack', unitId: t.ids.hob, attack: { unit: t.ids.goons } })
+  })
+
+  it('Michael at the Goons before the Hob: the Hob has nobody left to die against, and there is no win', () => {
+    const t = lesson.build()
+    me(t, attack(t, 'mike', [2, 2], 'goons'))
+    expect(new Solver(0, 400000).wins(t.g)).toBe(false)
+  })
+
+  it('Michael at my Avatar first: my Bodyguard takes the hit, and there is no win', () => {
+    const t = lesson.build()
+    me(t, attack(t, 'mike', [3, 2], 'foe'))
+    expect(new Solver(0, 400000).wins(t.g)).toBe(false)
+  })
+
+  it('the Goons must hit for exactly 3: Wild Boars leave Michael too healthy, Brown Bears kill him too soon', () => {
+    for (const name of ['Wild Boars', 'Brown Bears']) {
+      const t = lesson.build()
+      goonsAre(t, name)
+      expect(new Solver(0, 400000).wins(t.g), name).toBe(false)
+    }
+  })
+
+  it('the Crossing puts you on Death\'s Door, and the Hob it leads back untaps the wounded Michael', () => {
+    const t = lesson.build()
+    me(t, line(t)!); foe(t) // the Hob dies on the Goons
+    expect(dead(t, 0)).toEqual(['Helpful Hob'])
+    me(t, line(t)!); foe(t) // Michael kills the Goons and is left with 1 life
+    expect(t.g.units[t.ids.mike]).toMatchObject({ damage: 3, tapped: true, x: 2, y: 2 })
+    expect(dead(t, 1)).toEqual(['Ogre Goons'])
+    me(t, line(t)!) // Orpheus' Crossing, beside Michael
+    expect(t.g.units[t.ids.me].deathsDoor).toBe(true)
+    me(t, line(t)!) // lead back the Hob …
+    me(t, line(t)!) // … who untaps Michael
+    expect(t.g.units[t.ids.mike].tapped).toBe(false)
+    expect(Object.values(t.g.units).some((u) => u.name === 'Helpful Hob' && u.x === 1 && u.y === 2)).toBe(true)
+  })
+
+  it('my defence lets the two opening fights happen, and gives nothing away by it: every answer there loses', () => {
+    const t = lesson.build()
+    const s = new Solver(0, 400000)
+    for (const who of ['Helpful Hob', 'Archangel Michael']) {
+      me(t, line(t)!)
+      expect(t.g.prompts[0]).toMatchObject({ kind: 'defend', player: 1 })
+      for (const k of defenderAnswers(t.g, 1)) expect(s.wins(k.next), `${who}: ${JSON.stringify((k.action as any).choice)}`).toBe(true)
+      expect(foeMove(lesson, 0, t)).toMatchObject({ t: 'prompt', choice: [] })
+      foe(t)
+    }
+  })
+
+  it('my defence to a wrong first move is exact: Michael at my Avatar, and the Bodyguard takes the hit', () => {
+    const t = lesson.build()
+    me(t, attack(t, 'mike', [3, 2], 'foe'))
+    foe(t)
+    expect(t.g.winner).toBeNull()
+    expect(Object.values(t.g.units).some((u) => u.name === 'Royal Bodyguard')).toBe(false)
+    expect(t.g.units[t.ids.mike]).toMatchObject({ damage: 1, tapped: true })
+    expect(new Solver(0, 400000).wins(t.g)).toBe(false)
+  })
+
+  it('the last attack: whatever I do, Michael and my Bodyguard are both gone, and the echo cannot be stopped', () => {
+    const t = lesson.build()
+    me(t, line(t)!); foe(t); me(t, line(t)!); foe(t)
+    for (let i = 0; i < 3; i++) me(t, line(t)!)
+    me(t, line(t)!) // Michael, 1 life left, attacks my Avatar
+    for (const k of defenderAnswers(t.g, 1)) {
+      // play my answer out to the end of the fight, then the published line
+      let g = k.next
+      while (g.winner === null && g.prompts[0]?.player === 1) g = defenderAnswers(g, 1)[0].next
+      if (g.winner === 0) continue // I let the hit through: 4 less 2 is a death blow
+      expect(Object.values(g.units).some((u) => u.name === 'Archangel Michael'), 'Michael is dead').toBe(false)
+      expect(lineWins(line, g, t.ids)).toBeNull()
+    }
+  })
+})

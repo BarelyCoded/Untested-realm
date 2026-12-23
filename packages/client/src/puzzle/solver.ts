@@ -62,7 +62,7 @@ function cyrb53(str: string, seed: number): number {
 }
 
 /** every line counts in a puzzle: minion Spellcasters may cast, and targeted abilities are tried */
-const GEN = { minionCasters: true, abilityTargets: true }
+const GEN = { minionCasters: true, abilityTargets: true, everySplit: true }
 
 type Kid = { action: Action; next: GameState }
 

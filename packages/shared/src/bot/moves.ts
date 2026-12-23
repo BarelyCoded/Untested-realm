@@ -48,7 +48,7 @@ function tryAction(state: GameState, player: PlayerId, a: Action): GameState | n
 /** the candidate CHOICE payloads for an open prompt — explicit for the common kinds, plus a generic
  *  data-driven fallback. The trial-apply filter in expandActions keeps only the ones the engine
  *  actually accepts, so over-generating here is safe (it can miss options, never invent illegal ones). */
-function promptChoices(prompt: any, state: GameState): any[] {
+function promptChoices(prompt: any, state: GameState, everySplit = false): any[] {
   const d = prompt.data ?? {}
   const out: any[] = []
   const seen = new Set<string>()
@@ -67,6 +67,17 @@ function promptChoices(prompt: any, state: GameState): any[] {
       const power: number = Math.max(0, d.power ?? 0)
       const cands: string[] = (d.candidates ?? []).filter((id: string) => state.units[id])
       if (!strikerId || !cands.length) { add({ strikerId, allocation: {} }); break }
+      // A proof (the puzzle solver) must not miss a split: damage reductions, redirects and an Avatar at Death's
+      // Door make "more than lethal on one target" the right answer at times. With few targets and small
+      // power the full list is short, so `everySplit` emits every way to divide the damage.
+      if (everySplit && cands.length <= 4 && power <= 12) {
+        const rec = (i: number, left: number, acc: Record<string, number>): void => {
+          if (i === cands.length - 1) { add({ strikerId, allocation: left > 0 ? { ...acc, [cands[i]]: left } : { ...acc } }); return }
+          for (let n = left; n >= 0; n--) rec(i + 1, left - n, n > 0 ? { ...acc, [cands[i]]: n } : acc)
+        }
+        rec(0, power, {})
+        break
+      }
       const need = (id: string) => Math.max(1, effDefence(state, state.units[id]) - state.units[id].damage)
       const totalNeed = cands.reduce((s, id) => s + need(id), 0)
       // walk `order`, giving each target exactly enough to kill it until `power` runs out; dump any
@@ -288,7 +299,7 @@ export const moveGenSwitches = { rangedShots: true, avatarLeavesFirst: true }
  * Every legal action for `player` right now, with the resulting state.
  * Handles the three decision contexts: an open prompt, the mulligan, and the main phase.
  */
-export function expandActions(state: GameState, player: PlayerId, opts?: { deadline?: number; boardOnly?: boolean; noSpellCasts?: boolean; minionCasters?: boolean; abilityTargets?: boolean }): Expansion[] {
+export function expandActions(state: GameState, player: PlayerId, opts?: { deadline?: number; boardOnly?: boolean; noSpellCasts?: boolean; minionCasters?: boolean; abilityTargets?: boolean; everySplit?: boolean }): Expansion[] {
   const out: Expansion[] = []
   const push = (a: Action) => { const next = tryAction(state, player, a); if (next) out.push({ action: a, next }) }
   let baseSig: string | undefined // this position's signature, worked out once and only if an activation needs it
@@ -302,7 +313,7 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
   // ── an open prompt this player must answer ──
   const prompt = state.prompts[0]
   if (prompt && actingSeatFor(state, prompt.player) === player) {
-    for (const choice of promptChoices(prompt, state)) push({ t: 'prompt', promptId: prompt.id, choice })
+    for (const choice of promptChoices(prompt, state, opts?.everySplit)) push({ t: 'prompt', promptId: prompt.id, choice })
     // "Choose any number of …" (When the Peaks Fell's sites, say): the choices above are none, each one
     // alone, and all of them. All of them can carry a pick that hurts you (snow rolling over your own
     // avatar), so also offer every pick that is better alone than none, together.

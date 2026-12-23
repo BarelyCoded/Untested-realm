@@ -47,7 +47,7 @@ export interface Lesson {
   freePlay?: boolean
   /** a "win this turn" puzzle: one open step, the defender answers with its best defence */
   puzzle?: {
-    stars: 1 | 2 | 3 | 4; hints: string[]; solution: string
+    stars: 1 | 2 | 3 | 4 | 5; hints: string[]; solution: string
     /** The defender's answer, for a puzzle too large to search while you wait: a rule written for that
      *  board and checked against the solver when the puzzle was made. null → ask the solver. */
     defend?: (t: Tut) => Action | null
@@ -55,7 +55,7 @@ export interface Lesson {
 }
 
 /** the top of the puzzle difficulty scale */
-export const PUZZLE_STARS = 4
+export const PUZZLE_STARS = 5
 
 export const sayOf = (s: TStep, t: Tut): string => (typeof s.say === 'function' ? s.say(t) : s.say)
 

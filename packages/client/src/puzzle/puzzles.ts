@@ -7,6 +7,7 @@
 import type { Action, Region } from '@sorcery/shared'
 import { scene, unit, alive, inHand, siteOn, type Tut, type Scene, type SceneUnit } from '../tutorial/scene'
 import type { Lesson } from '../tutorial/runner'
+import { Solver, defenderAnswers } from './solver'
 
 const AV: [string, string] = ['Elementalist', 'Elementalist']
 const HOME: Scene['sites'] = [[0, 'Valley', 2, 0], [0, 'Spire', 2, 1], [0, 'Wasteland', 1, 1], [0, 'Stream', 3, 1]]
@@ -27,7 +28,9 @@ const cast = (t: Tut, name: string, extra: Partial<Extract<Action, { t: 'castSpe
 interface PuzzleDef {
   id: string
   title: string
-  stars: 1 | 2 | 3 | 4
+  stars: 1 | 2 | 3 | 4 | 5
+  /** the opening line, when the usual one (one point of damage wins) is not true of this board */
+  rules?: string
   /** the situation, in a sentence or two */
   story: string
   /** what is worth knowing about the cards involved */
@@ -252,7 +255,64 @@ const DEFS: PuzzleDef[] = [
       return d.target?.unit === t.ids.foe && d.candidates.includes(t.ids.worry) ? answer(t, [t.ids.worry]) : null
     },
   },
+  {
+    id: 'eulogy', title: 'Eulogy', stars: 5,
+    rules: `**Win this turn.** My Avatar is at Death's Door, but it is an **Ironclad**: it takes 2 less damage, so only a hit of 3 or more ends the game. I will defend as well as the rules allow.`,
+    story: `Nobody has died yet. Both cemeteries are empty, and your **Deathspeaker** has no one to speak for. **Archangel Michael** and a **Helpful Hob** stand on the site in front of it. You have no mana and one card in hand, the site **Orpheus' Crossing**, and your Avatar has not acted. My Ironclad waits behind **Ogre Goons**, with a **Royal Bodyguard** at its shoulder.`,
+    notes: `Deathspeaker: once a turn, banish a dead minion from either cemetery to cast a copy of it, for (0) while you are at Death's Door. The copy enters, uses its Genesis, then is banished. Orpheus' Crossing (site): Genesis → you're on Death's Door until your next turn; summon a dead minion here. Archangel Michael (4 power, 4 life): Airborne, Ward. Genesis → Michael takes a step, then strikes all enemies at his location. Helpful Hob (1 power, 1 life): Genesis → untap an adjacent ally. Royal Bodyguard (4 power, 4 life): if a nearby Avatar would take damage, the Bodyguard may take that damage instead. Ogre Goons: 3 power, 3 life. Avatars strike for 1. A site is played next to a site you control, and playing it taps your Avatar. Any untapped unit next to a fight may step in to defend, an Avatar included.`,
+    build: () => scene({
+      avatars: ['Deathspeaker', 'Ironclad'], at: [[2, 0], [3, 2]], door: [1], mana: 0, hand: ["Orpheus' Crossing"],
+      sites: [[0, 'Valley', 1, 0], [0, 'Valley', 2, 0], [0, 'Valley', 1, 1], [0, 'Valley', 2, 1],
+        [1, 'Wasteland', 3, 1], [1, 'Wasteland', 2, 2], [1, 'Wasteland', 3, 2], [1, 'Wasteland', 3, 3], [1, 'Wasteland', 2, 3]],
+      units: [U('mike', 0, 'Archangel Michael', 2, 1), U('hob', 0, 'Helpful Hob', 2, 1), U('goons', 1, 'Ogre Goons', 2, 2), U('guard', 1, 'Royal Bodyguard', 3, 3)],
+    }),
+    hints: [
+      `Count your hits of 3 or more. There is one, Michael's attack, and my Bodyguard can take it for me. You need a second, and I must not be able to step in front of it.`,
+      `Michael's Genesis is a strike that is not an attack, so nobody defends against it. A Genesis happens when a minion enters the realm. Michael is already here.`,
+      `The Crossing leads one soul back and your Deathspeaker speaks for another, but both cemeteries are empty. Two of your own have to die this turn, and the order matters: the Hob can reach exactly one of my minions.`,
+      `If Michael dies in his first fight, my Bodyguard is still fresh when he returns. He has to fight twice: once to be hurt, once to die. Something must untap him in between, and that something is not in your hand.`,
+      `Ogre Goons hit for 3 and Michael has 4 life. Lay the Crossing beside him and lead back the Hob, not the Archangel. Then attack my Avatar with an Archangel who has 1 life left, and look at everything I can do about it.`,
+    ],
+    solution: `Nobody is dead, so you start by fixing that.\n\n**1. The Helpful Hob attacks the Ogre Goons and dies.** His Genesis is the only thing on the board that untaps a minion, and it only happens again if he comes back. He has to go first: the Goons are the one minion he can reach, and Michael is about to kill them.\n\n**2. Archangel Michael attacks the Ogre Goons.** He kills them and takes 3, which leaves him 1 life. Goons that hit for 2 would leave him too healthy, and anything that hits for 4 would kill him now, while my Bodyguard is fresh.\n\n**3. Play Orpheus' Crossing on the empty square beside Michael** (to his left). You are now on Death's Door. **Lead back the Helpful Hob**, not the Archangel, and untap Michael.\n\n**4. Michael attacks my Avatar.** I have three answers and they all lose. If nobody steps in and my Bodyguard doesn't take the hit, 4 damage less 2 kills me. If the Bodyguard takes it, the Bodyguard dies and my Avatar's own strike finishes Michael. If the Bodyguard steps in to fight, the two kill each other. Whichever I choose, Michael is dead and my Bodyguard is dead.\n\n**5. Speak for Archangel Michael**, for (0) because you are on Death's Door. His copy appears in front of your Avatar, steps onto my square and strikes. It is not an attack, so nobody can step in, and there is no Bodyguard left to take it.\n\nThe tempting lines fail by one. Attack my Avatar with Michael at the start and the Bodyguard takes the hit, and you cannot lay the Crossing beside him to untap him. Let Michael die in one fight and lead him back with the Crossing, and his strike lands on a Bodyguard that is still alive. Send Michael at the Goons before the Hob and the Hob has nobody left to die against.\n\nI can muddy it by sending my Ironclad into one of the first two fights, since a hit of 1 or 2 does nothing to it. That only moves it away from its square: keep to the same plan, put all of Michael's damage on the Ironclad whenever you are asked to divide it, and it ends the same way.`,
+    line: (t) => {
+      const g = t.g, p = mine(t), mike = unit(t, 'mike'), hob = unit(t, 'hob'), goons = unit(t, 'goons'), foe = g.units[t.ids.foe]
+      if (p?.kind === 'chooseCards') return answer(t, [(p.data as { cards: string[] }).cards.findIndex((c) => c.startsWith('Helpful Hob'))]) // the soul led back
+      if (p?.kind === 'chooseTargets') return answer(t, (p.data as { candidates: string[] }).candidates.includes(t.ids.mike) ? [t.ids.mike] : []) // whom the Hob untaps
+      if (p?.kind === 'chooseOption') return answer(t, 'Archangel Michael') // whom the Deathspeaker speaks for
+      if (p?.kind === 'chooseSquare') {
+        // the echo appears within a step of my Avatar; its step is onto my Avatar's square
+        const squares = (p.data as { squares: { x: number; y: number }[] }).squares
+        const onFoe = squares.find((q) => q.x === foe.x && q.y === foe.y)
+        return answer(t, onFoe && /takes a step/.test(p.title ?? '') ? onFoe : squares.find((q) => Math.max(Math.abs(q.x - foe.x), Math.abs(q.y - foe.y)) <= 1)!)
+      }
+      if (hob && !hob.tapped) return hit(t, 'hob', [2, 2], 'goons')
+      if (mike && !mike.tapped) {
+        // hurt first, on the Goons; then (or once my Ironclad has left its square to defend) my Avatar
+        const target = !goons || foe.tapped || mike.damage >= 3 ? foe : goons
+        return { t: 'moveAttack', unitId: mike.id, path: mike.x === target.x && mike.y === target.y ? [] : [at(target.x, target.y)], attack: { unit: target.id } }
+      }
+      const crossing = inHand(t, "Orpheus' Crossing")
+      if (crossing) return { t: 'avatarSite', mode: 'play', cardId: crossing, x: 1, y: 2 }
+      return { t: 'activate', sourceId: t.ids.me, ability: 'speak' }
+    },
+    // The first fights of a wrong line take a second or two to search, and the default search gives up at a
+    // budget. So this puzzle keeps one solver for the whole session: it never gives up, and what it has
+    // worked out once it answers at once. The two opening fights of the published line need no thought
+    // at all (every answer loses), so there I simply let them happen.
+    defend: (t) => {
+      const g = t.g, p = g.prompts[0]
+      if (!p || p.player !== 1) return null
+      const d = p.data as { attackerId?: string; target?: { unit?: string } }
+      const opening = p.kind === 'defend' && d.target?.unit === t.ids.goons && !!inHand(t, "Orpheus' Crossing") && !g.units[t.ids.me].tapped && !g.units[t.ids.foe].tapped
+      const mike = unit(t, 'mike')
+      if (opening && d.attackerId === t.ids.hob && mike && mike.damage === 0 && mike.y === 1) return answer(t, [])
+      if (opening && d.attackerId === t.ids.mike && !alive(t, 'hob') && unit(t, 'goons')?.damage === 1) return answer(t, [])
+      eulogyDefender ??= new Solver(0, 5_000_000)
+      return eulogyDefender.refutation(g) ?? defenderAnswers(g, 1)[0]?.action ?? null
+    },
+  },
 ]
+let eulogyDefender: Solver | null = null
 
 /** when a fight has several enemies in it (a defender joined and my Avatar stayed), the striker's
  *  controller divides its damage: put it all on the Avatar if it is there, else on the first enemy */
@@ -273,7 +333,7 @@ export const PUZZLES: Lesson[] = DEFS.map((d) => ({
   covers: [],
   build: d.build,
   steps: [{
-    say: `${RULES}\n\n${d.story}${d.notes ? `\n\n*${d.notes}*` : ''}`,
+    say: `${d.rules ?? RULES}\n\n${d.story}${d.notes ? `\n\n*${d.notes}*` : ''}`,
     task: 'Win this turn.',
     done: (t) => t.g.winner === 0,
     solve: (t) => allocate(t) ?? d.line(t),
