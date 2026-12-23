@@ -167,6 +167,10 @@ export interface AbilityDef {
    *  canActivate — for abilities that only make sense in a specific state
    *  (Realm-Eater's Digest only when there is a devoured site to digest). */
   available?: (state: GameState, sourceId: string) => boolean
+  /** why using the ability NOW would do nothing, as a sentence for the player, or null when it would do
+   *  something. Unlike `available`, the button stays lit: clicking it is refused with this reason, so the
+   *  player learns what is missing (the Deathspeaker with a dead minion it can't pay for). */
+  whyNot?: (state: GameState, sourceId: string) => string | null
   /** dynamic button label that overrides `label` (e.g. appends a remaining
    *  count like "(2)"). Purely cosmetic — the client renders it. */
   dynamicLabel?: (state: GameState, sourceId: string) => string

@@ -465,6 +465,9 @@ function activateAbility(
   // precondition check (controller, disabled, silenced, costs) — single source of truth
   const preErr = canActivate(state, player, action.sourceId, action.ability)
   if (preErr) return preErr
+  // nothing it could do right now: refuse, and say what is missing (the button itself stays lit)
+  const whyNot = ability.whyNot?.(state, action.sourceId)
+  if (whyNot) return whyNot
 
   const unit = state.units[action.sourceId]
   const p = state.players[player]

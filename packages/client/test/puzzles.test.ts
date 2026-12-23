@@ -276,6 +276,16 @@ describe('Eulogy, the Deathspeaker puzzle', () => {
     expect(t.g.units[t.ids.me].name).toBe('Deathspeaker')
   })
 
+  it('speaking for the dead Hob is refused with the reason: the copy is cast, and it wants Water and 4 mana', () => {
+    const t = lesson.build()
+    me(t, line(t)!); foe(t) // the Hob dies on the Goons
+    const r = applyAction(t.g, 0, { t: 'activate', sourceId: t.ids.me, ability: 'speak' })
+    expect(r.ok).toBe(false)
+    expect(r.error).toContain('Helpful Hob needs 2 Water threshold and costs 4 mana (you have 0)')
+    expect(r.error).toContain("unless you are at Death's Door")
+    expect(lesson.steps[0].say).toContain('you need its threshold either way')
+  })
+
   it('the win is forced, and only by sending the Hob at the Goons first', () => {
     const t = lesson.build()
     const s = new Solver(0, 400000)

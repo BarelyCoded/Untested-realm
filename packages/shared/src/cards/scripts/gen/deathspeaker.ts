@@ -61,6 +61,27 @@ registerScript('Deathspeaker', {
     // re-evaluate available() live (every render), so the button greys when both cemeteries hold
     // no minion and re-lights the instant one dies into either — "checked at every cemetery update".
     available: (state) => state.players.some((pl) => pl.cemetery.some((id) => getCard(state.cards[id].name).type === 'Minion')),
+    // With dead minions but none it can cast, the click used to do nothing except write a line in the log.
+    // The copy is CAST: it needs the minion's threshold, and its mana cost unless the Deathspeaker is at
+    // Death's Door. Say which of those is missing, per minion.
+    whyNot: (state, sourceId) => {
+      const self = state.units[sourceId]
+      if (!self) return null
+      const names = new Set<string>()
+      for (const pl of state.players) for (const id of pl.cemetery) if (getCard(state.cards[id].name).type === 'Minion') names.add(state.cards[id].name)
+      const mana = state.players[self.controller].mana
+      const price = (n: string) => (self.deathsDoor ? 0 : findCard(n)?.cost ?? 0) + zoneAccessToll(state)
+      const reasons: string[] = []
+      for (const n of names) {
+        const noThreshold = !echoThresholdOk(state, self.controller, n)
+        const tooDear = price(n) > mana
+        if (!noThreshold && !tooDear) return null // one it can cast: the ability goes ahead
+        const th = Object.entries(getCard(n).thresholds ?? {}).filter(([, v]) => (v as number) > 0).map(([k, v]) => `${v} ${k[0].toUpperCase()}${k.slice(1)}`).join(', ')
+        reasons.push(`${n} ${[noThreshold ? `needs ${th} threshold` : '', tooDear ? `costs ${price(n)} mana (you have ${mana})` : ''].filter(Boolean).join(' and ')}`)
+      }
+      if (!reasons.length) return null
+      return `The copy is cast, so you need its threshold, and its mana cost unless you are at Death's Door. ${reasons.slice(0, 3).join('; ')}.`
+    },
     effect: (ctx) => {
       // "a dead minion" is unqualified — a minion in EITHER cemetery counts (like Corpse Catapult)
       const names = new Set<string>()
