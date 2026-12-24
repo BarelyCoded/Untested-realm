@@ -51,6 +51,8 @@ export interface Lesson {
     /** The defender's answer, for a puzzle too large to search while you wait: a rule written for that
      *  board and checked against the solver when the puzzle was made. null → ask the solver. */
     defend?: (t: Tut) => Action | null
+    /** a second published way to win, for a puzzle with two */
+    also?: (t: Tut) => Action | null
   }
 }
 

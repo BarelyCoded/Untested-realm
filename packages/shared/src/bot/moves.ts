@@ -16,7 +16,7 @@ import type { Action, GameState, PlayerId, Region, UnitState } from '../engine/t
 import { applyAction, canActivate, actingSeatFor } from '../engine/game'
 import { reachableWithPaths } from '../engine/movement'
 import { canAttackUnit } from '../engine/combat'
-import { canCast, canHandArtifactTo, legalSiteSquares, validateSummonAt, legalTargetsFor, targetRefId, type TargetPick } from '../engine/casting'
+import { canCast, canHandArtifactTo, legalSiteSquares, validateSummonAt, legalTargetsFor, targetRefId, spellMorphName, type TargetPick } from '../engine/casting'
 import { grantedAbilities, effAttack, effDefence, effKeywords, isCarriableArtifact, artifactController, isSummoningSick } from '../engine/statics'
 import { GRID_H, GRID_W, orthAdjacentWrapped, siteAt, abilityAnchor } from '../engine/grid'
 import { getCard } from '../cards/db'
@@ -354,7 +354,8 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
   // develop via their own ability — they keep all their taps.
   const myAvatarUnit = state.units[avatarId]
   const myLiveSites = Object.values(state.sites).filter((s) => s.controller === me && !s.isRubble).length
-  const banAvatarTapAbility = myLiveSites < 4 && !!myAvatarUnit && getScript(myAvatarUnit.name)?.noStandardSiteAction !== true
+  // (a habit for a real game's opening turns; the puzzle solver, which asks for every line, keeps the ability)
+  const banAvatarTapAbility = !opts?.abilityTargets && myLiveSites < 4 && !!myAvatarUnit && getScript(myAvatarUnit.name)?.noStandardSiteAction !== true
 
   // ── moves & attacks ── one 0-1 BFS per unit yields every reachable square AND its route (fused, so
   //     we don't re-run the BFS per destination). "Stay here and attack" is the empty-path option.
@@ -384,12 +385,16 @@ export function expandActions(state: GameState, player: PlayerId, opts?: { deadl
   //     already on the board, never new cards from hand — see bot_search.opponentBoardReply) ──
   if (!opts?.boardOnly) for (const cardId of state.players[me].hand) {
     if (timeUp()) return out
-    const def = getCard(state.cards[cardId].name)
+    let def = getCard(state.cards[cardId].name)
     if (def.type === 'Avatar') continue
     if (def.type === 'Site') {
       for (const sq of legalSiteSquares(state, me, def.name))
         if (!underEnemySiteEater(state, me, sq.x, sq.y)) push({ t: 'avatarSite', mode: 'play', cardId, x: sq.x, y: sq.y })
-      continue
+      // a site that is ALSO a spell this turn (Avatar of Fire: fire sites in hand are Fireballs) is cast
+      // like that spell below; castSpell resolves the same substitution from the card id
+      const morph = spellMorphName(state, me, def.name)
+      if (!morph) continue
+      def = getCard(morph)
     }
     if (opts?.noSpellCasts) continue // model development (sites) but not (unknown) spell casts — opponent rollout
     // a MAGIC whose reach depends on WHERE it's cast from (a target nearby/adjacent/here the caster, or a
