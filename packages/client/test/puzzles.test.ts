@@ -267,6 +267,46 @@ describe('Eulogy, the Deathspeaker puzzle', () => {
   /** swap my Ogre Goons for another minion (the card under the unit too, so its stats follow) */
   const goonsAre = (t: Tut, name: string) => { const u = t.g.units[t.ids.goons]; u.name = name; t.g.cards[u.cardId].name = name }
 
+  it('Michael starts without his Ward mark, the puzzle says so, and with the mark there is no win', () => {
+    const t = lesson.build()
+    expect(t.g.units[t.ids.mike].ward).toBeFalsy()
+    expect(lesson.steps[0].say).toMatch(/his Ward already broken/)
+    expect(lesson.steps[0].say).toMatch(/already lost his Ward mark/)
+    // codex, Ward: a warded unit's damage is prevented and the mark breaks. The Goons' 3 would never land.
+    t.g.units[t.ids.mike].ward = true
+    const s = solve(t.g, 0, 200000)
+    expect(s.capped).toBe(false)
+    expect(s.win).toBe(false)
+  })
+
+  it('piling damage on Michael loses: my Ironclad steps in beside the Goons, and Michael aims everything at it', () => {
+    const t = lesson.build()
+    me(t, line(t)!); foe(t) // the Hob dies on the Goons
+    me(t, line(t)!) // Michael attacks the Goons
+    const ask = t.g.prompts[0]
+    expect(ask).toMatchObject({ player: 1, kind: 'defend' })
+    expect(applyAction(t.g, 1, { t: 'prompt', promptId: ask.id, choice: [t.ids.foe] }).ok).toBe(true) // my Avatar steps in
+    const stay = t.g.prompts[0]
+    expect(stay).toMatchObject({ player: 1, kind: 'stayInFight' })
+    expect(applyAction(t.g, 1, { t: 'prompt', promptId: stay.id, choice: true }).ok).toBe(true) // the Goons stay: 3 + 1 kills Michael
+    const split = t.g.prompts[0]
+    expect(split).toMatchObject({ player: 0, kind: 'allocateDamage' })
+    me(t, { t: 'prompt', promptId: split.id, choice: { strikerId: t.ids.mike, allocation: { [t.ids.foe]: 4 } } } as Action)
+    // codex, Damage: a redirect is damage modification and comes before "takes less damage". So my
+    // Bodyguard is asked at the full 4, not at 2.
+    const guard = t.g.prompts[0]
+    expect(guard).toMatchObject({ player: 1, kind: 'yesNo' })
+    expect(guard.title).toMatch(/take the 4 damage aimed at Ironclad/)
+    const refuse = cloneState(t.g)
+    applyAction(refuse, 1, { t: 'prompt', promptId: guard.id, choice: false })
+    expect(refuse.winner).toBe(0) // 4 less 2 on an Avatar at Death's Door
+    expect(applyAction(t.g, 1, { t: 'prompt', promptId: guard.id, choice: true }).ok).toBe(true)
+    expect(t.g.units[t.ids.guard]).toBeUndefined() // it took all 4
+    expect(t.g.units[t.ids.mike]).toBeUndefined() // and Michael took 3 + 1
+    expect(t.g.winner).toBeNull()
+    expect(solve(t.g, 0, 200000).win).toBe(true) // the Crossing, then speak for Michael where my Avatar now stands
+  })
+
   it('nobody has died: the Deathspeaker has no one to speak for, and a strike of 2 does nothing to an Ironclad', () => {
     const t = lesson.build()
     expect(dead(t, 0)).toEqual([])
