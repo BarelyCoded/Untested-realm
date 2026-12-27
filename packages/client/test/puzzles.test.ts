@@ -1,7 +1,7 @@
 // "Win this turn" puzzles: the published solution of every puzzle must win against EVERY answer the
 // engine lets the defender give, and the tempting wrong lines must not.
 import { describe, it, expect } from 'vitest'
-import { applyAction, cloneState, expandActions, type Action, type GameState } from '@sorcery/shared'
+import { applyAction, cloneState, expandActions, getCard, type Action, type GameState } from '@sorcery/shared'
 import { PUZZLES } from '../src/puzzle/puzzles'
 import { Solver, solve, defenderAnswers } from '../src/puzzle/solver'
 import { foeMove, gate, puzzleDefence, playThrough } from '../src/tutorial/runner'
@@ -419,19 +419,63 @@ describe('Burnt Offering, the puzzle with two ways to win', () => {
   const U = (t: Tut, key: string) => t.g.units[t.ids[key]]
   const card = (t: Tut, name: string) => t.g.players[0].hand.find((id) => t.g.cards[id].name === name)!
   const walk = (t: Tut, key: string, ...path: [number, number][]): Action => ({ t: 'moveAttack', unitId: t.ids[key], path: path.map(([x, y]) => sq(x, y)) })
-  const spit = (t: Tut) => { me(t, { t: 'activate', sourceId: t.ids.newt, ability: 'spit' }); me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: 'n' }) }
-  const offer = (t: Tut): Action => ({ t: 'activate', sourceId: t.ids.newt, ability: 'moloch:offer' })
+  const siteAt = (t: Tut, x: number, y: number) => Object.values(t.g.sites).find((s) => s.x === x && s.y === y)!
+  const barricade = (t: Tut) => Object.values(t.g.artifacts).some((a) => a.name === 'Makeshift Barricade')
+  /** the Newt spits north; with several units on the square it reaches, it hits `key` */
+  const spit = (t: Tut, key?: string) => {
+    me(t, { t: 'activate', sourceId: t.ids.newt, ability: 'spit' }); me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: 'n' })
+    if (key) me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: [t.ids[key]] })
+  }
+  const offer = (t: Tut, key: string): Action => ({ t: 'activate', sourceId: t.ids[key], ability: 'moloch:offer' })
   const kindle = (t: Tut): Action => ({ t: 'activate', sourceId: t.ids.me, ability: 'kindle' })
   const fireball = (t: Tut): Action => ({ t: 'castSpell', cardId: card(t, 'Smoldering Hollow'), casterId: t.ids.me, targets: [], extra: { direction: 'n' } })
-  /** play Shifting Sands beside the Vast Desert and point the reawakened Desert at a site */
+  const boom = (t: Tut, x: number, y: number): Action => ({ t: 'castSpell', cardId: card(t, 'Minor Explosion'), casterId: t.ids.me, targets: [`sq:${x},${y},surface`] })
+  const lash = (t: Tut, key: string): Action => ({ t: 'castSpell', cardId: card(t, 'Lash'), casterId: t.ids.me, targets: [t.ids[key]] })
+  const crit = (t: Tut): Action => ({ t: 'castSpell', cardId: card(t, 'Critical Strike'), casterId: t.ids.me })
+  const charge = (t: Tut, target: string): Action => ({ ...walk(t, 'nomads', [2, 2], [2, 3]), attack: { unit: t.ids[target] } } as Action)
+  /** play Shifting Sands behind the Vast Desert and point the reawakened Desert at a site */
   const sands = (t: Tut, x: number, y: number) => {
-    me(t, { t: 'avatarSite', mode: 'play', cardId: card(t, 'Shifting Sands'), x: 3, y: 2 })
-    me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: [Object.values(t.g.sites).find((s) => s.x === x && s.y === y)!.id] })
+    me(t, { t: 'avatarSite', mode: 'play', cardId: card(t, 'Shifting Sands'), x: 1, y: 1 })
+    me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: [siteAt(t, x, y).id] })
   }
   /** run a line of mine to the end against my own defence */
   const play = (line: (t: Tut) => Action | null, t: Tut) => { for (let i = 0; i < 40 && t.g.winner === null; i++) { foe(t); if (t.g.winner === null) me(t, line(t)!) } }
 
-  it('the desert way also wins against every defence, and against the live defender', () => {
+  it('is a board from a real game: mana for every site and none spent, every card castable from its side\'s sites, sites joined to home', () => {
+    const { g, ids } = lesson.build()
+    const mine = Object.values(g.sites).filter((s) => s.controller === 0)
+    expect(g.players[0].mana).toBe(mine.length)
+    expect(g.players[0].manaSpent ?? 0).toBe(0)
+    for (const p of [0, 1] as const) {
+      const sites = Object.values(g.sites).filter((s) => s.controller === p)
+      expect(sites).toHaveLength(5)
+      const have: Record<string, number> = { air: 0, earth: 0, fire: 0, water: 0 }
+      for (const s of sites) for (const [k, v] of Object.entries((getCard(s.name).thresholds ?? {}) as Record<string, number>)) have[k] += v
+      const names = [...Object.values(g.units).filter((u) => u.controller === p && !u.isAvatar).map((u) => u.name),
+        ...Object.values(g.artifacts).filter((a) => a.conjuredBy === p).map((a) => a.name), ...g.players[p].cemetery.map((id) => g.cards[id].name),
+        ...g.players[p].hand.map((id) => g.cards[id].name).filter((n) => getCard(n).type !== 'Site')]
+      for (const n of names) for (const [k, v] of Object.entries((getCard(n).thresholds ?? {}) as Record<string, number>)) expect(have[k], `${n} needs ${v} ${k}`).toBeGreaterThanOrEqual(v)
+      // every site reaches the Avatar's home square through its own side's sites
+      const home = p === 0 ? [2, 0] : [2, 3], seen = new Set<string>(), stack = sites.filter((s) => s.x === home[0] && s.y === home[1])
+      while (stack.length) { const s = stack.pop()!; if (seen.has(s.id)) continue; seen.add(s.id); stack.push(...sites.filter((n) => Math.abs(n.x - s.x) + Math.abs(n.y - s.y) === 1)) }
+      expect(seen.size).toBe(sites.length)
+    }
+    // my attackers and my Avatar are tapped from my own turn; my guards are not
+    expect(['goons', 'bears', 'foe'].map((k) => g.units[ids[k]].tapped)).toEqual([true, true, true])
+    expect(['vipers', 'scarabs', 'nomads', 'newt', 'me'].map((k) => g.units[ids[k]].tapped)).toEqual([false, false, false, false, false])
+    expect(g.players.map((p) => p.cemetery.length)).toEqual([3, 7])
+    // each side is a whole 60-spell, 30-site deck spread over deck, hand, board and cemetery, on your ninth turn
+    expect(g.turn).toBe(17)
+    for (const p of [0, 1] as const) {
+      const pl = g.players[p], isSite = (n: string) => getCard(n).type === 'Site'
+      const loose = [...pl.hand, ...pl.cemetery].map((id) => g.cards[id].name)
+      const board = [...Object.values(g.units).filter((u) => u.controller === p && !u.isAvatar), ...Object.values(g.artifacts).filter((a) => a.conjuredBy === p)].length
+      expect(pl.spellbook.length + loose.filter((n) => !isSite(n)).length + board, `spells of player ${p}`).toBe(60)
+      expect(pl.atlas.length + loose.filter(isSite).length + Object.values(g.sites).filter((s) => s.controller === p).length, `sites of player ${p}`).toBe(30)
+    }
+  })
+
+  it('the desert way also wins against every defence, and against my own', () => {
     const t = lesson.build()
     expect(lineWins(desert, t.g, t.ids)).toBeNull()
     play(desert, t)
@@ -442,162 +486,182 @@ describe('Burnt Offering, the puzzle with two ways to win', () => {
     const a = lesson.build(); play(fire, a)
     expect(a.g.winner).toBe(0)
     expect(Object.values(a.g.sites).some((s) => s.name === 'Shifting Sands' || s.name === 'Smoldering Hollow')).toBe(false)
-    expect(a.g.players[0].hand.map((id) => a.g.cards[id].name)).toEqual(expect.arrayContaining(['Lash', 'Detonate']))
+    expect(a.g.players[0].hand.map((id) => a.g.cards[id].name)).toEqual(expect.arrayContaining(['Lash', 'Critical Strike']))
+    expect(a.g.players[0].mana).toBe(0)
     const b = lesson.build(); play(desert, b)
     expect(b.g.winner).toBe(0)
     expect(Object.values(b.g.sites).some((s) => s.name === 'Shifting Sands')).toBe(true)
-    expect(b.g.players[0].hand.map((id) => b.g.cards[id].name)).toContain('Smoldering Hollow')
+    expect(b.g.players[0].hand.map((id) => b.g.cards[id].name)).toEqual(expect.arrayContaining(['Smoldering Hollow', 'Minor Explosion']))
   })
 
-  it('a site is no Fireball until the Avatar of Fire taps for it, and 2 mana does not pay for one', () => {
+  it('the fire way, step by step: the offering, the Goons, the Fireball on my Bears that breaks the Barricade, and the Newt', () => {
+    const t = lesson.build()
+    me(t, walk(t, 'nomads', [2, 0]))
+    me(t, offer(t, 'nomads'))
+    expect(t.g.players[0].mana).toBe(7)
+    me(t, boom(t, 2, 1))
+    expect(U(t, 'goons')).toBeUndefined()
+    me(t, kindle(t))
+    me(t, fireball(t))
+    expect(t.g.players[0].mana).toBe(0)
+    expect(U(t, 'bears')).toBeUndefined()
+    // 2 each to my Avatar, my Vipers and my Scarabs: 6 at once, all of it prevented, and the Barricade is gone
+    expect(barricade(t)).toBe(false)
+    expect([U(t, 'foe').damage, U(t, 'vipers').damage, U(t, 'scarabs').damage]).toEqual([0, 0, 0])
+    expect(t.g.winner).toBeNull()
+    me(t, walk(t, 'newt', [2, 0]))
+    spit(t, 'foe')
+    expect(t.g.winner).toBe(0)
+  })
+
+  it('a site is no Fireball until the Avatar of Fire taps for it', () => {
     const t = lesson.build()
     refused(t, fireball(t))
     me(t, kindle(t))
-    expect(refused(t, fireball(t))).toMatch(/mana/i)
+    expect(applyAction(cloneState(t.g), 0, fireball(t)).ok).toBe(true)
   })
 
-  it('the fire way: the Fireball meets my own Nomads at the end of the corridor, and the blast beside them is the win', () => {
+  it('a Fireball with my Goons still in the lane bursts on your own doorstep: 2 on your Avatar, and my Barricade never feels it', () => {
     const t = lesson.build()
-    me(t, walk(t, 'nomads', [1, 2], [1, 3]))
-    expect(t.g.prompts).toHaveLength(0) // nobody stands where they stop, and passing the Specter asks nothing
-    me(t, walk(t, 'newt', [1, 0]))
-    spit(t)
-    expect(U(t, 'specter')).toBeUndefined()
-    me(t, offer(t))
-    expect(t.g.players[0].mana).toBe(4)
     me(t, kindle(t))
     me(t, fireball(t))
-    expect(U(t, 'nomads')?.damage ?? 4).toBe(4) // the full blast, on my own minion
+    expect(U(t, 'goons')).toBeUndefined()
+    expect(U(t, 'me').life).toBe(10)
+    expect(U(t, 'bears').damage).toBe(2)
+    expect(barricade(t)).toBe(true)
+    expect(t.g.winner).toBeNull()
+  })
+
+  it('the Temple takes one offering a turn, so there is no second Fireball', () => {
+    const t = lesson.build()
+    me(t, walk(t, 'nomads', [2, 0])); me(t, offer(t, 'nomads'))
+    me(t, walk(t, 'newt', [2, 0]))
+    refused(t, offer(t, 'newt'))
+    expect(t.g.players[0].mana).toBe(7)
+  })
+
+  it('the wrong offering: with the Newt gone the Barricade breaks and nobody can deliver the last point', () => {
+    const t = lesson.build()
+    me(t, walk(t, 'newt', [2, 0])); me(t, offer(t, 'newt'))
+    me(t, boom(t, 2, 1)); me(t, kindle(t)); me(t, fireball(t))
+    expect(barricade(t)).toBe(false)
+    expect(t.g.winner).toBeNull()
+    expect(solve(t.g, 0)).toMatchObject({ win: false, capped: false }) // the Nomads are four steps away and move two
+  })
+
+  it('Minor Explosion does not kill my Bears, and my own square is a step too far for it', () => {
+    const t = lesson.build()
+    refused(t, boom(t, 2, 3))
+    me(t, boom(t, 2, 2))
+    expect(U(t, 'bears').damage).toBe(3)
+  })
+
+  it('the Newt spits before the Barricade is down: the 1 is prevented, and the spit is spent', () => {
+    const t = lesson.build()
+    me(t, walk(t, 'nomads', [2, 0])); me(t, offer(t, 'nomads'))
+    me(t, boom(t, 2, 1))
+    me(t, walk(t, 'newt', [2, 0]))
+    spit(t) // my Bears are the first unit in the lane, alone on their square
+    expect(U(t, 'bears').damage).toBe(1)
+    expect(barricade(t)).toBe(true)
+  })
+
+  it('the desert way, step by step: past my tapped Goons, Lash, a doubled strike on the Barricade, then the Desert and my own Scarabs', () => {
+    const t = lesson.build()
+    me(t, walk(t, 'nomads', [2, 0], [2, 1]))
+    expect(t.g.prompts).toHaveLength(0) // tapped minions intercept nobody
+    me(t, lash(t, 'nomads'))
+    expect(U(t, 'nomads')).toMatchObject({ tapped: false, damage: 1 })
+    me(t, crit(t))
+    expect(t.g.players[0].mana).toBe(0)
+    me(t, charge(t, 'foe'))
+    expect(t.g.prompts[0]).toMatchObject({ player: 1, kind: 'defend' })
+    foe(t)
+    // I keep everyone home: the 4 lands on my Avatar, is prevented, and breaks the Barricade
+    expect(barricade(t)).toBe(false)
+    expect(U(t, 'foe').damage).toBe(0)
+    expect(U(t, 'vipers')).toMatchObject({ damage: 0, tapped: false })
+    expect(t.g.winner).toBeNull()
+    sands(t, 2, 3)
     expect(t.g.winner).toBe(0)
   })
 
-  it('the Newt spits while the Nomads are still in the corridor: it hits them, and the Specter lives', () => {
-    const t = lesson.build()
-    me(t, walk(t, 'newt', [1, 0]))
-    spit(t)
-    expect(U(t, 'nomads').damage).toBe(1)
-    expect(U(t, 'specter')).toBeDefined()
-  })
-
-  it('the Newt is sacrificed before it spits: the Fireball bursts on the Specter, one square short, and kills only the Nomads', () => {
-    const t = lesson.build()
-    me(t, walk(t, 'nomads', [1, 2], [1, 3]))
-    me(t, walk(t, 'newt', [1, 0]))
-    me(t, offer(t))
-    me(t, kindle(t))
-    me(t, fireball(t))
-    expect(U(t, 'specter')).toBeUndefined()
-    expect(U(t, 'nomads')).toBeUndefined()
-    expect(t.g.winner).toBeNull()
-    expect(solve(t.g, 0).win).toBe(false)
-  })
-
-  it('the desert way: Shifting Sands wakes the Vast Desert, and the Desert kills the Vipers without touching my Avatar', () => {
+  it('the Desert first: 1 to the Vipers and 1 to the Scarabs is 2, and the Barricade holds', () => {
     const t = lesson.build()
     sands(t, 2, 3)
-    expect(t.g.players[0].mana).toBe(3)
-    expect(U(t, 'vipers')).toBeUndefined()
-    expect(U(t, 'foe').damage).toBe(0)
+    expect(U(t, 'vipers')).toMatchObject({ damage: 0 })
+    expect(U(t, 'scarabs')).toMatchObject({ damage: 0 })
+    expect(barricade(t)).toBe(true)
     expect(t.g.winner).toBeNull()
   })
 
-  it('the Desert on the Scarabs kills my Bears with them (1 and then 3), but the Vipers still guard me: no win', () => {
+  /** the desert way up to the last walk: the Nomads lashed and ready on my Goons' square */
+  const ready = (doubled: boolean) => {
     const t = lesson.build()
-    me(t, walk(t, 'newt', [1, 0])); me(t, offer(t))
-    sands(t, 3, 3)
-    expect(U(t, 'scarabs')).toBeUndefined()
-    expect(U(t, 'bears')).toBeUndefined()
-    expect(U(t, 'vipers')).toBeDefined()
-    me(t, walk(t, 'nomads', [2, 1]))
-    me(t, { t: 'castSpell', cardId: card(t, 'Lash'), casterId: t.ids.me, targets: [t.ids.nomads] })
-    expect(solve(t.g, 0).win).toBe(false) // attack and the Vipers step in; walk in and they intercept
-  })
-
-  it('Lash reaches the Nomads beside the Avatar and not one step further', () => {
-    const far = lesson.build()
-    me(far, walk(far, 'nomads', [2, 1], [2, 2]))
-    refused(far, { t: 'castSpell', cardId: card(far, 'Lash'), casterId: far.ids.me, targets: [far.ids.nomads] })
-    const near = lesson.build()
-    me(near, walk(near, 'newt', [1, 0])); me(near, offer(near))
-    me(near, walk(near, 'nomads', [2, 1]))
-    me(near, { t: 'castSpell', cardId: card(near, 'Lash'), casterId: near.ids.me, targets: [near.ids.nomads] })
-    expect(U(near, 'nomads')).toMatchObject({ tapped: false, damage: 1 })
-  })
-
-  /** the desert way up to the last walk: Vipers dead (or not), Nomads lashed and ready beside my Avatar */
-  const ready = (bite: boolean) => {
-    const t = lesson.build()
-    me(t, walk(t, 'newt', [1, 0])); me(t, offer(t))
-    if (bite) sands(t, 2, 3)
-    me(t, walk(t, 'nomads', [2, 1]))
-    me(t, { t: 'castSpell', cardId: card(t, 'Lash'), casterId: t.ids.me, targets: [t.ids.nomads] })
+    me(t, walk(t, 'nomads', [2, 0], [2, 1]))
+    me(t, lash(t, 'nomads'))
+    if (doubled) me(t, crit(t))
     return t
   }
 
-  it('walking in while the Vipers live: they intercept, and there is nobody left to Detonate', () => {
+  it('attacking without Critical Strike: the 2 is prevented, the Barricade stands, and there is no win', () => {
     const t = ready(false)
+    me(t, charge(t, 'foe'))
+    foe(t)
+    expect(U(t, 'foe').damage).toBe(0)
+    expect(barricade(t)).toBe(true)
+    expect(t.g.winner).toBeNull()
+    expect(solve(t.g, 0)).toMatchObject({ win: false, capped: false })
+  })
+
+  it('walking onto my square without attacking: I let them stand there, because Vipers that step out to meet a doubled strike break the Barricade', () => {
+    const t = ready(true)
     me(t, walk(t, 'nomads', [2, 2], [2, 3]))
     expect(t.g.prompts[0]).toMatchObject({ player: 1, kind: 'intercept' })
-    foe(t)
-    expect(U(t, 'nomads')).toBeUndefined()
-    expect(t.g.winner).toBeNull()
-    expect(solve(t.g, 0).win).toBe(false)
-  })
-
-  it('attacking my Avatar instead of walking in: my Bears step in, the Nomads die, and there is no win', () => {
-    const t = ready(true)
-    me(t, { ...walk(t, 'nomads', [2, 2], [2, 3]), attack: { unit: t.ids.foe } } as Action)
-    expect(t.g.prompts[0]).toMatchObject({ player: 1, kind: 'defend' })
-    foe(t)
-    expect(U(t, 'nomads')).toBeUndefined()
-    expect(U(t, 'bears')).toBeDefined()
-    expect(t.g.winner).toBeNull()
-    expect(solve(t.g, 0).win).toBe(false)
-  })
-
-  it('attacking the Valley under my Avatar is the quiet way onto my square, so I meet that attack too', () => {
-    const siteAttack = (t: Tut): Action => ({ ...walk(t, 'nomads', [2, 2], [2, 3]), attack: { site: Object.values(t.g.sites).find((s) => s.x === 2 && s.y === 3)!.id } } as Action)
-    // undefended, it works: an attacker is not intercepted, and it ends its move standing next to my Avatar
-    const quiet = ready(false)
-    me(quiet, siteAttack(quiet))
-    expect(quiet.g.prompts[0]).toMatchObject({ player: 1, kind: 'defend' })
-    expect(applyAction(quiet.g, 1, { t: 'prompt', promptId: quiet.g.prompts[0].id, choice: [] }).ok).toBe(true)
-    expect(U(quiet, 'nomads')).toMatchObject({ x: 2, y: 3 })
-    expect(U(quiet, 'vipers')).toBeDefined()
-    expect(solve(quiet.g, 0).win).toBe(true) // Detonate
-    // so my Bears step in, and with the Bears gone the Vipers do
-    const met = ready(false)
-    me(met, siteAttack(met))
-    expect(lesson.puzzle!.defend!(met)).toMatchObject({ t: 'prompt', choice: [met.ids.bears] })
-    foe(met)
-    expect(U(met, 'nomads')).toBeUndefined()
-    expect(solve(met.g, 0).win).toBe(false)
-    const noBears = ready(false)
-    delete noBears.g.units[noBears.ids.bears]
-    me(noBears, siteAttack(noBears))
-    expect(lesson.puzzle!.defend!(noBears)).toMatchObject({ t: 'prompt', choice: [noBears.ids.vipers] })
-    foe(noBears)
-    expect(U(noBears, 'nomads')).toBeUndefined()
-  })
-
-  it('walking in after the Desert has bitten: I cannot stop them, and Detonate ends it', () => {
-    const t = ready(true)
-    me(t, walk(t, 'nomads', [2, 2], [2, 3]))
+    // the tempting answer: my Vipers bite, the Nomads die, and their doubled strike was 4 on a minion behind the Barricade
+    const bite = cloneState(t.g)
+    expect(applyAction(bite, 1, { t: 'prompt', promptId: bite.prompts[0].id, choice: t.ids.vipers }).ok).toBe(true)
+    expect(Object.values(bite.artifacts).some((a) => a.name === 'Makeshift Barricade')).toBe(false)
+    expect(solve(bite, 0).win).toBe(true) // Shifting Sands, the Desert, the Scarabs
+    // so the rule declines
+    expect(lesson.puzzle!.defend!(t)).toMatchObject({ t: 'prompt', choice: null })
     foe(t)
     expect(U(t, 'nomads')).toMatchObject({ x: 2, y: 3 })
-    me(t, { t: 'castSpell', cardId: card(t, 'Detonate'), casterId: t.ids.me })
-    me(t, { t: 'prompt', promptId: t.g.prompts[0].id, choice: [t.ids.nomads] })
-    expect(t.g.winner).toBe(0)
+    expect(barricade(t)).toBe(true)
+    expect(t.g.winner).toBeNull()
+    expect(solve(t.g, 0)).toMatchObject({ win: false, capped: false })
   })
 
-  it('Minor Explosion is a step short even after the Avatar walks up the corridor', () => {
-    const t = lesson.build()
-    me(t, walk(t, 'newt', [1, 0])); me(t, offer(t))
-    me(t, walk(t, 'nomads', [2, 1]))
-    me(t, { t: 'moveAttack', unitId: t.ids.me, path: [sq(1, 1)] })
-    const boom = (x: number, y: number): Action => ({ t: 'castSpell', cardId: card(t, 'Minor Explosion'), casterId: t.ids.me, targets: [`sq:${x},${y},surface`] })
-    refused(t, boom(2, 3))
-    expect(applyAction(cloneState(t.g), 0, boom(1, 3)).ok).toBe(true)
+  it('whatever I do about the doubled attack, the Barricade breaks: nobody, the Vipers or the Scarabs, my Avatar in or out', () => {
+    const start = ready(true)
+    me(start, charge(start, 'foe'))
+    const ends: GameState[] = []
+    const all = (g: GameState) => {
+      const p = g.prompts[0]
+      if (p?.player === 1) for (const k of defenderAnswers(g, 1)) all(k.next)
+      else if (p?.kind === 'allocateDamage') { const n = cloneState(g); expect(applyAction(n, 0, desert({ g: n, ids: start.ids })!).ok).toBe(true); all(n) }
+      else ends.push(g)
+    }
+    all(start.g)
+    expect(ends.length).toBeGreaterThanOrEqual(5)
+    for (const g of ends) expect(g.winner === 0 || !Object.values(g.artifacts).some((a) => a.name === 'Makeshift Barricade')).toBe(true)
+  })
+
+  it('my defence is a rule, and it answers at once: nobody leaves the Barricade while it stands, and once it is down the Vipers meet the attack and my Avatar steps out', () => {
+    const t = ready(true)
+    me(t, charge(t, 'foe'))
+    expect(lesson.puzzle!.defend!(t)).toMatchObject({ t: 'prompt', choice: [] })
+    // the same attack with the Barricade already gone
+    const open = ready(false)
+    for (const a of Object.values(open.g.artifacts)) if (a.name === 'Makeshift Barricade') delete open.g.artifacts[a.id]
+    me(open, charge(open, 'foe'))
+    expect(lesson.puzzle!.defend!(open)).toMatchObject({ t: 'prompt', choice: [open.ids.vipers] })
+    expect(applyAction(open.g, 1, lesson.puzzle!.defend!(open)!).ok).toBe(true)
+    expect(open.g.prompts[0]).toMatchObject({ player: 1, kind: 'stayInFight' })
+    expect(lesson.puzzle!.defend!(open)).toMatchObject({ t: 'prompt', choice: false })
+    foe(open)
+    expect(U(open, 'nomads')).toBeUndefined()
+    expect(open.g.winner).toBeNull()
   })
 
   it('the solver sees the Avatar of Fire\'s whole turn: the tap for Fireballs on a small board, then each fire site as a Fireball', () => {
@@ -614,14 +678,5 @@ describe('Burnt Offering, the puzzle with two ways to win', () => {
     expect(balls.find((e) => (e.action as any).extra.direction === 'e')!.next.winner).toBe(0) // straight down the row
     expect(expandActions(lit.next, 0).filter((e) => e.action.t === 'castSpell')).toHaveLength(4) // the computer opponent sees them too
     expect(new Solver(0).wins(t.g)).toBe(true)
-  })
-
-  it('my defence is a rule, and it answers at once: Vipers to whoever stops on my square, Bears to an attack on me', () => {
-    const walkIn = ready(false)
-    me(walkIn, walk(walkIn, 'nomads', [2, 2], [2, 3]))
-    expect(lesson.puzzle!.defend!(walkIn)).toMatchObject({ t: 'prompt', choice: walkIn.ids.vipers })
-    const attack = ready(false)
-    me(attack, { ...walk(attack, 'nomads', [2, 2], [2, 3]), attack: { unit: attack.ids.foe } } as Action)
-    expect(lesson.puzzle!.defend!(attack)).toMatchObject({ t: 'prompt', choice: [attack.ids.bears] })
   })
 })

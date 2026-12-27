@@ -4,7 +4,7 @@
 //
 // Every puzzle carries its published solution as `line` (a policy: the next move for the position in
 // front of it), which the puzzle test plays against EVERY defence the engine allows.
-import type { Action, Region } from '@sorcery/shared'
+import { newId, type Action, type Region } from '@sorcery/shared'
 import { scene, unit, alive, inHand, siteOn, type Tut, type Scene, type SceneUnit } from '../tutorial/scene'
 import type { Lesson } from '../tutorial/runner'
 import { Solver, defenderAnswers } from './solver'
@@ -315,62 +315,83 @@ const DEFS: PuzzleDef[] = [
   },
   {
     id: 'burnt-offering', title: 'Burnt Offering', stars: 5,
-    story: `Your **Avatar of Fire** stands on a **Temple of Moloch** with 2 mana, and it has not acted. A **Flametongue Newt** waits beside it, and **Rimland Nomads** stand on my Valley in front of it. Your hand: **Shifting Sands**, **Smoldering Hollow**, **Lash**, **Detonate**, **Critical Strike** and **Minor Explosion**. My Sorcerer waits in my back row with **Pit Vipers** at its feet. **Brown Bears** and **Sacred Scarabs** stand on the site beside it, and a **Recurring Specter** drifts in the corridor of Valleys that runs up from your Avatar.\n\n**There are two completely different ways to win.** One of them solves the puzzle. Find both.`,
-    notes: `Avatar of Fire: Tap → play a site. Tap → this turn, fire sites in your hand are also Fireballs. It taps once: a site, the fires, or a step. Fireball (4): shoot a projectile north, south, east or west. It hits the first unit in its path, yours included, and explodes: 4 damage to each unit on that square and 2 to each unit on the four squares beside it. Temple of Moloch: once a turn, sacrifice a minion that stands here to gain 2 mana. Flametongue Newt (1 power, 1 life): once on your turn it shoots a projectile for 1 damage, tapped or not. Rimland Nomads (2 power, 2 life): they move two steps, and take no damage from Deserts. Shifting Sands (site): Genesis → reactivate the Genesis of your nearby Deserts. Your Vast Desert's Genesis: 1 damage to each minion on a nearby site of your choice. Smoldering Hollow (site): Genesis → damage dealt to nearby units is 1 higher this turn. Lash (3): 1 damage to a minion near the caster, and untap it. Detonate (1): destroy a minion of yours; it deals 3 damage to each unit on its square. Critical Strike (2): the next ally to strike a unit this turn deals double damage. Minor Explosion (3): 3 damage to each unit on a square up to two steps from the caster. Pit Vipers (1 power, 1 life): Lethal. Brown Bears: 4 power, 4 life. Sacred Scarabs (1 power, 1 life): Airborne. Deathrite → 3 damage to each unit on their square. Recurring Specter (1 power, 1 life): can't defend. Things to remember: all your sites are Fire sites. A site you play must touch one of yours, and gives 1 mana at once. "Nearby" is the square itself and the eight around it. Any of your spells is cast by your Avatar, from where it stands. A minion that only moves can be intercepted by an untapped enemy on the square where it stops, and by nobody else. A minion that attacks can be met by any untapped enemy near the fight.`,
-    build: () => scene({
-      avatars: ['Avatar of Fire', 'Sorcerer'], at: [[1, 0], [2, 3]], door: [1], mana: 2,
-      hand: ['Shifting Sands', 'Smoldering Hollow', 'Lash', 'Detonate', 'Critical Strike', 'Minor Explosion'],
-      sites: [[0, 'Wasteland', 0, 0], [0, 'Temple of Moloch', 1, 0], [0, 'Wasteland', 2, 0], [0, 'Wasteland', 2, 1], [0, 'Vast Desert', 2, 2],
-        [1, 'Valley', 1, 1], [1, 'Valley', 1, 2], [1, 'Valley', 1, 3], [1, 'Valley', 2, 3], [1, 'Valley', 3, 3]],
-      units: [U('newt', 0, 'Flametongue Newt', 0, 0), U('nomads', 0, 'Rimland Nomads', 1, 1), U('specter', 1, 'Recurring Specter', 1, 2),
-        U('vipers', 1, 'Pit Vipers', 2, 3), U('bears', 1, 'Brown Bears', 3, 3), U('scarabs', 1, 'Sacred Scarabs', 3, 3)],
-    }),
+    rules: `**Win this turn.** My Avatar is at Death's Door: one point of damage that reaches it ends the game. I will defend as well as the rules allow.`,
+    story: `It is your ninth turn. Your **Avatar of Fire** stands on its **Temple of Moloch** at 12 life. You have five sites and all 5 mana, and your Avatar has not acted. **Rimland Nomads** stand on the Wasteland to its left and a **Flametongue Newt** on the Wasteland to its right. Your hand: **Shifting Sands**, **Smoldering Hollow**, **Lash**, **Critical Strike** and **Minor Explosion**.\n\nLast turn my **Ogre Goons** and my **Brown Bears** each attacked one of your sites, so both are tapped where they stopped: the Goons straight in front of your Avatar, the Bears on your **Vast Desert** behind them. My Sorcerer tapped to draw a spell. It sits at home behind a **Makeshift Barricade**, with **Pit Vipers** and **Sacred Scarabs** on the same site, both untapped. I have five sites and no cards in hand, and neither cemetery holds anything that can be used.\n\n**There are two completely different ways to win.** One of them solves the puzzle. Find both.`,
+    notes: `Makeshift Barricade (artifact): "If one or more allies here would take damage, prevent it. If the damage was 3 or more, the barricade breaks." It shelters my Avatar and both minions on its site. Damage dealt at the same moment is added up across everyone it shelters, so 1 damage to each of three units at once is 3 and breaks it. The damage that breaks it is still prevented. Avatar of Fire: Tap → play a site. Tap → this turn, fire sites in your hand are also Fireballs. It taps once: a site, the fires, or a step. Fireball (4): shoot a projectile north, south, east or west. It hits the first unit in its path, yours included, and explodes: 4 damage to each unit on that square and 2 to each unit on the four squares beside it. Temple of Moloch: once on your turn, sacrifice a minion that stands here to gain 2 mana. Flametongue Newt (1 power, 1 life): once on your turn it shoots a projectile for 1 damage, tapped or not. When a projectile reaches a square with several units on it, the shooter chooses which one it hits. Rimland Nomads (2 power, 2 life): they move two steps, and take no damage from Deserts. Shifting Sands (site): Genesis → reactivate the Genesis of your nearby Deserts. Your Vast Desert's Genesis: 1 damage to each minion on a nearby site of your choice. Smoldering Hollow (site): Genesis → damage dealt to nearby units is 1 higher this turn. Lash (3): 1 damage to a minion near the caster, and untap it. Critical Strike (2): the next ally to strike a unit this turn deals double damage. Minor Explosion (3): 3 damage to each unit on a square up to two steps from the caster. Ogre Goons: 3 power, 3 life. Brown Bears: 4 power, 4 life. Pit Vipers (1 power, 1 life): Lethal. Sacred Scarabs (1 power, 1 life): Airborne. Deathrite → 3 damage to each unit on their square. Things to remember: all your sites are Fire sites. A site you play must touch one of yours, and gives 1 mana at once. "Nearby" is the square itself and the eight around it. Any of your spells is cast by your Avatar, from where it stands. A tapped minion cannot intercept or defend, so you may walk through and past my Goons and Bears; attack one and it still strikes back. A minion that only moves can be intercepted by an untapped enemy on the square where it stops. A minion that attacks can be met by any untapped enemy near the fight, and my Avatar may then step out of it.`,
+    build: () => {
+      const t = scene({
+        avatars: ['Avatar of Fire', 'Sorcerer'], at: [[2, 0], [2, 3]], door: [1], life: [12, 0],
+        hand: ['Shifting Sands', 'Smoldering Hollow', 'Lash', 'Critical Strike', 'Minor Explosion'],
+        sites: [[0, 'Temple of Moloch', 2, 0], [0, 'Wasteland', 1, 0], [0, 'Wasteland', 3, 0], [0, 'Wasteland', 2, 1], [0, 'Vast Desert', 2, 2],
+          [1, 'Valley', 2, 3], [1, 'Wasteland', 1, 3], [1, 'Valley', 3, 3], [1, 'Wasteland', 1, 2], [1, 'Wasteland', 3, 2]],
+        units: [U('nomads', 0, 'Rimland Nomads', 1, 0), U('newt', 0, 'Flametongue Newt', 3, 0),
+          { ...U('goons', 1, 'Ogre Goons', 2, 1), tapped: true }, { ...U('bears', 1, 'Brown Bears', 2, 2), tapped: true },
+          U('vipers', 1, 'Pit Vipers', 2, 3), U('scarabs', 1, 'Sacred Scarabs', 2, 3)],
+        loose: [['wall', 'Makeshift Barricade', 2, 3, 1]],
+        // what is left of two 60-spell, 30-site decks after the game so far (see below)
+        books: [{ 'Wild Fanatic': 4, Hellhounds: 4, 'Ogre Goons': 4, 'Raal Dromedary': 4, 'Petrosian Cavalry': 3, 'Rimland Nomads': 3, 'Flametongue Newt': 3, 'Pit Vipers': 4, 'Sacred Scarabs': 4, Firebolts: 3, 'Heat Ray': 4, 'Minor Explosion': 3, Lash: 3, 'Critical Strike': 3, 'Trial by Fire': 4 },
+          { 'Ogre Goons': 3, 'Brown Bears': 3, 'Pit Vipers': 3, 'Sacred Scarabs': 3, 'Makeshift Barricade': 3, 'Raal Dromedary': 3, 'Cave Trolls': 3, 'Trial by Fire': 3, Hellhounds: 3, Overpower: 3, 'Wild Fanatic': 3, 'Scent Hounds': 3, 'Amazon Warriors': 4, 'Belmotte Longbowmen': 4, Firebolts: 4 }],
+        atlases: [{ Wasteland: 1, 'Red Desert': 3, 'Arid Desert': 4, 'Remote Desert': 4, 'Vast Desert': 3, 'Shifting Sands': 3, 'Smoldering Hollow': 1, Bonfire: 3 },
+          { Valley: 2, Wasteland: 1, 'Simple Village': 4, 'Humble Village': 4, 'Rustic Village': 4, 'Red Desert': 4, 'Arid Desert': 4, Bonfire: 2 }],
+      })
+      // A board from the middle of a real game, and the numbers on screen add up. You went first and this is your
+      // ninth turn (turn 17): 6 cards to open, 8 draws and one site drawn by your Avatar is 15, which is the 7 spells
+      // and 8 sites you can see (the Red Desert in your cemetery was cast as a Fireball). I have had eight turns:
+      // 6 to open, 8 draws and 3 spells drawn by my Sorcerer is 17, my 12 spells and 5 sites. Last turn my Goons and
+      // Bears each attacked one of your sites (3 and 4: you are at 12), and my Sorcerer tapped to draw.
+      t.g.turn = 17
+      t.g.units[t.ids.foe].tapped = true
+      const dead: string[][] = [['Petrosian Cavalry', 'Firebolts', 'Red Desert'], ['Raal Dromedary', 'Cave Trolls', 'Trial by Fire', 'Hellhounds', 'Overpower', 'Wild Fanatic', 'Scent Hounds']]
+      dead.forEach((names, p) => { for (const name of names) { const id = newId(t.g, 'c'); t.g.cards[id] = { id, name, owner: p as 0 | 1 }; t.g.players[p].cemetery.push(id) } })
+      return t
+    },
     hints: [
-      `Your Avatar taps once. It can light the fires or it can play a site, and each of those leads to a different win. Whichever you choose, count your mana first: a Fireball costs 4, and so do Lash and Detonate together.`,
-      `You are short of mana either way, and the Temple under your Avatar pays 2 for a minion. One of your minions can do its whole job and still be standing on the Temple afterwards.`,
-      `The fire way: a Fireball flies until it meets a unit, any unit, and my Avatar only has to stand beside the blast. None of my minions is on the square at the end of the corridor. That does not mean the square has to be empty.`,
-      `The desert way: Shifting Sands wakes your Vast Desert, and the Desert can bite the Vipers under my Avatar. After that nobody stops a minion that walks onto my square. My Bears only come when I am attacked.`,
-      `The desert way, continued: the Nomads cannot reach my square in one move, and Lash only reaches a minion next to its caster. So their first step is sideways, not forward. Then read what Detonate does to everything standing on a square.`,
+      `My Avatar needs two hits, not one. The Barricade swallows the first, and it only breaks if that hit adds up to 3 or more. After that a single point wins. So find a 3, and then find a 1 that comes after it.`,
+      `Your Avatar taps once. It can light the fires or it can play a site, and each of those leads to a different win. Count your mana before you move anything: both ways spend every point you can raise, and the Temple under your Avatar pays 2 for a minion.`,
+      `The fire way: a Fireball stops at the first unit it meets. My Goons are first in the lane and my Bears are second. One of them is in your way. The other is standing exactly where you want a Fireball to land, because three of mine stand beside that blast and the Barricade adds them up.`,
+      `The desert way: the Nomads strike for 2, and the Barricade shrugs at 2. One card in your hand doubles a strike. They are four steps from my Avatar and move two, and another card gives them a second move, if they stop where your Avatar can reach them.`,
+      `Both ways, the last point: once the Barricade is down, read my Sacred Scarabs again, and remember that a projectile reaching a crowded square hits whichever unit its shooter picks. Then check what order your plan has to happen in.`,
     ],
-    solution: `There are two ways, and your Avatar's one tap decides which. Both need 4 mana and you have 2, so both go through the Temple.\n\n**The fire way**\n\n**1. The Rimland Nomads walk two steps up the corridor**, through the Specter's square, and stop on the empty Valley at its end. They do not attack anything. That square touches mine.\n\n**2. The Flametongue Newt steps onto the Temple of Moloch,** beside your Avatar. It is now at the foot of the corridor.\n\n**3. The Newt spits north** and kills the Recurring Specter. The Nomads had to leave first: a projectile hits the first unit in its path, and they were standing in it.\n\n**4. Sacrifice the Newt to the Temple.** You have 4 mana. The other order loses: a sacrificed Newt does not spit, and a Fireball that meets the Specter bursts one square short of me.\n\n**5. Tap your Avatar to light the fires.** Shifting Sands and Smoldering Hollow are now Fireballs as well.\n\n**6. Cast either one north.** The Fireball flies up the empty corridor and hits the first unit it meets, which is your own Nomads. They take 4 and die. Every square beside them takes 2, and one of those squares is mine.\n\n**The desert way**\n\n**1. The Newt steps onto the Temple and is sacrificed.** 4 mana. This time it has nothing to shoot at.\n\n**2. Play Shifting Sands** on either empty square beside your Vast Desert. That makes 5 mana. Its Genesis reactivates the Desert, and **the Desert bites my Avatar's site**: 1 damage to each minion there. The Pit Vipers die. My Avatar is not a minion and feels nothing.\n\n**3. The Nomads step sideways** onto your Wasteland, the site diagonally in front of your Avatar. One step, not two: they have to stop next to your Avatar.\n\n**4. Lash the Nomads.** Your Avatar casts it and Lash only reaches a minion near its caster, which is why they stopped there. They take 1 damage and untap.\n\n**5. The Nomads walk two steps** up your own sites, across the Vast Desert, **onto my Avatar's square, and do not attack.** Only a unit on that square could intercept them. The Vipers are dead, and my Avatar would have to fight to do it, which kills it.\n\n**6. Detonate the Nomads.** 3 damage to everything on the square.\n\n**Why the near misses miss**\n\n- **Attacking my Avatar** with the Nomads instead of walking in: an attack lets my Brown Bears step in from next door, and they kill the Nomads before Detonate can use them.\n- **Walking in while the Vipers live:** they intercept, and the Nomads are dead before you can Detonate.\n- **Attacking the Valley under my Avatar** is the clever one. An attacker is not intercepted, so the Nomads would end their move on my square with the Vipers still alive. But an attack can be defended, and my Bears step in.\n- **Critical Strike** lets the Nomads kill the Bears that step in. The Nomads still die, and nobody is left to attack.\n- **Minor Explosion** reaches two steps. Even if your Avatar walks up the corridor first, my square is three steps away.\n- **The Desert on the Scarabs** is the best of them. The bite kills the Scarabs and hurts the Bears, the Scarabs burst for 3 more, and the Bears are dead. But the Desert bites one site, and the Vipers are on the other. Attack me and they step in; walk onto my square and they intercept. You can remove the Bears or the Vipers, and only one of those leaves me helpless.\n- **Smoldering Hollow** makes everything near it hit 1 harder, but it is the site you play instead of Shifting Sands. The Desert never wakes, and the Vipers are still there.\n- **A Fireball at the Specter** bursts two squares from me. A Fireball needs your Avatar's tap, so your Avatar cannot first walk to the column that leads straight to me.`,
+    solution: `There are two ways, and your Avatar's one tap decides which. Both start with the same fact: the Barricade has to take one hit of 3 or more before anything can touch my Avatar, and the hit that breaks it does no damage.\n\n**The fire way**\n\n**1. The Rimland Nomads step onto the Temple of Moloch,** beside your Avatar.\n\n**2. Sacrifice the Nomads to the Temple.** You have 7 mana, which is a Minor Explosion and a Fireball to the point.\n\n**3. Cast Minor Explosion on my Ogre Goons.** They have 3 life and die. They were the first unit in the lane: a Fireball would have burst on them, on your own doorstep, with 2 of it landing on your Avatar and none of it near me.\n\n**4. Tap your Avatar to light the fires.** Shifting Sands and Smoldering Hollow are now Fireballs as well.\n\n**5. Cast either one north.** The Fireball flies past the empty square and hits the first unit it meets, my Brown Bears on your Vast Desert. They take 4 and die. Every square beside them takes 2, and one of those squares is mine: 2 to my Avatar, 2 to the Vipers, 2 to the Scarabs. That is 6 at the same moment. The Barricade prevents all of it and breaks.\n\n**6. The Flametongue Newt steps onto the Temple.** It is now at the foot of an empty lane.\n\n**7. The Newt spits north.** The first square with anyone on it is mine, and with three units there you choose which one is hit. Choose my Avatar. Nothing prevents it now.\n\nThe near misses. Sacrifice the Newt instead and the Nomads cannot reach me in one move. The Temple takes one minion a turn, so 7 mana is the ceiling and there is no second Fireball to spend on the Goons. Minor Explosion on the Bears does 3 to a minion with 4 life. And Minor Explosion cannot simply be dropped on my own square, which is three steps from your Avatar.\n\n**The desert way**\n\n**1. The Rimland Nomads walk two steps:** onto the Temple, then forward onto the square where my Goons stand. Tapped minions intercept nobody. The Nomads stop there, tapped, still beside your Avatar.\n\n**2. Lash the Nomads.** Lash only reaches a minion near its caster, and they are still near it. They take 1 and untap.\n\n**3. Cast Critical Strike.** That is all 5 mana.\n\n**4. The Nomads walk two more steps,** past my Bears and onto my square, **and attack my Avatar.** Their 2 is doubled to 4. The Barricade prevents it and breaks. Nothing I do helps. If I send my Vipers in and take my Avatar out of the fight, the 4 lands on the Vipers, who are under the same Barricade, and it breaks all the same. The Nomads' work is done either way.\n\n**5. Tap your Avatar and play Shifting Sands** on either empty square diagonally behind your Vast Desert. Its Genesis reactivates the Desert, and **the Desert bites my Avatar's site:** 1 damage to each minion there. My Avatar is not a minion. But the Vipers die, and the Sacred Scarabs die, and the Scarabs' Deathrite deals 3 damage to each unit on their square. One of those units is my Avatar.\n\nThe near misses. Play Shifting Sands first and the Desert's bite is 1 to the Vipers and 1 to the Scarabs, which is 2, and the Barricade holds. Attack without Critical Strike and the Nomads' 2 is prevented: the Barricade does not even crack. Walk onto my square without attacking and nothing happens at all. I will not send my Vipers out to meet you while the Barricade stands, because a doubled strike on them would break it just as well. And once your Avatar has played a site it cannot light the fires, so the two ways do not mix: the Newt has no clear lane while my Goons and Bears stand in it, and the Desert cannot be woken by an Avatar that tapped for Fireballs.\n\n**The board adds up.** Five sites, five mana, nothing spent yet this turn. Everything in play could have been cast from its owner's sites: my Bears from my two Valleys, the rest of mine from my three Wastelands, and the Barricade needs no threshold at all. Each of us has 60 spells and 30 sites between deck, hand, board and cemetery, and the Red Desert in your cemetery is a site you cast as a Fireball earlier.`,
     line: (t) => {
       // the fire way
       const g = t.g, p = mine(t), newt = unit(t, 'newt'), nomads = unit(t, 'nomads')
-      if (p?.kind === 'chooseOption') return answer(t, 'n') // the Newt spits up the corridor
-      if (nomads && !nomads.tapped && nomads.y === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(1, 2), at(1, 3)] }
-      if (newt && newt.x === 0) return { t: 'moveAttack', unitId: newt.id, path: [at(1, 0)] }
-      if (newt && alive(t, 'specter')) return { t: 'activate', sourceId: newt.id, ability: 'spit' }
-      if (newt) return { t: 'activate', sourceId: newt.id, ability: 'moloch:offer' }
+      if (p?.kind === 'chooseOption') return answer(t, 'n') // the Newt spits up the lane
+      if (p?.kind === 'chooseTargets') return answer(t, [t.ids.foe]) // and of the three units on my square, it hits my Avatar
+      if (nomads && nomads.x === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(2, 0)] }
+      if (nomads) return { t: 'activate', sourceId: nomads.id, ability: 'moloch:offer' }
+      if (alive(t, 'goons')) return cast(t, 'Minor Explosion', { targets: ['sq:2,1,surface'] })
       if (!g.units[t.ids.me].tapped) return { t: 'activate', sourceId: t.ids.me, ability: 'kindle' }
-      return cast(t, 'Shifting Sands', { targets: [], extra: { direction: 'n' } })
+      if (alive(t, 'bears')) return cast(t, 'Shifting Sands', { targets: [], extra: { direction: 'n' } })
+      if (!newt) return null
+      if (newt.x === 3) return { t: 'moveAttack', unitId: newt.id, path: [at(2, 0)] }
+      return { t: 'activate', sourceId: newt.id, ability: 'spit' }
     },
     also: (t) => {
       // the desert way
-      const p = mine(t), newt = unit(t, 'newt'), nomads = unit(t, 'nomads')
-      if (p?.kind === 'chooseTargets') return answer(t, [/Detonate/.test(p.title ?? '') ? t.ids.nomads : siteOn(t, 2, 3)!.id])
-      if (newt && newt.x === 0) return { t: 'moveAttack', unitId: newt.id, path: [at(1, 0)] }
-      if (newt) return { t: 'activate', sourceId: newt.id, ability: 'moloch:offer' }
+      const p = mine(t), nomads = unit(t, 'nomads')
+      if (p?.kind === 'chooseTargets') return answer(t, [siteOn(t, 2, 3)!.id])
+      if (nomads && nomads.x === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(2, 0), at(2, 1)] }
+      if (nomads && nomads.y === 1 && nomads.tapped) return cast(t, 'Lash', { targets: [nomads.id] })
+      if (inHand(t, 'Critical Strike')) return cast(t, 'Critical Strike')
+      if (nomads && nomads.y === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(2, 2), at(2, 3)], attack: { unit: t.ids.foe } }
       const sands = inHand(t, 'Shifting Sands')
-      if (sands) return { t: 'avatarSite', mode: 'play', cardId: sands, x: 3, y: 2 }
-      if (!nomads) return null
-      if (nomads.x === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(2, 1)] }
-      if (nomads.y === 1 && nomads.tapped) return cast(t, 'Lash', { targets: [nomads.id] })
-      if (nomads.y === 1) return { t: 'moveAttack', unitId: nomads.id, path: [at(2, 2), at(2, 3)] }
-      return cast(t, 'Detonate')
+      return sands ? { t: 'avatarSite', mode: 'play', cardId: sands, x: 1, y: 1 } : null
     },
-    // The board is too wide to search while you wait, so I defend by rule. It is short because both of your
-    // wins need the Nomads alive, and any fight with my Bears or my Vipers kills them. So whenever the rules
-    // let one of those two meet the Nomads, it does: the Vipers intercept whoever stops on my square, and
-    // an attack is met by the Bears if they can reach it, else by the Vipers. That includes an attack on a
-    // site, which is the quiet way onto my square (attack the Valley under my Avatar and nobody intercepts).
-    // My Avatar never fights (it would die) and the Scarabs never do (they would burst on me). The rule
-    // was checked against the solver over every line you can play when the puzzle was made.
+    // The board is too wide to search while you wait, so I defend by rule. Only your Nomads can ever reach my
+    // square, and only once. While the Barricade stands I keep everyone behind it: a minion that steps out to
+    // intercept or defend is one more thing for a doubled strike to land on, and 3 on anybody there breaks it.
+    // Once it is down, my Vipers meet any attack and my Avatar steps out of the fight. The Scarabs never
+    // fight, because they would burst on me. The rule was checked against the solver over every line you can
+    // play when the puzzle was made.
     defend: (t) => {
       const p = t.g.prompts[0]
       if (!p || p.player !== 1) return null
       const can = (key: string) => defenderAnswers(t.g, 1).some((k) => k.action.t === 'prompt' && [k.action.choice].flat().length === 1 && [k.action.choice].flat()[0] === t.ids[key])
-      if (p.kind === 'intercept') return answer(t, can('vipers') ? t.ids.vipers : null)
-      if (p.kind === 'defend') return answer(t, can('bears') ? [t.ids.bears] : can('vipers') ? [t.ids.vipers] : [])
+      const wall = Object.values(t.g.artifacts).some((a) => a.name === 'Makeshift Barricade')
+      if (p.kind === 'intercept') return answer(t, null)
+      if (p.kind === 'defend') return answer(t, !wall && can('vipers') ? [t.ids.vipers] : [])
+      if (p.kind === 'stayInFight') return answer(t, false)
       return null
     },
   },
