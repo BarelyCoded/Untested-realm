@@ -50,7 +50,11 @@ export const desertScript: CardScript = {
       .map((s) => s.id)
     if (candidates.length === 0) return
     ctx.ask(
-      { kind: 'chooseTargets', title: 'Deal 1 damage to each minion atop which nearby site?', data: { candidates, count: 1, upTo: true, kind: 'site' } },
+      // The prompt NAMES the Desert that is asking and marks it for the client (`sourceSite`): the pick is the
+      // site to HIT, and the Desert's own site is among the candidates (it is nearby itself). Unnamed, a click
+      // on the Desert — meant as "this one fires" after a Shifting Sands — silently scorched the Desert's own site.
+      { kind: 'chooseTargets', title: `${self.name}'s Genesis — Deal 1 damage to each minion atop which nearby site?`,
+        data: { candidates, count: 1, upTo: true, kind: 'site', sourceSite: self.id, sourceLabel: 'Genesis firing', hint: `click the site to hit — ${self.name}'s own site counts as nearby` } },
       'scorch',
     )
   },

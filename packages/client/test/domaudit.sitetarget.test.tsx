@@ -82,6 +82,16 @@ describe('site pick on a site that holds a loose artifact — the artifact chip 
     h.click(root.querySelector('[data-hand][data-card="Shifting Sands"]') as HTMLElement); h.rerender()
     h.click(root.querySelector('[data-sq="1,1"]') as HTMLElement); h.rerender()
     expect(g.prompts[0]?.kind, 'Shifting Sands reactivates the Vast Desert, which asks for a site').toBe('chooseTargets')
+    // the prompt says WHICH Desert is firing and the board marks it as the source, so the pick reads as
+    // "what does it hit", not "which Desert" — a click on the Desert itself scorches the Desert's own site
+    expect(g.prompts[0].title).toContain("Shifting Sands reactivates Vast Desert's Genesis")
+    const desert = Object.values(g.sites).find((s) => s.name === 'Vast Desert')!
+    expect(g.prompts[0].data.sourceSite).toBe(desert.id)
+    const src = root.querySelector('[data-sq="2,2"]') as HTMLElement
+    expect(src.classList.contains('prompt-source'), 'the firing Desert is marked on the board').toBe(true)
+    expect(src.querySelector('[data-srcflag]')?.textContent).toBe('Vast Desert: Genesis firing')
+    expect(root.querySelectorAll('.prompt-source').length, 'only the source is marked').toBe(1)
+    expect(root.querySelector('[data-promptbox="chooseTargets"]')?.textContent).toContain("Vast Desert's own site counts as nearby")
     const wall = Object.values(g.artifacts).find((a) => a.name === 'Makeshift Barricade')!
     const chip = root.querySelector(`[data-artifact="${wall.id}"]`) as HTMLElement | null
     expect(chip, 'the Barricade is drawn on its site').not.toBeNull()
@@ -92,5 +102,20 @@ describe('site pick on a site that holds a loose artifact — the artifact chip 
     // 1 + 1 on the two minions is only 2 at once, so the Barricade prevents it and stands
     expect(Object.values(g.artifacts).some((a) => a.name === 'Makeshift Barricade')).toBe(true)
     expect(g.winner).toBeNull()
+  })
+
+  it("picking the Desert's own site is still legal and scorches the minions on it; the mark goes when the prompt does", () => {
+    const t = puzzleById('puzzle:burnt-offering')!.build()
+    const g = t.g
+    const h = new GameHarness(g).mount(); active = h
+    const root = h.container
+    h.click(root.querySelector('[data-hand][data-card="Shifting Sands"]') as HTMLElement); h.rerender()
+    h.click(root.querySelector('[data-sq="1,1"]') as HTMLElement); h.rerender()
+    const bears = Object.values(g.units).find((u) => u.name === 'Brown Bears')!
+    h.click(root.querySelector('[data-sq="2,2"]') as HTMLElement); h.rerender()
+    expect(g.prompts.length).toBe(0)
+    expect(bears.damage).toBe(1)
+    expect(root.querySelector('.prompt-source')).toBeNull()
+    expect(root.querySelector('[data-srcflag]')).toBeNull()
   })
 })

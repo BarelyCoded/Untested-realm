@@ -4252,8 +4252,11 @@ function GameInner({
                   // with a ground artifact/aura present, a 3-minion site uses the 4-minion (2×2) layout
                   // so the minions stay compact on the left, leaving the right strip for the artifact
                   const uTileCols = uHasArts && uCount === 3 ? 2 : unitsTileCols(uCount)
+                  const asking = !!(site && prompt && promptIsMine && prompt.data?.sourceSite === site.id)
                   return (
-                    <div key={x} data-sq={`${x},${y}`} data-clickable={hl ? '1' : undefined} data-hl={hl ?? undefined} className={`square ${site ? (site.isRubble ? 'rubble' : 'sited') : 'void'} ${hl ?? ''} ${subGlow} ${portents.map((p) => `portent-p${p}`).join(' ')}`} onClick={() => clickSquare(x, y)}>
+                    <div key={x} data-sq={`${x},${y}`} data-clickable={hl ? '1' : undefined} data-hl={hl ?? undefined} className={`square ${site ? (site.isRubble ? 'rubble' : 'sited') : 'void'} ${hl ?? ''} ${subGlow} ${portents.map((p) => `portent-p${p}`).join(' ')}${asking ? ' prompt-source' : ''}`} onClick={() => clickSquare(x, y)}>
+                      {/* the site whose ability is asking for a target (a Desert's Genesis): it is the SOURCE, and a click picks what it hits */}
+                      {asking && <span className="srcflag" data-srcflag="1" aria-hidden="true">{site!.name}: {prompt!.data?.sourceLabel ?? 'asking'}</span>}
                       {showCoords && <span className="sqcoord" aria-hidden="true">{squareLabel(x, y)}</span>}
                       {/* table view: the empty squares carry their number faintly, like the printed realm */}
                       {tableView && !mobile && !site && !showCoords && <span className="sqnum" aria-hidden="true">{squareLabel(x, y)}</span>}
@@ -7385,7 +7388,7 @@ function PromptBox({ view, prompt, send, me, flip, onHover, onGoBack, interceptA
       const label = kind === 'site' ? 'site' : kind === 'unitOrSite' ? 'unit or site' : kind === 'unitOrAura' ? 'unit or aura' : kind === 'aura' ? 'aura' : 'unit'
       return (
         <div className="promptbanner" data-promptbox="chooseTargets" data-target-kind={kind === 'site' ? 'site' : kind === 'aura' ? 'aura' : 'unit'}>
-          {relabelCoords(prompt.title ?? '')} (click {kind === 'aura' ? 'an' : 'a'} {label} on the board)
+          {relabelCoords(prompt.title ?? '')} ({prompt.data?.hint ?? `click ${kind === 'aura' ? 'an' : 'a'} ${label} on the board`})
           {prompt.data?.upTo && <button data-skip="1" onClick={() => answer([])}>skip</button>}
         </div>
       )
