@@ -3108,6 +3108,16 @@ function GameInner({
     }
     // if a target prompt wants this artifact (e.g. Swap), pick it as a target
     if (prompt && promptIsMine && prompt.kind === 'chooseTargets' && pickPromptTarget(a.id)) return
+    // a SITE is being chosen (a Desert's Genesis, Craterize, Cave-In…): the artifact's chip covers part
+    // of its square, so a click on it must reach the site beneath — the same redirect a unit chip does.
+    // Without it a Makeshift Barricade made part of its site a dead spot for the pick.
+    if (prompt && promptIsMine && prompt.kind === 'chooseTargets' && (prompt.data?.kind === 'site' || prompt.data?.kind === 'unitOrSite')) {
+      const beneath = Object.values(view.sites).find((s: any) => s.x === a.x && s.y === a.y && !s.isRubble) as any
+      const cands: string[] | undefined = prompt.data?.candidates
+      if (beneath && (cands ? cands.includes(beneath.id) : prompt.data?.kind === 'site')) send({ t: 'prompt', promptId: prompt.id, choice: [beneath.id] })
+      return
+    }
+    if ((mode.m === 'magic' || mode.m === 'abilityTargets' || mode.m === 'genesisTargets' || mode.m === 'promptTargets') && currentSpec()?.what === 'site') { clickSquare(a.x, a.y); return }
     // a spell/ability targeting an artifact (Telekinesis): pick it as the target
     if ((mode.m === 'magic' || mode.m === 'abilityTargets') && (currentSpec()?.what === 'artifact' || currentSpec()?.what === 'minionOrArtifact')) {
       pickTarget(a.id)
@@ -3516,7 +3526,7 @@ function GameInner({
     const name = el.getAttribute('data-card') ?? el.getAttribute('data-unitname') ?? (sid ? ((view.sites as any)[sid]?.name ?? null) : null)
     if (name) showHover(name)
   }
-
+
   // the log's header: the board marks of the computer's last turn on/off, and (desktop) the computer's pace
   const logHead = (
     <span className="loghead-ctl">

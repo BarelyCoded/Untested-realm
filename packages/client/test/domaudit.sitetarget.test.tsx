@@ -12,6 +12,7 @@ import { inject as cinject, sweepBoardBase } from './domaudit'
 import '../../../packages/shared/src/cards/scripts/index'
 import { GSETUPS } from './gsetups'
 import type { GameState } from '@sorcery/shared'
+import { puzzleById } from '../src/puzzle/puzzles'
 
 let active: GameHarness | null = null
 afterEach(() => { active?.unmount(); active = null })
@@ -66,5 +67,30 @@ describe('site-target spell on an OCCUPIED site — the square is clickable', ()
       Object.values(g.sites).filter((s) => s.isRubble).length > rubbleBefore
     expect(h.drifts.length, 'no engine drift').toBe(drift0)
     expect(destroyed, 'target site destroyed').toBe(true)
+  })
+})
+
+// Regression (Burnt Offering): a loose artifact's chip covers part of its square. While a SITE was being
+// picked, a click on that chip was swallowed — the artifact wasn't a candidate, and its handler had
+// already stopped the click from reaching the square — so the site looked impossible to choose.
+describe('site pick on a site that holds a loose artifact — the artifact chip is not a dead spot', () => {
+  it("a Desert's reactivated Genesis picks the site under a Makeshift Barricade when the Barricade is clicked", () => {
+    const t = puzzleById('puzzle:burnt-offering')!.build()
+    const g = t.g
+    const h = new GameHarness(g).mount(); active = h
+    const root = h.container
+    h.click(root.querySelector('[data-hand][data-card="Shifting Sands"]') as HTMLElement); h.rerender()
+    h.click(root.querySelector('[data-sq="1,1"]') as HTMLElement); h.rerender()
+    expect(g.prompts[0]?.kind, 'Shifting Sands reactivates the Vast Desert, which asks for a site').toBe('chooseTargets')
+    const wall = Object.values(g.artifacts).find((a) => a.name === 'Makeshift Barricade')!
+    const chip = root.querySelector(`[data-artifact="${wall.id}"]`) as HTMLElement | null
+    expect(chip, 'the Barricade is drawn on its site').not.toBeNull()
+    const drift0 = h.drifts.length
+    h.click(chip!); h.rerender()
+    expect(h.drifts.length, 'no engine drift').toBe(drift0)
+    expect(g.prompts.length, 'the click chose the site beneath the Barricade').toBe(0)
+    // 1 + 1 on the two minions is only 2 at once, so the Barricade prevents it and stands
+    expect(Object.values(g.artifacts).some((a) => a.name === 'Makeshift Barricade')).toBe(true)
+    expect(g.winner).toBeNull()
   })
 })
