@@ -1,12 +1,12 @@
 {
- "releasedThrough": "2026-12-14",
- "lastChecked": "2026-12-31T16:35:57.690Z",
+ "releasedThrough": "2026-12-31",
+ "lastChecked": "2027-01-01T18:29:59.507Z",
  "etags": {
-  "releases": "W/\"rbJvAQIE3vhs_mZOPzwecb8Cnno\"",
-  "cards": "W/\"-NxVvNMGm1UZ_v_z97d7QLRxl6F\"",
-  "meta": "W/\"Nw0_zjwt_s1yj6-wbwqnB5YW150\"",
-  "sites": "W/\"i4geS0pv0SPHLTenLyZYMO8ujlJ\""
+  "releases": "W/\"NkcFHT4TythDAVzwirMdxkySKZc\"",
+  "cards": "W/\"jLg2K7b4n-DPwCeSG0bbGwh7fdg\"",
+  "meta": "W/\"j-XvHcUdj1uf7vE-U38AZMNhdZw\"",
+  "sites": "W/\"HEuTd4zSVM8Jc-62jOi-J_VG88f\""
  },
- "result": "up to date (released through 2026-12-14)",
- "nextReleaseAt": "2027-01-01T00:00:00.000Z"
+ "result": "new release: through 2026-12-31",
+ "nextReleaseAt": "2027-01-15T00:00:00.000Z"
 }
